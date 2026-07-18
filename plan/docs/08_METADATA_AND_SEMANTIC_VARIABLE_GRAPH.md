@@ -39,31 +39,19 @@ Useful relations include:
 
 A specialised graph database is unnecessary for the hackathon.
 
-## Investigator-style hierarchy
+## Official Investigator hierarchy
 
-The application reproduces the useful browsing behaviour of Investigator without claiming the ZIP contains an exact official hierarchy.
+The application uses the recovered official NLSY79 Investigator hierarchy as its primary browsing tree. This source-provided input has 768 valid nodes, 12 roots, 571 leaves, a maximum parent-edge depth of 5 and no missing parent references.
 
-Every node and membership carries one provenance class:
+The one-time membership exporter replays the normal public Investigator request for each leaf with **All Variables** enabled so primary, secondary and tertiary variables are included. It preserves the source compact RNUM, records the equivalent dotted archive RNUM separately, and preserves the many-to-many relationship between hierarchy nodes and variables. Internal-node membership is a source-derived union of descendant leaves. Every leaf and internal-node membership count is checked against the count embedded in the official label; any mismatch fails closed and triggers targeted investigation rather than inferred repair.
 
-- **Source** — directly present in archive documentation.
-- **Curated** — created through a versioned, human-reviewed CohortLab rule.
+Every hierarchy or family assertion carries one provenance class:
+
+- **Source** — supplied by official NLS files, documentation or the public Investigator; deterministic descendant unions of source leaves remain source-derived.
+- **Curated** — created through a versioned, human-reviewed CohortLab family rule.
 - **Inferred** — proposed from evidence and not approved for analysis by default.
 
-Each assertion records evidence, rule/model version, confidence, creator/reviewer and timestamps. Provenance badges and filters are visible in the hierarchy UI.
-
-Initial top-level curated areas may include:
-
-- respondent identity and demographics;
-- fertility desires and expectations;
-- pregnancy and birth history;
-- contraception and sexual behaviour;
-- relationships and marriage;
-- education;
-- employment and earnings;
-- health;
-- weights and survey administration.
-
-These are navigation aids, not claims of an official NLS taxonomy.
+Each assertion records evidence, rule/model version where relevant, confidence, creator/reviewer and timestamps. Provenance badges and filters are visible in the hierarchy UI. Curated or inferred families may supplement explicitly unrecovered relationships and provide analytical groupings, but CohortLab does not generate an inferred replacement for the official tree.
 
 ## Variable-family construction
 

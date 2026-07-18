@@ -154,7 +154,7 @@ Use a serious editorial-research aesthetic:
 
 Warnings appear where the decision occurs:
 
-- “Inferred family — no exact source hierarchy was supplied.”
+- “Inferred family — this analytical relationship is not supplied by the official hierarchy and requires review.”
 - “Candidate mapping — wording differs across waves.”
 - “Valid skip is treated as not selected only inside the documented eligible universe.”
 - “Comparator combines methods with different effectiveness.”

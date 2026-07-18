@@ -43,11 +43,12 @@ Metadata ingestion is a distinct first-time job. It does not convert respondent 
 3. Parse CDB question text, universes, answer codes and documentation sections.
 4. Store canonical variable records and searchable documents in SQLite.
 5. Build SQLite FTS indexes.
-6. Seed source-derived relationships.
-7. Apply versioned curated hierarchy rules.
-8. Generate confidence-labelled inferred family candidates.
-9. Run anchor and coverage validation.
-10. Atomically publish the metadata catalogue.
+6. Import the validated, source-provided Investigator hierarchy and recovered node-to-RNUM memberships.
+7. Seed other source-derived relationships.
+8. Apply versioned curated variable-family rules only where they add analytical meaning or cover an explicitly documented gap.
+9. Generate confidence-labelled inferred family candidates only for relationships not supplied by the source hierarchy.
+10. Run anchor and coverage validation.
+11. Atomically publish the metadata catalogue.
 
 The parser streams source documents and persists progress so interruption can restart safely.
 
@@ -73,13 +74,17 @@ Question text, universe text and codebook excerpts are searchable linked documen
 
 ## Hierarchy provenance
 
-The archive does not supply one complete Investigator-style topic hierarchy. CohortLab therefore presents a useful hierarchy assembled from three explicit sources:
+The NLSY79 archive ZIP does not contain the complete browsing tree, but the official public Investigator hierarchy has been recovered separately as source-provided metadata. The validated input contains 768 nodes, 12 roots and 571 leaves, has a maximum parent-edge depth of 5, and has no missing parent references.
 
-- **Source:** directly evidenced by NLS files or documentation.
-- **Curated:** a versioned CohortLab rule reviewed for the prepared domain.
+Leaf membership is exported through the normal public Investigator `TREENODE` request with its **All Variables** preference enabled so primary, secondary and tertiary variables are all visible. Internal-node membership is the deterministic union of its descendant source leaves. Every resulting count must equal the variable count embedded in the official hierarchy label; mismatches fail ingestion and are never concealed with inferred memberships.
+
+Hierarchy and family assertions retain one of three explicit provenance classes:
+
+- **Source:** supplied by official NLS files, documentation or the public Investigator, including descendant unions of source leaves.
+- **Curated:** a versioned CohortLab family rule reviewed for the prepared domain.
 - **Inferred:** a candidate derived from textual/reference/wave evidence and requiring review for analytical use.
 
-The UI never represents curated or inferred nodes as official NLS classifications.
+The official Investigator tree is the primary browsing hierarchy. Curated and inferred families may supplement it but never replace or masquerade as source classifications.
 
 ## Protocol resolution
 

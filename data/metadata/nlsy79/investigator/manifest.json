@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "dataset": "NLSY79",
+  "release": "1979-2022",
+  "substudyId": "343.18",
+  "generatedAt": "2026-07-18T15:43:06.755Z",
+  "provenance": {
+    "hierarchy": "source-provided-public-investigator",
+    "leafMemberships": "investigator-direct-public-request",
+    "internalMemberships": "source-derived-union-of-descendant-leaves",
+    "inferredHierarchyUsed": false
+  },
+  "sourceRequest": {
+    "baseUrl": "https://www.nlsinfo.org/investigator",
+    "searchUrl": "https://www.nlsinfo.org/investigator/pages/search?s=NLSY79",
+    "countEndpoint": "https://www.nlsinfo.org/investigator/rest/search/results/count",
+    "resultsEndpoint": "https://www.nlsinfo.org/investigator/rest/search/results-html",
+    "criterion": "TREENODE|EQ|<node-id>",
+    "variableLevelPreference": "all",
+    "resultsPageSize": 250
+  },
+  "hierarchy": {
+    "file": "hierarchy.json",
+    "sha256": "ee229100604bfd9daa8ba47fd9bfc6a4244f84f18c6ec3c781b755b0f5b8b5e5",
+    "nodeCount": 768,
+    "rootCount": 12,
+    "leafCount": 571,
+    "maximumDepth": 5,
+    "missingParentCount": 0
+  },
+  "memberships": {
+    "file": "memberships.ndjson.gz",
+    "format": "gzip-compressed NDJSON",
+    "compactRnumIsSourceKey": true,
+    "archiveRnumRule": "insert a decimal point before the final two digits",
+    "uniqueRnumCount": 79032,
+    "directLeafEdgeCount": 80454,
+    "allNodeEdgeCount": 349989,
+    "uncompressedBytes": 40844151,
+    "uncompressedSha256": "c7ef2876fa8c079114559ad59eaa8de74b8f3e72e71f30aa2eaddb98f062a5d1",
+    "compressedBytes": 1961594,
+    "compressedSha256": "44d798c7f868c0522ee32b8ec34e1a150fb8e34505052ebbab82c0d03435c151"
+  },
+  "validation": {
+    "file": "validation-report.json",
+    "passed": true,
+    "validatedNodeCount": 768
+  }
+}

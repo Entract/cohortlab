@@ -1,0 +1,6927 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-18T15:42:58.513Z",
+  "hierarchySha256": "ee229100604bfd9daa8ba47fd9bfc6a4244f84f18c6ec3c781b755b0f5b8b5e5",
+  "passed": true,
+  "summary": {
+    "nodeCount": 768,
+    "passedCount": 768,
+    "failedCount": 0,
+    "leafCount": 571,
+    "internalNodeCount": 197
+  },
+  "nodes": [
+    {
+      "nodeId": "142343",
+      "title": "Education, Training & Achievement Scores",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 972,
+      "recoveredCount": 972,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142344",
+      "title": "Education",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 896,
+      "recoveredCount": 896,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142345",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 896,
+      "recoveredCount": 896,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142346",
+      "title": "All schools",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 315,
+      "recoveredCount": 315,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142347",
+      "title": "By year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 315,
+      "recoveredCount": 315,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142348",
+      "title": "Highest grade completed",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 57,
+      "recoveredCount": 57,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142349",
+      "title": "Enrollment status",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 22,
+      "recoveredCount": 22,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142350",
+      "title": "Dates of diploma or degree",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 176,
+      "recoveredCount": 176,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142351",
+      "title": "Reason left school",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 31,
+      "recoveredCount": 31,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142352",
+      "title": "Highest grade attended",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 29,
+      "recoveredCount": 29,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142353",
+      "title": "Primary & secondary school",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 450,
+      "recoveredCount": 450,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142354",
+      "title": "Head start or preschool",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142355",
+      "title": "High school",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 26,
+      "recoveredCount": 26,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142356",
+      "title": "Participation in activities",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 26,
+      "recoveredCount": 26,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142357",
+      "title": "School_transcript surveys",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 422,
+      "recoveredCount": 422,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142358",
+      "title": "Background",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 39,
+      "recoveredCount": 39,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142359",
+      "title": "Tests",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 63,
+      "recoveredCount": 63,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142360",
+      "title": "Grades and classes transcript",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 320,
+      "recoveredCount": 320,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142361",
+      "title": "College",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 131,
+      "recoveredCount": 131,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142362",
+      "title": "Credits",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 64,
+      "recoveredCount": 64,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142363",
+      "title": "Full or part time",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 67,
+      "recoveredCount": 67,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142364",
+      "title": "Training",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 73,
+      "recoveredCount": 73,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142365",
+      "title": "Any training spells",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 73,
+      "recoveredCount": 73,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142366",
+      "title": "Continuing",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 37,
+      "recoveredCount": 37,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142367",
+      "title": "New",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 36,
+      "recoveredCount": 36,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142368",
+      "title": "Achievement tests",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142369",
+      "title": "ASVAB",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142370",
+      "title": "AFQT score",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142371",
+      "title": "Employment",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 58398,
+      "recoveredCount": 58398,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142372",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1949,
+      "recoveredCount": 1949,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142373",
+      "title": "Cumulative",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142374",
+      "title": "# of jobs held",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142375",
+      "title": "Since date of last interview (DLI)",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 270,
+      "recoveredCount": 270,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142376",
+      "title": "# of jobs held",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142377",
+      "title": "Weeks worked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142378",
+      "title": "Hours worked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142379",
+      "title": "Weeks unemployed",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142380",
+      "title": "Weeks out of labor force",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142381",
+      "title": "Weeks in armed forces",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142382",
+      "title": "Weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142383",
+      "title": "Weeks unaccounted for",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142384",
+      "title": "Weeks unaccounted not split",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142385",
+      "title": "Last calendar year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 239,
+      "recoveredCount": 239,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142386",
+      "title": "# jobs held",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142387",
+      "title": "Weeks worked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142388",
+      "title": "Hours worked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142389",
+      "title": "Weeks unemployed",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142390",
+      "title": "Weeks unemployed not split",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142391",
+      "title": "Weeks out of labor force",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142392",
+      "title": "Weeks in armed forces",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 29,
+      "recoveredCount": 29,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142393",
+      "title": "Weeks unaccounted for",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142394",
+      "title": "By year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 144,
+      "recoveredCount": 144,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142395",
+      "title": "Annual wages and earnings",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 106,
+      "recoveredCount": 106,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142396",
+      "title": "Employment status recode",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 38,
+      "recoveredCount": 38,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142397",
+      "title": "By job",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1151,
+      "recoveredCount": 1151,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142398",
+      "title": "Previous job #",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 145,
+      "recoveredCount": 145,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142399",
+      "title": "Weeks worked (tenure)",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 150,
+      "recoveredCount": 150,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142400",
+      "title": "Hours worked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 477,
+      "recoveredCount": 477,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142401",
+      "title": "Hourly wages",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 166,
+      "recoveredCount": 166,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142402",
+      "title": "Employer link",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 213,
+      "recoveredCount": 213,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142403",
+      "title": "Status at date of interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 115,
+      "recoveredCount": 115,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142404",
+      "title": "Employment history",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14274,
+      "recoveredCount": 14274,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142405",
+      "title": "Weekly arrays",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 12594,
+      "recoveredCount": 12594,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142406",
+      "title": "Employment status",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2385,
+      "recoveredCount": 2385,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142407",
+      "title": "Hours worked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2385,
+      "recoveredCount": 2385,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142408",
+      "title": "Dual jobs",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 7824,
+      "recoveredCount": 7824,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142409",
+      "title": "1st job",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2384,
+      "recoveredCount": 2384,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142410",
+      "title": "2nd job",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2374,
+      "recoveredCount": 2374,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142411",
+      "title": "3rd job",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2185,
+      "recoveredCount": 2185,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142412",
+      "title": "4th job",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 881,
+      "recoveredCount": 881,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142413",
+      "title": "By job",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1612,
+      "recoveredCount": 1612,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142414",
+      "title": "Job dates",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 300,
+      "recoveredCount": 300,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142415",
+      "title": "Start continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 150,
+      "recoveredCount": 150,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142416",
+      "title": "Stop continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 150,
+      "recoveredCount": 150,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142417",
+      "title": "Within-job gaps",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 972,
+      "recoveredCount": 972,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142418",
+      "title": "Start continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 486,
+      "recoveredCount": 486,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142419",
+      "title": "Stop continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 486,
+      "recoveredCount": 486,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142420",
+      "title": "Between-job gaps",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 340,
+      "recoveredCount": 340,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142421",
+      "title": "Start continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 170,
+      "recoveredCount": 170,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142422",
+      "title": "Stop continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 170,
+      "recoveredCount": 170,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142423",
+      "title": "Military spells",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 68,
+      "recoveredCount": 68,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142424",
+      "title": "Start continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 34,
+      "recoveredCount": 34,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142425",
+      "title": "Stop continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 34,
+      "recoveredCount": 34,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142426",
+      "title": "Employer-specific characteristics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3800,
+      "recoveredCount": 3800,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142427",
+      "title": "Industry",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 179,
+      "recoveredCount": 179,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142428",
+      "title": "1970 census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 163,
+      "recoveredCount": 163,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142429",
+      "title": "1980 census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 16,
+      "recoveredCount": 16,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142430",
+      "title": "2000 census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 65,
+      "recoveredCount": 65,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142431",
+      "title": "Occupation",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 179,
+      "recoveredCount": 179,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142432",
+      "title": "1970 census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 163,
+      "recoveredCount": 163,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142433",
+      "title": "1980 census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 16,
+      "recoveredCount": 16,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142434",
+      "title": "2000 census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 65,
+      "recoveredCount": 65,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142435",
+      "title": "Job dates",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1267,
+      "recoveredCount": 1267,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142436",
+      "title": "Currently working",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 323,
+      "recoveredCount": 323,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142437",
+      "title": "Start date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 472,
+      "recoveredCount": 472,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142438",
+      "title": "Stop date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 472,
+      "recoveredCount": 472,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142439",
+      "title": "Military information",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 117,
+      "recoveredCount": 117,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142440",
+      "title": "Enlistment",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 36,
+      "recoveredCount": 36,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142441",
+      "title": "Pay grade",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 81,
+      "recoveredCount": 81,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142442",
+      "title": "CPS job indicator",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 236,
+      "recoveredCount": 236,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142443",
+      "title": "Class of worker (job type)",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 169,
+      "recoveredCount": 169,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142444",
+      "title": "Government worker",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 154,
+      "recoveredCount": 154,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142445",
+      "title": "Work Arrangement",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 129,
+      "recoveredCount": 129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142446",
+      "title": "Union",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 185,
+      "recoveredCount": 185,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142447",
+      "title": "Why left",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 205,
+      "recoveredCount": 205,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142448",
+      "title": "New job lined up",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 145,
+      "recoveredCount": 145,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142449",
+      "title": "Receive severance pay",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 75,
+      "recoveredCount": 75,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142450",
+      "title": "Firm size",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 115,
+      "recoveredCount": 115,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142451",
+      "title": "Promotion or position change",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 135,
+      "recoveredCount": 135,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142452",
+      "title": "Job Skills",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 77,
+      "recoveredCount": 77,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142453",
+      "title": "Job Stress",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 85,
+      "recoveredCount": 85,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142454",
+      "title": "Ageism",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 20,
+      "recoveredCount": 20,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142455",
+      "title": "Early out",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142456",
+      "title": "Universe restrictions",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 298,
+      "recoveredCount": 298,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142457",
+      "title": "Weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 149,
+      "recoveredCount": 149,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142458",
+      "title": "Hours",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 149,
+      "recoveredCount": 149,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142459",
+      "title": "Employer Roster",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 38109,
+      "recoveredCount": 38109,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142460",
+      "title": "Job ids",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3314,
+      "recoveredCount": 3314,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142461",
+      "title": "Job number at interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142462",
+      "title": "Job number in work status array",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142463",
+      "title": "Previous job #",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 989,
+      "recoveredCount": 989,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142464",
+      "title": "Unique id",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 67,
+      "recoveredCount": 67,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142465",
+      "title": "Job dates",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 8171,
+      "recoveredCount": 8171,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142466",
+      "title": "Original start date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 134,
+      "recoveredCount": 134,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142467",
+      "title": "Most recent stop date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 134,
+      "recoveredCount": 134,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142468",
+      "title": "Start date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2258,
+      "recoveredCount": 2258,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142469",
+      "title": "Stop date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2258,
+      "recoveredCount": 2258,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142470",
+      "title": "Start continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142471",
+      "title": "Stop continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142472",
+      "title": "Work at job at interview date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142473",
+      "title": "Within-job gaps",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 11664,
+      "recoveredCount": 11664,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142474",
+      "title": "Any weeks not working",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 940,
+      "recoveredCount": 940,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142475",
+      "title": "Reason not working",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2838,
+      "recoveredCount": 2838,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142476",
+      "title": "Any weeks looking for work",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1694,
+      "recoveredCount": 1694,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142477",
+      "title": "# weeks not looking for work",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 428,
+      "recoveredCount": 428,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142478",
+      "title": "Start continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2882,
+      "recoveredCount": 2882,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142479",
+      "title": "Stop continuous week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2882,
+      "recoveredCount": 2882,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142480",
+      "title": "Job characteristics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14960,
+      "recoveredCount": 14960,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142481",
+      "title": "CPS job indicator",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142482",
+      "title": "Weeks worked (tenure)",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 2504,
+      "recoveredCount": 2504,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142483",
+      "title": "Total weeks (tenure)",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142484",
+      "title": "Work at job before last interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1056,
+      "recoveredCount": 1056,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142485",
+      "title": "Months worked at job before last interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 319,
+      "recoveredCount": 319,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142486",
+      "title": "Hours worked",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 2238,
+      "recoveredCount": 2238,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142487",
+      "title": "Per day",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1109,
+      "recoveredCount": 1109,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142488",
+      "title": "Per week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1129,
+      "recoveredCount": 1129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142489",
+      "title": "Wages",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3365,
+      "recoveredCount": 3365,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142490",
+      "title": "Time rate",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1126,
+      "recoveredCount": 1126,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142491",
+      "title": "Wage rate",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1127,
+      "recoveredCount": 1127,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142492",
+      "title": "Hourly wages",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1112,
+      "recoveredCount": 1112,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142493",
+      "title": "Industry",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1108,
+      "recoveredCount": 1108,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142494",
+      "title": "1970 Census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 534,
+      "recoveredCount": 534,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142495",
+      "title": "2000 Census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 574,
+      "recoveredCount": 574,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142496",
+      "title": "Occupation",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1106,
+      "recoveredCount": 1106,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142497",
+      "title": "1970 Census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 534,
+      "recoveredCount": 534,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142498",
+      "title": "2000 Census codes",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 572,
+      "recoveredCount": 572,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142499",
+      "title": "Class of worker (job type)",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1108,
+      "recoveredCount": 1108,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142500",
+      "title": "Government job",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 159,
+      "recoveredCount": 159,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142501",
+      "title": "Union",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1096,
+      "recoveredCount": 1096,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142502",
+      "title": "Why left job",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1147,
+      "recoveredCount": 1147,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142503",
+      "title": "Most recent job",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 66,
+      "recoveredCount": 66,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142504",
+      "title": "All jobs",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1081,
+      "recoveredCount": 1081,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142505",
+      "title": "Business ownership",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 196,
+      "recoveredCount": 196,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142506",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 12,
+      "recoveredCount": 12,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142507",
+      "title": "Cumulative",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142508",
+      "title": "Family history",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142509",
+      "title": "Patents",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142510",
+      "title": "Entrepreneur",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142511",
+      "title": "By business",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 184,
+      "recoveredCount": 184,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142512",
+      "title": "Unique ID",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 47,
+      "recoveredCount": 47,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142513",
+      "title": "Match quality",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142514",
+      "title": "Business dates",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142515",
+      "title": "Year established",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142516",
+      "title": "Date ownership share",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142517",
+      "title": "Current ownership share",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142518",
+      "title": "Year ownership ended",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142519",
+      "title": "Business acquisition",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 69,
+      "recoveredCount": 69,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142520",
+      "title": "How acquired",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142521",
+      "title": "Ever in related business",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142522",
+      "title": "Source of money",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 40,
+      "recoveredCount": 40,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142523",
+      "title": "Amount of money",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 19,
+      "recoveredCount": 19,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142524",
+      "title": "Business characteristics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 20,
+      "recoveredCount": 20,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142525",
+      "title": "Legal form",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142526",
+      "title": "Number of employees",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142527",
+      "title": "Number of locations",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142528",
+      "title": "Revenue",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142529",
+      "title": "Ownership characteristics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142530",
+      "title": "Share",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142531",
+      "title": "Family involvement",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142532",
+      "title": "Business ending",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142533",
+      "title": "How end",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142534",
+      "title": "Share",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142535",
+      "title": "COVID",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 70,
+      "recoveredCount": 70,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142536",
+      "title": "Household,  Geography & Demographics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3212,
+      "recoveredCount": 3212,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142537",
+      "title": "Household",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 2601,
+      "recoveredCount": 2601,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142538",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 87,
+      "recoveredCount": 87,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142539",
+      "title": "HH identification number",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142540",
+      "title": "Other respondents in HH",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142541",
+      "title": "Family size",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142542",
+      "title": "Type of residence",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 33,
+      "recoveredCount": 33,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142543",
+      "title": "Version of HH record",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142544",
+      "title": "Screener",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142545",
+      "title": "Current interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 7,
+      "recoveredCount": 7,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142546",
+      "title": "Last interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142547",
+      "title": "HH member-specific variables",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 2514,
+      "recoveredCount": 2514,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142548",
+      "title": "New since screener",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142549",
+      "title": "Family unit number",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 413,
+      "recoveredCount": 413,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142550",
+      "title": "Line number",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142551",
+      "title": "Characteristics of HH members",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1643,
+      "recoveredCount": 1643,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142552",
+      "title": "Age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 413,
+      "recoveredCount": 413,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142553",
+      "title": "Sex",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 413,
+      "recoveredCount": 413,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142554",
+      "title": "Employed",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 382,
+      "recoveredCount": 382,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142555",
+      "title": "Highest grade completed",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 404,
+      "recoveredCount": 404,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142556",
+      "title": "Live in HH",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 31,
+      "recoveredCount": 31,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142557",
+      "title": "Relationships between HH members",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 428,
+      "recoveredCount": 428,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142558",
+      "title": "Relationship to youth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 413,
+      "recoveredCount": 413,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142559",
+      "title": "Relationship to head",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142560",
+      "title": "Geography",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 519,
+      "recoveredCount": 519,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142561",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 117,
+      "recoveredCount": 117,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142562",
+      "title": "Summary",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142563",
+      "title": "Current residence in US",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142564",
+      "title": "Region",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142565",
+      "title": "MSA",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142566",
+      "title": "Urban-rural",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 31,
+      "recoveredCount": 31,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142567",
+      "title": "Migration",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 402,
+      "recoveredCount": 402,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142568",
+      "title": "Migration history",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 402,
+      "recoveredCount": 402,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142569",
+      "title": "Demographics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 95,
+      "recoveredCount": 95,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142570",
+      "title": "Sample identification code",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142571",
+      "title": "Basic demographics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 55,
+      "recoveredCount": 55,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142572",
+      "title": "Age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 35,
+      "recoveredCount": 35,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142573",
+      "title": "Date of birth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142574",
+      "title": "Race and ethnicity",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142575",
+      "title": "Sex",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142576",
+      "title": "Citizenship",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142577",
+      "title": "Characteristics of Rs mother or mother-figure",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142578",
+      "title": "Characteristics of Rs father or father-figure",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 16,
+      "recoveredCount": 16,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142579",
+      "title": "Characteristics of sibship",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142580",
+      "title": "Marriage & Cohabitation",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 850,
+      "recoveredCount": 850,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142581",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 122,
+      "recoveredCount": 122,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142582",
+      "title": "Marital status",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142583",
+      "title": "Marital status collapsed",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142584",
+      "title": "# of spouses or partners",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142585",
+      "title": "Marriage start dates",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142586",
+      "title": "1st marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142587",
+      "title": "2nd marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142588",
+      "title": "3rd marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142589",
+      "title": "4th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142590",
+      "title": "5th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142591",
+      "title": "6th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142592",
+      "title": "7th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142593",
+      "title": "Marriage end dates",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142594",
+      "title": "1st marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142595",
+      "title": "2nd marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142596",
+      "title": "3rd marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142597",
+      "title": "4th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142598",
+      "title": "5th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142599",
+      "title": "6th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142600",
+      "title": "7th marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142601",
+      "title": "Age at 1st marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142602",
+      "title": "1st birth prior to 1st marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142603",
+      "title": "Months btwn 1st marriage and 1st birth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142604",
+      "title": "Cohabitation history",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 205,
+      "recoveredCount": 205,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142605",
+      "title": "Asked cohabitation questions",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142606",
+      "title": "Cohabitated since DLI (3 mos+)",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 69,
+      "recoveredCount": 69,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142607",
+      "title": "Live with partner",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142608",
+      "title": "Live with partner during marital gap",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 31,
+      "recoveredCount": 31,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142609",
+      "title": "Live with partner continuously since marital gap began",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 27,
+      "recoveredCount": 27,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142610",
+      "title": "Cohabitated before marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142611",
+      "title": "Cohabitated continuously before marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142612",
+      "title": "Date began cohabitating",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 78,
+      "recoveredCount": 78,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142613",
+      "title": "Before marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 24,
+      "recoveredCount": 24,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142614",
+      "title": "For at least 3 months",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 54,
+      "recoveredCount": 54,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142615",
+      "title": "Date stopped cohabitating",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 38,
+      "recoveredCount": 38,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142616",
+      "title": "Partner-specific characteristics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 523,
+      "recoveredCount": 523,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142617",
+      "title": "Relationship code",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142618",
+      "title": "Any prior marriages",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142619",
+      "title": "# prior marriages",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 16,
+      "recoveredCount": 16,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142620",
+      "title": "Duration of current or most recent marriage",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 48,
+      "recoveredCount": 48,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142621",
+      "title": "Time unit",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142622",
+      "title": "Weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 9,
+      "recoveredCount": 9,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142623",
+      "title": "Months",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142624",
+      "title": "Years",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142625",
+      "title": "How current or most recent marriage ended",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142626",
+      "title": "Age at 1st marriage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142627",
+      "title": "Date of birth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 90,
+      "recoveredCount": 90,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142628",
+      "title": "Ethnicity",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 26,
+      "recoveredCount": 26,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142629",
+      "title": "Race",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 182,
+      "recoveredCount": 182,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142630",
+      "title": "Labor supply",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 86,
+      "recoveredCount": 86,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142631",
+      "title": "Weeks worked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 29,
+      "recoveredCount": 29,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142632",
+      "title": "Hours per week",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 29,
+      "recoveredCount": 29,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142633",
+      "title": "Occupation",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 28,
+      "recoveredCount": 28,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142634",
+      "title": "Health",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142635",
+      "title": "Sexual Activity, Pregnancy & Fertility",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1250,
+      "recoveredCount": 1250,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142636",
+      "title": "Sexual activity",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 436,
+      "recoveredCount": 436,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142637",
+      "title": "Any sexual activity",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142638",
+      "title": "Ever had sex",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142639",
+      "title": "1st sex",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 42,
+      "recoveredCount": 42,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142640",
+      "title": "Age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142641",
+      "title": "Date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142642",
+      "title": "Birth control at 1st sex",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 32,
+      "recoveredCount": 32,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142643",
+      "title": "Whether used",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142644",
+      "title": "Method used",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142645",
+      "title": "Sex in past year or since DLI",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 418,
+      "recoveredCount": 418,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142646",
+      "title": "Sex in past 4 weeks",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 418,
+      "recoveredCount": 418,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142647",
+      "title": "Sex in past 4 weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142648",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142649",
+      "title": "Birth control",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 412,
+      "recoveredCount": 412,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142650",
+      "title": "Pregnancy & fertility",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 790,
+      "recoveredCount": 790,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142651",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 129,
+      "recoveredCount": 129,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142652",
+      "title": "Any children",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 36,
+      "recoveredCount": 36,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142653",
+      "title": "# of children",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 43,
+      "recoveredCount": 43,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142654",
+      "title": "# children in HH",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 33,
+      "recoveredCount": 33,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142655",
+      "title": "Child birthdates",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 22,
+      "recoveredCount": 22,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142656",
+      "title": "Any pregnancy",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 638,
+      "recoveredCount": 638,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142657",
+      "title": "Ever pregnant",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 93,
+      "recoveredCount": 93,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142658",
+      "title": "Ever pregnant",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142659",
+      "title": "# of times pregnant",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 7,
+      "recoveredCount": 7,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142660",
+      "title": "Wanted to get pregnant",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 76,
+      "recoveredCount": 76,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142661",
+      "title": "Birth control used",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 233,
+      "recoveredCount": 233,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142662",
+      "title": "Used any birth control",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 88,
+      "recoveredCount": 88,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142663",
+      "title": "Did not use birth control",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 83,
+      "recoveredCount": 83,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142664",
+      "title": "Stopped using birth control",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 62,
+      "recoveredCount": 62,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142665",
+      "title": "Pregnant at interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 16,
+      "recoveredCount": 16,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142666",
+      "title": "Pregnant since DLI",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 27,
+      "recoveredCount": 27,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142667",
+      "title": "Currently pregnant",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 48,
+      "recoveredCount": 48,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142668",
+      "title": "Currently pregnant",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 34,
+      "recoveredCount": 34,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142669",
+      "title": "Expected date of birth of current pregnancy",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142670",
+      "title": "Pregnant since birth of last child",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142671",
+      "title": "Pregnant with R's child",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142672",
+      "title": "Pregnancy loss",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 80,
+      "recoveredCount": 80,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142673",
+      "title": "# of losses",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 22,
+      "recoveredCount": 22,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142674",
+      "title": "Before 1st child",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 22,
+      "recoveredCount": 22,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142675",
+      "title": "After child #",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142676",
+      "title": "Since last interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 39,
+      "recoveredCount": 39,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142677",
+      "title": "Abortion",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 136,
+      "recoveredCount": 136,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142678",
+      "title": "Ever had abortion",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 9,
+      "recoveredCount": 9,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142679",
+      "title": "# of abortions",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142680",
+      "title": "Date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 78,
+      "recoveredCount": 78,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142681",
+      "title": "Abortion card information",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 19,
+      "recoveredCount": 19,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142682",
+      "title": "Menopause",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 23,
+      "recoveredCount": 23,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142683",
+      "title": "Expectation of children",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142684",
+      "title": "Birth control knowledge",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 18,
+      "recoveredCount": 18,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142685",
+      "title": "Birth control knowledge",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142686",
+      "title": "Sex education course",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142687",
+      "title": "Had sex education course",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142688",
+      "title": "Date of course",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142689",
+      "title": "Children",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3769,
+      "recoveredCount": 3769,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142690",
+      "title": "Children",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 683,
+      "recoveredCount": 683,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142691",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 74,
+      "recoveredCount": 74,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142692",
+      "title": "Number of children in hh",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 45,
+      "recoveredCount": 45,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142693",
+      "title": "Age of youngest child",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 29,
+      "recoveredCount": 29,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142694",
+      "title": "Child-specific characteristics (roster)",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 307,
+      "recoveredCount": 307,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142695",
+      "title": "Child-specific characteristics",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142696",
+      "title": "Month of birth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142697",
+      "title": "Year of birth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142698",
+      "title": "Sex",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142699",
+      "title": "Usual residence",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 247,
+      "recoveredCount": 247,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142700",
+      "title": "Month of death",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142701",
+      "title": "Year of death",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142702",
+      "title": "Educational Expenditures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 302,
+      "recoveredCount": 302,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142703",
+      "title": "Eligibility",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142704",
+      "title": "Private high school",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 87,
+      "recoveredCount": 87,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142705",
+      "title": "College",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 204,
+      "recoveredCount": 204,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142706",
+      "title": "Attendance and completion",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 52,
+      "recoveredCount": 52,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142707",
+      "title": "College costs",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 78,
+      "recoveredCount": 78,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142708",
+      "title": "Living expenses",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 40,
+      "recoveredCount": 40,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142709",
+      "title": "Hypothetical attendance if more support",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 34,
+      "recoveredCount": 34,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142710",
+      "title": "Child care",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3086,
+      "recoveredCount": 3086,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142711",
+      "title": "Child-specific child care history, by survey year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 2874,
+      "recoveredCount": 2874,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142712",
+      "title": "1st year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 792,
+      "recoveredCount": 792,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142713",
+      "title": "Whether in care",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 98,
+      "recoveredCount": 98,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142714",
+      "title": "# of arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 68,
+      "recoveredCount": 68,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142715",
+      "title": "Child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 103,
+      "recoveredCount": 103,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142716",
+      "title": "Number months in care",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 142,
+      "recoveredCount": 142,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142717",
+      "title": "Total",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142718",
+      "title": "Arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 138,
+      "recoveredCount": 138,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142719",
+      "title": "Date arrangement started",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 256,
+      "recoveredCount": 256,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142720",
+      "title": "Age of child when arrangement started",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 127,
+      "recoveredCount": 127,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142721",
+      "title": "2nd year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1027,
+      "recoveredCount": 1027,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142722",
+      "title": "Whether in care",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 106,
+      "recoveredCount": 106,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142723",
+      "title": "# of child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 71,
+      "recoveredCount": 71,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142724",
+      "title": "Child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 100,
+      "recoveredCount": 100,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142725",
+      "title": "Number months in care",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 140,
+      "recoveredCount": 140,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142726",
+      "title": "Total",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142727",
+      "title": "Arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 136,
+      "recoveredCount": 136,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142728",
+      "title": "Date arrangement started",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 252,
+      "recoveredCount": 252,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142729",
+      "title": "Age of child when arrangement started",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 358,
+      "recoveredCount": 358,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142730",
+      "title": "3rd year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1057,
+      "recoveredCount": 1057,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142731",
+      "title": "Whether in care",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 105,
+      "recoveredCount": 105,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142732",
+      "title": "# of child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 75,
+      "recoveredCount": 75,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142733",
+      "title": "Child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 94,
+      "recoveredCount": 94,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142734",
+      "title": "Number months in care",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 148,
+      "recoveredCount": 148,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142735",
+      "title": "Total",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142736",
+      "title": "Arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 144,
+      "recoveredCount": 144,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142737",
+      "title": "Date arrangement started",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 264,
+      "recoveredCount": 264,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142738",
+      "title": "Age of child when arrangement started",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 373,
+      "recoveredCount": 373,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142739",
+      "title": "Child-specific child care history, across rounds",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 212,
+      "recoveredCount": 212,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142740",
+      "title": "Child ID",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142741",
+      "title": "1st year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 68,
+      "recoveredCount": 68,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142742",
+      "title": "Whether in care",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142743",
+      "title": "# of child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 9,
+      "recoveredCount": 9,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142744",
+      "title": "Child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142745",
+      "title": "Number months in care",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 27,
+      "recoveredCount": 27,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142746",
+      "title": "Total",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142747",
+      "title": "Arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142748",
+      "title": "2nd year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 69,
+      "recoveredCount": 69,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142749",
+      "title": "Whether in care",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142750",
+      "title": "# of child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142751",
+      "title": "Child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142752",
+      "title": "Number months in care",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 27,
+      "recoveredCount": 27,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142753",
+      "title": "Total",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142754",
+      "title": "Arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142755",
+      "title": "3rd year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 64,
+      "recoveredCount": 64,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142756",
+      "title": "Whether in care",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142757",
+      "title": "# of child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 9,
+      "recoveredCount": 9,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142758",
+      "title": "Child care arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 19,
+      "recoveredCount": 19,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142759",
+      "title": "Number months in care",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 25,
+      "recoveredCount": 25,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142760",
+      "title": "Total",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142761",
+      "title": "Arrangements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 19,
+      "recoveredCount": 19,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142762",
+      "title": "Parents, Family Process & Childhood",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 734,
+      "recoveredCount": 734,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142763",
+      "title": "Parents",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 122,
+      "recoveredCount": 122,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142764",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 122,
+      "recoveredCount": 122,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142765",
+      "title": "Characteristics of R's mother or mother figure",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 62,
+      "recoveredCount": 62,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142766",
+      "title": "Characteristics of R's mother or mother figure",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142767",
+      "title": "Employment",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 12,
+      "recoveredCount": 12,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142768",
+      "title": "Health",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 41,
+      "recoveredCount": 41,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142769",
+      "title": "Characteristics of R's father or father figure",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 60,
+      "recoveredCount": 60,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142770",
+      "title": "Characteristics of R's father or father figure",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142771",
+      "title": "Employment",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142772",
+      "title": "Health",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 36,
+      "recoveredCount": 36,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142773",
+      "title": "Childhood",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 615,
+      "recoveredCount": 615,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142774",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 615,
+      "recoveredCount": 615,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142775",
+      "title": "Summary measures",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142776",
+      "title": "Family structure",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 325,
+      "recoveredCount": 325,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142777",
+      "title": "Siblings",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 285,
+      "recoveredCount": 285,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142778",
+      "title": "Income, Assets & Program Participation",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 4917,
+      "recoveredCount": 4917,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142779",
+      "title": "Income",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 897,
+      "recoveredCount": 897,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142780",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 479,
+      "recoveredCount": 479,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142781",
+      "title": "Net family income",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142782",
+      "title": "Poverty status",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142783",
+      "title": "Annual wage & salary income",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 201,
+      "recoveredCount": 201,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142784",
+      "title": "Youth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 95,
+      "recoveredCount": 95,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142785",
+      "title": "Spouse or partner",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 106,
+      "recoveredCount": 106,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142786",
+      "title": "Annual business & farm income",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 218,
+      "recoveredCount": 218,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142787",
+      "title": "Youth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 115,
+      "recoveredCount": 115,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142788",
+      "title": "Spouse or partner",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 103,
+      "recoveredCount": 103,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142789",
+      "title": "Financial Distress",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 73,
+      "recoveredCount": 73,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142790",
+      "title": "Retirement Income",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 345,
+      "recoveredCount": 345,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142791",
+      "title": "Assets",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 362,
+      "recoveredCount": 362,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142792",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142793",
+      "title": "Family net worth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142794",
+      "title": "Housing",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 244,
+      "recoveredCount": 244,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142795",
+      "title": "Housing Value",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 79,
+      "recoveredCount": 79,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142796",
+      "title": "Housing Debts",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 99,
+      "recoveredCount": 99,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142797",
+      "title": "Foreclosure",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 66,
+      "recoveredCount": 66,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142798",
+      "title": "Wills",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 101,
+      "recoveredCount": 101,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142799",
+      "title": "Program participation",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3658,
+      "recoveredCount": 3658,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142800",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 283,
+      "recoveredCount": 283,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142801",
+      "title": "By year",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 283,
+      "recoveredCount": 283,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142802",
+      "title": "Unemployment insurance",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 92,
+      "recoveredCount": 92,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142803",
+      "title": "Youth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142804",
+      "title": "Spouse or partner",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142805",
+      "title": "AFDC",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142806",
+      "title": "Food Stamps",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142807",
+      "title": "SSI or other",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142808",
+      "title": "Total welfare",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142809",
+      "title": "SSDI",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 7,
+      "recoveredCount": 7,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142810",
+      "title": "Recipiency history",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3373,
+      "recoveredCount": 3373,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142811",
+      "title": "Weekly and monthly arrays",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3373,
+      "recoveredCount": 3373,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142812",
+      "title": "Unemployment insurance",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1098,
+      "recoveredCount": 1098,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142813",
+      "title": "Youth",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 549,
+      "recoveredCount": 549,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142814",
+      "title": "Spouse or partner",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 549,
+      "recoveredCount": 549,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142815",
+      "title": "AFDC",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 548,
+      "recoveredCount": 548,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142816",
+      "title": "Food stamps",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 549,
+      "recoveredCount": 549,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142817",
+      "title": "SSI",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 549,
+      "recoveredCount": 549,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142818",
+      "title": "SSDI",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 80,
+      "recoveredCount": 80,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142819",
+      "title": "Fill indicators",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 549,
+      "recoveredCount": 549,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142820",
+      "title": "COVID",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142821",
+      "title": "Health",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 3651,
+      "recoveredCount": 3651,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142822",
+      "title": "Physical Characteristics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 43,
+      "recoveredCount": 43,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142823",
+      "title": "Height",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142824",
+      "title": "Weight",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 24,
+      "recoveredCount": 24,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142825",
+      "title": "Eye & hair color",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142826",
+      "title": "Health conditions",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 425,
+      "recoveredCount": 425,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142827",
+      "title": "Youth",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 217,
+      "recoveredCount": 217,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142828",
+      "title": "Asthma",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 50,
+      "recoveredCount": 50,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142829",
+      "title": "Conditions",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 114,
+      "recoveredCount": 114,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142830",
+      "title": "General",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142831",
+      "title": "40+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 40,
+      "recoveredCount": 40,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142832",
+      "title": "50+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142833",
+      "title": "60+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 23,
+      "recoveredCount": 23,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142834",
+      "title": "Functioning (SF-12)",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 42,
+      "recoveredCount": 42,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142835",
+      "title": "40+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142836",
+      "title": "50+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142837",
+      "title": "60+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142838",
+      "title": "Pain",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142839",
+      "title": "Parent",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 75,
+      "recoveredCount": 75,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142840",
+      "title": "40+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 20,
+      "recoveredCount": 20,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142841",
+      "title": "50+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 29,
+      "recoveredCount": 29,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142842",
+      "title": "60+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 26,
+      "recoveredCount": 26,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142843",
+      "title": "Family members",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 133,
+      "recoveredCount": 133,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142844",
+      "title": "Mental health",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 104,
+      "recoveredCount": 104,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142845",
+      "title": "Depression scale",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 23,
+      "recoveredCount": 23,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142846",
+      "title": "Satisfaction",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142847",
+      "title": "Diener",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142848",
+      "title": "Anxiety",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142849",
+      "title": "Loneliness",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142850",
+      "title": "40+section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 9,
+      "recoveredCount": 9,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142851",
+      "title": "50+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 22,
+      "recoveredCount": 22,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142852",
+      "title": "60+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 40,
+      "recoveredCount": 40,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142853",
+      "title": "Health care usage",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 413,
+      "recoveredCount": 413,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142854",
+      "title": "Illnesses, injuries or hospitalization",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 288,
+      "recoveredCount": 288,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142855",
+      "title": "General",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 145,
+      "recoveredCount": 145,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142856",
+      "title": "40+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 59,
+      "recoveredCount": 59,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142857",
+      "title": "50+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 44,
+      "recoveredCount": 44,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142858",
+      "title": "60+ section",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 40,
+      "recoveredCount": 40,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142859",
+      "title": "Access",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142860",
+      "title": "General",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142861",
+      "title": "Preventive",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 122,
+      "recoveredCount": 122,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142862",
+      "title": "General",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 122,
+      "recoveredCount": 122,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142863",
+      "title": "Health Insurance",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 854,
+      "recoveredCount": 854,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142864",
+      "title": "Coverage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 305,
+      "recoveredCount": 305,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142865",
+      "title": "Source",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 353,
+      "recoveredCount": 353,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142866",
+      "title": "Employer provided coverage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 172,
+      "recoveredCount": 172,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142867",
+      "title": "Participation",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 86,
+      "recoveredCount": 86,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142868",
+      "title": "Health behaviors",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 673,
+      "recoveredCount": 673,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142869",
+      "title": "Diet",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 79,
+      "recoveredCount": 79,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142870",
+      "title": "Exercise",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 130,
+      "recoveredCount": 130,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142871",
+      "title": "Sleep",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 37,
+      "recoveredCount": 37,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142872",
+      "title": "Dental",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 38,
+      "recoveredCount": 38,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142873",
+      "title": "Eye care",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 18,
+      "recoveredCount": 18,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142874",
+      "title": "Substance use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 371,
+      "recoveredCount": 371,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142875",
+      "title": "Smoking",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142876",
+      "title": "Ever or any smoking",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142877",
+      "title": "Age 1st time smoked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142878",
+      "title": "Frequency",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142879",
+      "title": "Alcohol",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 72,
+      "recoveredCount": 72,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142880",
+      "title": "Ever or any drinking",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142881",
+      "title": "Age 1st drink",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142882",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142883",
+      "title": "Frequency of drinking",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 55,
+      "recoveredCount": 55,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142884",
+      "title": "Others present during alcohol questions",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142885",
+      "title": "Age 1st drink",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142886",
+      "title": "Arrest",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142887",
+      "title": "Marijuana",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 169,
+      "recoveredCount": 169,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142888",
+      "title": "Any use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 74,
+      "recoveredCount": 74,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142889",
+      "title": "Ever use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142890",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142891",
+      "title": "Date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 67,
+      "recoveredCount": 67,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142892",
+      "title": "1st use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 7,
+      "recoveredCount": 7,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142893",
+      "title": "Age 1st use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142894",
+      "title": "Date of 1st use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142895",
+      "title": "Pregnancy",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 74,
+      "recoveredCount": 74,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142896",
+      "title": "Before",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 59,
+      "recoveredCount": 59,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142897",
+      "title": "During",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142898",
+      "title": "# of times past year",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142899",
+      "title": "Date most recent use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142900",
+      "title": "# of times last 4 weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142901",
+      "title": "Cocaine or other drugs",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 122,
+      "recoveredCount": 122,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142902",
+      "title": "Any use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142903",
+      "title": "Ever or any use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142904",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142905",
+      "title": "During work hours",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142906",
+      "title": "Any",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142907",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142908",
+      "title": "Pregnancy",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 69,
+      "recoveredCount": 69,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142909",
+      "title": "Before pregnancy",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 59,
+      "recoveredCount": 59,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142910",
+      "title": "During pregnancy",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142911",
+      "title": "Age 1st use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142912",
+      "title": "Date most recent use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142913",
+      "title": "# of times last 4 weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142914",
+      "title": "Method",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142915",
+      "title": "Work-related health",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 929,
+      "recoveredCount": 929,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142916",
+      "title": "Health limitations",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 394,
+      "recoveredCount": 394,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142917",
+      "title": "Work-related injury",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 508,
+      "recoveredCount": 508,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142918",
+      "title": "Nature of injury",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 244,
+      "recoveredCount": 244,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142919",
+      "title": "Work missed",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 267,
+      "recoveredCount": 267,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142920",
+      "title": "Worker's compensation",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 54,
+      "recoveredCount": 54,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142921",
+      "title": "Physical requirements",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 27,
+      "recoveredCount": 27,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142922",
+      "title": "Cognition",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 240,
+      "recoveredCount": 240,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142923",
+      "title": "Self-assess memory",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142924",
+      "title": "Word recall",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 195,
+      "recoveredCount": 195,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142925",
+      "title": "Backward counting",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 23,
+      "recoveredCount": 23,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142926",
+      "title": "Serial 7s",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142927",
+      "title": "Animal naming",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142928",
+      "title": "Date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142929",
+      "title": "President VP",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142930",
+      "title": "Naming objects",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142931",
+      "title": "COVID",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142932",
+      "title": "Caregiving",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 133,
+      "recoveredCount": 133,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142933",
+      "title": "Attitudes, Expectations & Non-cognitive Tests",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 1200,
+      "recoveredCount": 1200,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142934",
+      "title": "Attitudes",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 349,
+      "recoveredCount": 349,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142935",
+      "title": "School",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142936",
+      "title": "Personality",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 77,
+      "recoveredCount": 77,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142937",
+      "title": "Religiosity",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 89,
+      "recoveredCount": 89,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142938",
+      "title": "Government responsibility",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142939",
+      "title": "Occupational",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 36,
+      "recoveredCount": 36,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142940",
+      "title": "Occupational aspirations",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 27,
+      "recoveredCount": 27,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142941",
+      "title": "Other's attitude",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 9,
+      "recoveredCount": 9,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142942",
+      "title": "Perceived Discrimination",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142943",
+      "title": "Risk",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 62,
+      "recoveredCount": 62,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142944",
+      "title": "Time preference",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142945",
+      "title": "Self-esteem",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 23,
+      "recoveredCount": 23,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142946",
+      "title": "Woman's Role",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 32,
+      "recoveredCount": 32,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142947",
+      "title": "Children desired",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142948",
+      "title": "Expectations",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 530,
+      "recoveredCount": 530,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142949",
+      "title": "Occupational",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 119,
+      "recoveredCount": 119,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142950",
+      "title": "Occupational",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142951",
+      "title": "Occupational risk",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142952",
+      "title": "Reservation wage",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142953",
+      "title": "Discrimination",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 69,
+      "recoveredCount": 69,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142954",
+      "title": "Social security",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 17,
+      "recoveredCount": 17,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142955",
+      "title": "Family",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 18,
+      "recoveredCount": 18,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142956",
+      "title": "Education",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142957",
+      "title": "AIDS",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142958",
+      "title": "Retirement",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 356,
+      "recoveredCount": 356,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142959",
+      "title": "Expected retirement age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142960",
+      "title": "How R defines retirement",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 60,
+      "recoveredCount": 60,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142961",
+      "title": "Income expectations",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 47,
+      "recoveredCount": 47,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142962",
+      "title": "Probability working at given age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 26,
+      "recoveredCount": 26,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142963",
+      "title": "Retirement preparation",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 47,
+      "recoveredCount": 47,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142964",
+      "title": "Whether job covered by Social Security",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142965",
+      "title": "Whether worked since DLI",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 142,
+      "recoveredCount": 142,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142966",
+      "title": "Other expectations",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 21,
+      "recoveredCount": 21,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142967",
+      "title": "Activities",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 305,
+      "recoveredCount": 305,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142968",
+      "title": "Time use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 216,
+      "recoveredCount": 216,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142969",
+      "title": "During summer",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142970",
+      "title": "Work related",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 48,
+      "recoveredCount": 48,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142971",
+      "title": "School related",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 42,
+      "recoveredCount": 42,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142972",
+      "title": "Training",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 83,
+      "recoveredCount": 83,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142973",
+      "title": "Sleeping",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142974",
+      "title": "Other",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142975",
+      "title": "Political participation",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142976",
+      "title": "Community participation & volunteerism",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 42,
+      "recoveredCount": 42,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142977",
+      "title": "Internet",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142978",
+      "title": "Financial Literacy",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 37,
+      "recoveredCount": 37,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142979",
+      "title": "Crime & Substance Use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 434,
+      "recoveredCount": 434,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142980",
+      "title": "Crime",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 63,
+      "recoveredCount": 63,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142981",
+      "title": "Criminal activity",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142982",
+      "title": "Run away",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142983",
+      "title": "Con someone",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142984",
+      "title": "Assault",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142985",
+      "title": "Destroy property",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142986",
+      "title": "Gambling",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142987",
+      "title": "Sold or held stolen property",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142988",
+      "title": "Steal less than $50",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142989",
+      "title": "Steal more than $50",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142990",
+      "title": "Shoplift",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142991",
+      "title": "Auto theft",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142992",
+      "title": "Breaking & entering",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142993",
+      "title": "Sell illegal drugs",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142994",
+      "title": "Attack someone",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142995",
+      "title": "Stopped by police",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142996",
+      "title": "Ever stopped",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142997",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142998",
+      "title": "Age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "142999",
+      "title": "Charges",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 25,
+      "recoveredCount": 25,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143000",
+      "title": "Any charges",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 7,
+      "recoveredCount": 7,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143001",
+      "title": "Any charges",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143002",
+      "title": "Age at 1st charge",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143003",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143004",
+      "title": "Date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143005",
+      "title": "Assault",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143006",
+      "title": "Robbery",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143007",
+      "title": "Theft",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143008",
+      "title": "Destruction of property",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143009",
+      "title": "Other property crime",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143010",
+      "title": "Gambling",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143011",
+      "title": "Posession of illegal drugs",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143012",
+      "title": "Selling illegal drugs",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143013",
+      "title": "Major traffic offense",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143014",
+      "title": "Other offense",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143015",
+      "title": "Conviction or guilty plea",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143016",
+      "title": "Any charges",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143017",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143018",
+      "title": "Date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143019",
+      "title": "Age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143020",
+      "title": "Sentencing",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143021",
+      "title": "Correctional facility",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143022",
+      "title": "Correctional facility",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143023",
+      "title": "Stop date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143024",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143025",
+      "title": "Probation",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143026",
+      "title": "Any probation",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143027",
+      "title": "Stop date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143028",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143029",
+      "title": "Counseling",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143030",
+      "title": "Any counseling",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143031",
+      "title": "Age at referral",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143032",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143033",
+      "title": "Stop date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143034",
+      "title": "Substance use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 371,
+      "recoveredCount": 371,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143035",
+      "title": "Smoking",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143036",
+      "title": "Ever or any smoking",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143037",
+      "title": "Age 1st time smoked",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143038",
+      "title": "Frequency",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143039",
+      "title": "Alcohol",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 72,
+      "recoveredCount": 72,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143040",
+      "title": "Ever or any drinking",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143041",
+      "title": "Age 1st drink",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143042",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143043",
+      "title": "Frequency of drinking",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 55,
+      "recoveredCount": 55,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143044",
+      "title": "Others present during alcohol questions",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 13,
+      "recoveredCount": 13,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143045",
+      "title": "Age 1st drink",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143046",
+      "title": "Arrest",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143047",
+      "title": "Marijuana",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 169,
+      "recoveredCount": 169,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143048",
+      "title": "Any use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 74,
+      "recoveredCount": 74,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143049",
+      "title": "Ever use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143050",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143051",
+      "title": "Date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 67,
+      "recoveredCount": 67,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143052",
+      "title": "1st use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 7,
+      "recoveredCount": 7,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143053",
+      "title": "Age 1st use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143054",
+      "title": "Date of 1st use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143055",
+      "title": "Pregnancy",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 74,
+      "recoveredCount": 74,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143056",
+      "title": "Before",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 59,
+      "recoveredCount": 59,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143057",
+      "title": "During",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 15,
+      "recoveredCount": 15,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143058",
+      "title": "# of times past year",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143059",
+      "title": "Date most recent use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143060",
+      "title": "# of times last 4 weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143061",
+      "title": "Cocaine or other drugs",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 122,
+      "recoveredCount": 122,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143062",
+      "title": "Any use",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 14,
+      "recoveredCount": 14,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143063",
+      "title": "Ever or any use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143064",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 11,
+      "recoveredCount": 11,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143065",
+      "title": "During work hours",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143066",
+      "title": "Any",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143067",
+      "title": "# of times",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 2,
+      "recoveredCount": 2,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143068",
+      "title": "Pregnancy",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 69,
+      "recoveredCount": 69,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143069",
+      "title": "Before pregnancy",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 59,
+      "recoveredCount": 59,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143070",
+      "title": "During pregnancy",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143071",
+      "title": "Age 1st use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143072",
+      "title": "Date most recent use",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143073",
+      "title": "# of times last 4 weeks",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143074",
+      "title": "Method",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 5,
+      "recoveredCount": 5,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143075",
+      "title": "Survey Methodology",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 453,
+      "recoveredCount": 453,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143076",
+      "title": "Summary measures",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 243,
+      "recoveredCount": 243,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143077",
+      "title": "Interview date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 46,
+      "recoveredCount": 46,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143078",
+      "title": "Sampling weights",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 60,
+      "recoveredCount": 60,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143079",
+      "title": "Sampling weights",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143080",
+      "title": "Cross sectional weights",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143081",
+      "title": "Sample type",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 1,
+      "recoveredCount": 1,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143082",
+      "title": "Reason for non-interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 29,
+      "recoveredCount": 29,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143083",
+      "title": "% of Questions Refused",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143084",
+      "title": "% of Questions Don't Know",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 10,
+      "recoveredCount": 10,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143085",
+      "title": "# of responses",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143086",
+      "title": "Incentives",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 27,
+      "recoveredCount": 27,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143087",
+      "title": "Interview attempts and contacts",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 25,
+      "recoveredCount": 25,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143088",
+      "title": "# interviewers on case",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143089",
+      "title": "Additional locating efforts",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143090",
+      "title": "Ever refusal",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143091",
+      "title": "Case review outcome",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143092",
+      "title": "Replicate group",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143093",
+      "title": "Disposition date",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 8,
+      "recoveredCount": 8,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143094",
+      "title": "Interviewer quality",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143095",
+      "title": "Interviewer Characteristics",
+      "nodeType": "internal",
+      "membershipProvenance": "investigator-descendant-union",
+      "expectedCount": 210,
+      "recoveredCount": 210,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143096",
+      "title": "Interviewer ID",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143097",
+      "title": "Position",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143098",
+      "title": "Characteristics available",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143099",
+      "title": "Age",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 26,
+      "recoveredCount": 26,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143100",
+      "title": "Race",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143101",
+      "title": "Ethnicity",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143102",
+      "title": "Sex",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143103",
+      "title": "Education",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 30,
+      "recoveredCount": 30,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143104",
+      "title": "Occupation",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143105",
+      "title": "Experience",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 4,
+      "recoveredCount": 4,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143106",
+      "title": "Date start work in round",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 6,
+      "recoveredCount": 6,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143107",
+      "title": "Date stop work in round",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 9,
+      "recoveredCount": 9,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143108",
+      "title": "Average hours per completed interview",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143109",
+      "title": "Speaks Spanish",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 3,
+      "recoveredCount": 3,
+      "status": "passed"
+    },
+    {
+      "nodeId": "143110",
+      "title": "# years interviewed R",
+      "nodeType": "leaf",
+      "membershipProvenance": "investigator-direct",
+      "expectedCount": 26,
+      "recoveredCount": 26,
+      "status": "passed"
+    }
+  ]
+}

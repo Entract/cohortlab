@@ -4,7 +4,7 @@
       "id": "t-001",
       "title": "Finalize CohortLab plan and Git baseline",
       "description": "Reconcile the planning pack to the approved NLSY79-only, conversation-first architecture; move approved documents into plan/docs with valid frontmatter; preserve source planning inputs; initialize a safely ignored public Git repository; and seed the dependency-aware implementation board.",
-      "status": "in-progress",
+      "status": "done",
       "dependsOn": [],
       "assignee": "codex",
       "category": "orchestrator",
@@ -16,7 +16,31 @@
         "plan/tasks.json"
       ],
       "canParallelize": false,
-      "planDoc": "README.md"
+      "planDoc": "README.md",
+      "completedCommit": "baecb6a90590bc298d142719ef62d3e47357ebfe"
+    },
+    {
+      "id": "t-015",
+      "title": "Recover official Investigator hierarchy memberships",
+      "description": "Import and validate the recovered 768-node NLSY79 Investigator hierarchy as source-provided metadata, then build a one-time resumable exporter that replays the public Investigator TREENODE request for every leaf with All Variables enabled, sequential rate limiting, CSRF/session recovery and cached checkpoints; preserve many-to-many node-to-RNUM edges, derive internal-node membership by descendant union, validate every leaf and internal-node count against its hierarchy label, and fail closed rather than invent inferred memberships when recovery is incomplete.",
+      "status": "in-progress",
+      "dependsOn": [
+        "t-001"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "nlsy79_investigator_hierarchy.json",
+        "data/metadata/nlsy79/investigator/**",
+        "scripts/investigator/**",
+        "tests/investigator/**",
+        "plan/docs/04_USER_JOURNEYS_AND_UX.md",
+        "plan/docs/07_DATA_INGESTION_AND_STORAGE.md",
+        "plan/docs/08_METADATA_AND_SEMANTIC_VARIABLE_GRAPH.md",
+        "plan/tasks.json"
+      ],
+      "canParallelize": false,
+      "planDoc": "08_METADATA_AND_SEMANTIC_VARIABLE_GRAPH.md"
     },
     {
       "id": "t-002",
@@ -43,10 +67,11 @@
     {
       "id": "t-003",
       "title": "Ingest and index NLSY79 metadata safely",
-      "description": "Implement safe ZIP inspection, immutable source registration and SHA-256, durable ingestion jobs, NLSY79 SDF/CDB/RNUM metadata parsing, canonical SQLite storage, FTS indexes, archive health checks, and synthetic/real anchor validation without converting the respondent matrix.",
+      "description": "Implement safe ZIP inspection, immutable source registration and SHA-256, durable ingestion jobs, NLSY79 SDF/CDB/RNUM metadata parsing, ingestion of the validated official Investigator hierarchy and memberships, canonical SQLite storage, FTS indexes, archive health checks, and synthetic/real anchor validation without converting the respondent matrix.",
       "status": "pending",
       "dependsOn": [
-        "t-002"
+        "t-002",
+        "t-015"
       ],
       "assignee": "codex",
       "category": "feature",
@@ -63,7 +88,7 @@
     {
       "id": "t-004",
       "title": "Build the provenance-labelled hierarchy and retrieval UI",
-      "description": "Create the Investigator-style NLSY79 hierarchy, source/curated/inferred provenance model, versioned variable families, family-first FTS ranking, direct browse/search experience, documentation inspector, bounded catalogue API, and validation for contraception and fertility anchors without embeddings.",
+      "description": "Render the official Investigator NLSY79 hierarchy and node memberships as source provenance, add curated or inferred family overlays only for explicitly unrecovered relationships, and implement family-first FTS ranking, direct browse/search, documentation inspection, bounded catalogue APIs, and contraception/fertility anchor validation without embeddings.",
       "status": "pending",
       "dependsOn": [
         "t-003"
@@ -292,5 +317,5 @@
       "planDoc": "16_BUILD_WEEK_DEMO_AND_SUBMISSION.md"
     }
   ],
-  "nextId": 15
+  "nextId": 16
 }

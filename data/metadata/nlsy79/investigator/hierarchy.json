@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "142343",
+    "parent": "#",
+    "label": "Education, Training & Achievement Scores(972 variables)"
+  },
+  {
+    "id": "142344",
+    "parent": "142343",
+    "label": "Education(896 variables)"
+  },
+  {
+    "id": "142345",
+    "parent": "142344",
+    "label": "Summary measures(896 variables)"
+  },
+  {
+    "id": "142346",
+    "parent": "142345",
+    "label": "All schools(315 variables)"
+  },
+  {
+    "id": "142347",
+    "parent": "142346",
+    "label": "By year(315 variables)"
+  },
+  {
+    "id": "142348",
+    "parent": "142347",
+    "label": "Highest grade completed(57 variables)"
+  },
+  {
+    "id": "142349",
+    "parent": "142347",
+    "label": "Enrollment status(22 variables)"
+  },
+  {
+    "id": "142350",
+    "parent": "142347",
+    "label": "Dates of diploma or degree(176 variables)"
+  },
+  {
+    "id": "142351",
+    "parent": "142347",
+    "label": "Reason left school(31 variables)"
+  },
+  {
+    "id": "142352",
+    "parent": "142347",
+    "label": "Highest grade attended(29 variables)"
+  },
+  {
+    "id": "142353",
+    "parent": "142345",
+    "label": "Primary & secondary school(450 variables)"
+  },
+  {
+    "id": "142354",
+    "parent": "142353",
+    "label": "Head start or preschool(2 variables)"
+  },
+  {
+    "id": "142355",
+    "parent": "142353",
+    "label": "High school(26 variables)"
+  },
+  {
+    "id": "142356",
+    "parent": "142355",
+    "label": "Participation in activities(26 variables)"
+  },
+  {
+    "id": "142357",
+    "parent": "142353",
+    "label": "School_transcript surveys(422 variables)"
+  },
+  {
+    "id": "142358",
+    "parent": "142357",
+    "label": "Background(39 variables)"
+  },
+  {
+    "id": "142359",
+    "parent": "142357",
+    "label": "Tests(63 variables)"
+  },
+  {
+    "id": "142360",
+    "parent": "142357",
+    "label": "Grades and classes transcript(320 variables)"
+  },
+  {
+    "id": "142361",
+    "parent": "142345",
+    "label": "College(131 variables)"
+  },
+  {
+    "id": "142362",
+    "parent": "142361",
+    "label": "Credits(64 variables)"
+  },
+  {
+    "id": "142363",
+    "parent": "142361",
+    "label": "Full or part time(67 variables)"
+  },
+  {
+    "id": "142364",
+    "parent": "142343",
+    "label": "Training(73 variables)"
+  },
+  {
+    "id": "142365",
+    "parent": "142364",
+    "label": "Any training spells(73 variables)"
+  },
+  {
+    "id": "142366",
+    "parent": "142365",
+    "label": "Continuing(37 variables)"
+  },
+  {
+    "id": "142367",
+    "parent": "142365",
+    "label": "New(36 variables)"
+  },
+  {
+    "id": "142368",
+    "parent": "142343",
+    "label": "Achievement tests(3 variables)"
+  },
+  {
+    "id": "142369",
+    "parent": "142368",
+    "label": "ASVAB(3 variables)"
+  },
+  {
+    "id": "142370",
+    "parent": "142369",
+    "label": "AFQT score(3 variables)"
+  },
+  {
+    "id": "142371",
+    "parent": "#",
+    "label": "Employment(58398 variables)"
+  },
+  {
+    "id": "142372",
+    "parent": "142371",
+    "label": "Summary measures(1949 variables)"
+  },
+  {
+    "id": "142373",
+    "parent": "142372",
+    "label": "Cumulative(30 variables)"
+  },
+  {
+    "id": "142374",
+    "parent": "142373",
+    "label": "# of jobs held(30 variables)"
+  },
+  {
+    "id": "142375",
+    "parent": "142372",
+    "label": "Since date of last interview (DLI)(270 variables)"
+  },
+  {
+    "id": "142376",
+    "parent": "142375",
+    "label": "# of jobs held(30 variables)"
+  },
+  {
+    "id": "142377",
+    "parent": "142375",
+    "label": "Weeks worked(30 variables)"
+  },
+  {
+    "id": "142378",
+    "parent": "142375",
+    "label": "Hours worked(30 variables)"
+  },
+  {
+    "id": "142379",
+    "parent": "142375",
+    "label": "Weeks unemployed(30 variables)"
+  },
+  {
+    "id": "142380",
+    "parent": "142375",
+    "label": "Weeks out of labor force(30 variables)"
+  },
+  {
+    "id": "142381",
+    "parent": "142375",
+    "label": "Weeks in armed forces(30 variables)"
+  },
+  {
+    "id": "142382",
+    "parent": "142375",
+    "label": "Weeks(30 variables)"
+  },
+  {
+    "id": "142383",
+    "parent": "142375",
+    "label": "Weeks unaccounted for(30 variables)"
+  },
+  {
+    "id": "142384",
+    "parent": "142375",
+    "label": "Weeks unaccounted not split(30 variables)"
+  },
+  {
+    "id": "142385",
+    "parent": "142372",
+    "label": "Last calendar year(239 variables)"
+  },
+  {
+    "id": "142386",
+    "parent": "142385",
+    "label": "# jobs held(30 variables)"
+  },
+  {
+    "id": "142387",
+    "parent": "142385",
+    "label": "Weeks worked(30 variables)"
+  },
+  {
+    "id": "142388",
+    "parent": "142385",
+    "label": "Hours worked(30 variables)"
+  },
+  {
+    "id": "142389",
+    "parent": "142385",
+    "label": "Weeks unemployed(30 variables)"
+  },
+  {
+    "id": "142390",
+    "parent": "142385",
+    "label": "Weeks unemployed not split(30 variables)"
+  },
+  {
+    "id": "142391",
+    "parent": "142385",
+    "label": "Weeks out of labor force(30 variables)"
+  },
+  {
+    "id": "142392",
+    "parent": "142385",
+    "label": "Weeks in armed forces(29 variables)"
+  },
+  {
+    "id": "142393",
+    "parent": "142385",
+    "label": "Weeks unaccounted for(30 variables)"
+  },
+  {
+    "id": "142394",
+    "parent": "142372",
+    "label": "By year(144 variables)"
+  },
+  {
+    "id": "142395",
+    "parent": "142394",
+    "label": "Annual wages and earnings(106 variables)"
+  },
+  {
+    "id": "142396",
+    "parent": "142394",
+    "label": "Employment status recode(38 variables)"
+  },
+  {
+    "id": "142397",
+    "parent": "142372",
+    "label": "By job(1151 variables)"
+  },
+  {
+    "id": "142398",
+    "parent": "142397",
+    "label": "Previous job #(145 variables)"
+  },
+  {
+    "id": "142399",
+    "parent": "142397",
+    "label": "Weeks worked (tenure)(150 variables)"
+  },
+  {
+    "id": "142400",
+    "parent": "142397",
+    "label": "Hours worked(477 variables)"
+  },
+  {
+    "id": "142401",
+    "parent": "142397",
+    "label": "Hourly wages(166 variables)"
+  },
+  {
+    "id": "142402",
+    "parent": "142397",
+    "label": "Employer link(213 variables)"
+  },
+  {
+    "id": "142403",
+    "parent": "142372",
+    "label": "Status at date of interview(115 variables)"
+  },
+  {
+    "id": "142404",
+    "parent": "142371",
+    "label": "Employment history(14274 variables)"
+  },
+  {
+    "id": "142405",
+    "parent": "142404",
+    "label": "Weekly arrays(12594 variables)"
+  },
+  {
+    "id": "142406",
+    "parent": "142405",
+    "label": "Employment status(2385 variables)"
+  },
+  {
+    "id": "142407",
+    "parent": "142405",
+    "label": "Hours worked(2385 variables)"
+  },
+  {
+    "id": "142408",
+    "parent": "142405",
+    "label": "Dual jobs(7824 variables)"
+  },
+  {
+    "id": "142409",
+    "parent": "142408",
+    "label": "1st job(2384 variables)"
+  },
+  {
+    "id": "142410",
+    "parent": "142408",
+    "label": "2nd job(2374 variables)"
+  },
+  {
+    "id": "142411",
+    "parent": "142408",
+    "label": "3rd job(2185 variables)"
+  },
+  {
+    "id": "142412",
+    "parent": "142408",
+    "label": "4th job(881 variables)"
+  },
+  {
+    "id": "142413",
+    "parent": "142404",
+    "label": "By job(1612 variables)"
+  },
+  {
+    "id": "142414",
+    "parent": "142413",
+    "label": "Job dates(300 variables)"
+  },
+  {
+    "id": "142415",
+    "parent": "142414",
+    "label": "Start continuous week(150 variables)"
+  },
+  {
+    "id": "142416",
+    "parent": "142414",
+    "label": "Stop continuous week(150 variables)"
+  },
+  {
+    "id": "142417",
+    "parent": "142413",
+    "label": "Within-job gaps(972 variables)"
+  },
+  {
+    "id": "142418",
+    "parent": "142417",
+    "label": "Start continuous week(486 variables)"
+  },
+  {
+    "id": "142419",
+    "parent": "142417",
+    "label": "Stop continuous week(486 variables)"
+  },
+  {
+    "id": "142420",
+    "parent": "142413",
+    "label": "Between-job gaps(340 variables)"
+  },
+  {
+    "id": "142421",
+    "parent": "142420",
+    "label": "Start continuous week(170 variables)"
+  },
+  {
+    "id": "142422",
+    "parent": "142420",
+    "label": "Stop continuous week(170 variables)"
+  },
+  {
+    "id": "142423",
+    "parent": "142404",
+    "label": "Military spells(68 variables)"
+  },
+  {
+    "id": "142424",
+    "parent": "142423",
+    "label": "Start continuous week(34 variables)"
+  },
+  {
+    "id": "142425",
+    "parent": "142423",
+    "label": "Stop continuous week(34 variables)"
+  },
+  {
+    "id": "142426",
+    "parent": "142371",
+    "label": "Employer-specific characteristics(3800 variables)"
+  },
+  {
+    "id": "142427",
+    "parent": "142426",
+    "label": "Industry(179 variables)"
+  },
+  {
+    "id": "142428",
+    "parent": "142427",
+    "label": "1970 census codes(163 variables)"
+  },
+  {
+    "id": "142429",
+    "parent": "142427",
+    "label": "1980 census codes(16 variables)"
+  },
+  {
+    "id": "142430",
+    "parent": "142427",
+    "label": "2000 census codes(65 variables)"
+  },
+  {
+    "id": "142431",
+    "parent": "142426",
+    "label": "Occupation(179 variables)"
+  },
+  {
+    "id": "142432",
+    "parent": "142431",
+    "label": "1970 census codes(163 variables)"
+  },
+  {
+    "id": "142433",
+    "parent": "142431",
+    "label": "1980 census codes(16 variables)"
+  },
+  {
+    "id": "142434",
+    "parent": "142431",
+    "label": "2000 census codes(65 variables)"
+  },
+  {
+    "id": "142435",
+    "parent": "142426",
+    "label": "Job dates(1267 variables)"
+  },
+  {
+    "id": "142436",
+    "parent": "142435",
+    "label": "Currently working(323 variables)"
+  },
+  {
+    "id": "142437",
+    "parent": "142435",
+    "label": "Start date(472 variables)"
+  },
+  {
+    "id": "142438",
+    "parent": "142435",
+    "label": "Stop date(472 variables)"
+  },
+  {
+    "id": "142439",
+    "parent": "142426",
+    "label": "Military information(117 variables)"
+  },
+  {
+    "id": "142440",
+    "parent": "142439",
+    "label": "Enlistment(36 variables)"
+  },
+  {
+    "id": "142441",
+    "parent": "142439",
+    "label": "Pay grade(81 variables)"
+  },
+  {
+    "id": "142442",
+    "parent": "142426",
+    "label": "CPS job indicator(236 variables)"
+  },
+  {
+    "id": "142443",
+    "parent": "142426",
+    "label": "Class of worker (job type)(169 variables)"
+  },
+  {
+    "id": "142444",
+    "parent": "142426",
+    "label": "Government worker(154 variables)"
+  },
+  {
+    "id": "142445",
+    "parent": "142426",
+    "label": "Work Arrangement(129 variables)"
+  },
+  {
+    "id": "142446",
+    "parent": "142426",
+    "label": "Union(185 variables)"
+  },
+  {
+    "id": "142447",
+    "parent": "142426",
+    "label": "Why left(205 variables)"
+  },
+  {
+    "id": "142448",
+    "parent": "142426",
+    "label": "New job lined up(145 variables)"
+  },
+  {
+    "id": "142449",
+    "parent": "142426",
+    "label": "Receive severance pay(75 variables)"
+  },
+  {
+    "id": "142450",
+    "parent": "142426",
+    "label": "Firm size(115 variables)"
+  },
+  {
+    "id": "142451",
+    "parent": "142426",
+    "label": "Promotion or position change(135 variables)"
+  },
+  {
+    "id": "142452",
+    "parent": "142426",
+    "label": "Job Skills(77 variables)"
+  },
+  {
+    "id": "142453",
+    "parent": "142426",
+    "label": "Job Stress(85 variables)"
+  },
+  {
+    "id": "142454",
+    "parent": "142426",
+    "label": "Ageism(20 variables)"
+  },
+  {
+    "id": "142455",
+    "parent": "142426",
+    "label": "Early out(30 variables)"
+  },
+  {
+    "id": "142456",
+    "parent": "142426",
+    "label": "Universe restrictions(298 variables)"
+  },
+  {
+    "id": "142457",
+    "parent": "142456",
+    "label": "Weeks(149 variables)"
+  },
+  {
+    "id": "142458",
+    "parent": "142456",
+    "label": "Hours(149 variables)"
+  },
+  {
+    "id": "142459",
+    "parent": "142371",
+    "label": "Employer Roster(38109 variables)"
+  },
+  {
+    "id": "142460",
+    "parent": "142459",
+    "label": "Job ids(3314 variables)"
+  },
+  {
+    "id": "142461",
+    "parent": "142460",
+    "label": "Job number at interview(1129 variables)"
+  },
+  {
+    "id": "142462",
+    "parent": "142460",
+    "label": "Job number in work status array(1129 variables)"
+  },
+  {
+    "id": "142463",
+    "parent": "142460",
+    "label": "Previous job #(989 variables)"
+  },
+  {
+    "id": "142464",
+    "parent": "142460",
+    "label": "Unique id(67 variables)"
+  },
+  {
+    "id": "142465",
+    "parent": "142459",
+    "label": "Job dates(8171 variables)"
+  },
+  {
+    "id": "142466",
+    "parent": "142465",
+    "label": "Original start date(134 variables)"
+  },
+  {
+    "id": "142467",
+    "parent": "142465",
+    "label": "Most recent stop date(134 variables)"
+  },
+  {
+    "id": "142468",
+    "parent": "142465",
+    "label": "Start date(2258 variables)"
+  },
+  {
+    "id": "142469",
+    "parent": "142465",
+    "label": "Stop date(2258 variables)"
+  },
+  {
+    "id": "142470",
+    "parent": "142465",
+    "label": "Start continuous week(1129 variables)"
+  },
+  {
+    "id": "142471",
+    "parent": "142465",
+    "label": "Stop continuous week(1129 variables)"
+  },
+  {
+    "id": "142472",
+    "parent": "142465",
+    "label": "Work at job at interview date(1129 variables)"
+  },
+  {
+    "id": "142473",
+    "parent": "142459",
+    "label": "Within-job gaps(11664 variables)"
+  },
+  {
+    "id": "142474",
+    "parent": "142473",
+    "label": "Any weeks not working(940 variables)"
+  },
+  {
+    "id": "142475",
+    "parent": "142473",
+    "label": "Reason not working(2838 variables)"
+  },
+  {
+    "id": "142476",
+    "parent": "142473",
+    "label": "Any weeks looking for work(1694 variables)"
+  },
+  {
+    "id": "142477",
+    "parent": "142473",
+    "label": "# weeks not looking for work(428 variables)"
+  },
+  {
+    "id": "142478",
+    "parent": "142473",
+    "label": "Start continuous week(2882 variables)"
+  },
+  {
+    "id": "142479",
+    "parent": "142473",
+    "label": "Stop continuous week(2882 variables)"
+  },
+  {
+    "id": "142480",
+    "parent": "142459",
+    "label": "Job characteristics(14960 variables)"
+  },
+  {
+    "id": "142481",
+    "parent": "142480",
+    "label": "CPS job indicator(1129 variables)"
+  },
+  {
+    "id": "142482",
+    "parent": "142480",
+    "label": "Weeks worked (tenure)(2504 variables)"
+  },
+  {
+    "id": "142483",
+    "parent": "142482",
+    "label": "Total weeks (tenure)(1129 variables)"
+  },
+  {
+    "id": "142484",
+    "parent": "142482",
+    "label": "Work at job before last interview(1056 variables)"
+  },
+  {
+    "id": "142485",
+    "parent": "142482",
+    "label": "Months worked at job before last interview(319 variables)"
+  },
+  {
+    "id": "142486",
+    "parent": "142480",
+    "label": "Hours worked(2238 variables)"
+  },
+  {
+    "id": "142487",
+    "parent": "142486",
+    "label": "Per day(1109 variables)"
+  },
+  {
+    "id": "142488",
+    "parent": "142486",
+    "label": "Per week(1129 variables)"
+  },
+  {
+    "id": "142489",
+    "parent": "142480",
+    "label": "Wages(3365 variables)"
+  },
+  {
+    "id": "142490",
+    "parent": "142489",
+    "label": "Time rate(1126 variables)"
+  },
+  {
+    "id": "142491",
+    "parent": "142489",
+    "label": "Wage rate(1127 variables)"
+  },
+  {
+    "id": "142492",
+    "parent": "142489",
+    "label": "Hourly wages(1112 variables)"
+  },
+  {
+    "id": "142493",
+    "parent": "142480",
+    "label": "Industry(1108 variables)"
+  },
+  {
+    "id": "142494",
+    "parent": "142493",
+    "label": "1970 Census codes(534 variables)"
+  },
+  {
+    "id": "142495",
+    "parent": "142493",
+    "label": "2000 Census codes(574 variables)"
+  },
+  {
+    "id": "142496",
+    "parent": "142480",
+    "label": "Occupation(1106 variables)"
+  },
+  {
+    "id": "142497",
+    "parent": "142496",
+    "label": "1970 Census codes(534 variables)"
+  },
+  {
+    "id": "142498",
+    "parent": "142496",
+    "label": "2000 Census codes(572 variables)"
+  },
+  {
+    "id": "142499",
+    "parent": "142480",
+    "label": "Class of worker (job type)(1108 variables)"
+  },
+  {
+    "id": "142500",
+    "parent": "142480",
+    "label": "Government job(159 variables)"
+  },
+  {
+    "id": "142501",
+    "parent": "142480",
+    "label": "Union(1096 variables)"
+  },
+  {
+    "id": "142502",
+    "parent": "142480",
+    "label": "Why left job(1147 variables)"
+  },
+  {
+    "id": "142503",
+    "parent": "142502",
+    "label": "Most recent job(66 variables)"
+  },
+  {
+    "id": "142504",
+    "parent": "142502",
+    "label": "All jobs(1081 variables)"
+  },
+  {
+    "id": "142505",
+    "parent": "142371",
+    "label": "Business ownership(196 variables)"
+  },
+  {
+    "id": "142506",
+    "parent": "142505",
+    "label": "Summary measures(12 variables)"
+  },
+  {
+    "id": "142507",
+    "parent": "142506",
+    "label": "Cumulative(3 variables)"
+  },
+  {
+    "id": "142508",
+    "parent": "142506",
+    "label": "Family history(4 variables)"
+  },
+  {
+    "id": "142509",
+    "parent": "142506",
+    "label": "Patents(4 variables)"
+  },
+  {
+    "id": "142510",
+    "parent": "142506",
+    "label": "Entrepreneur(1 variables)"
+  },
+  {
+    "id": "142511",
+    "parent": "142505",
+    "label": "By business(184 variables)"
+  },
+  {
+    "id": "142512",
+    "parent": "142511",
+    "label": "Unique ID(47 variables)"
+  },
+  {
+    "id": "142513",
+    "parent": "142511",
+    "label": "Match quality(5 variables)"
+  },
+  {
+    "id": "142514",
+    "parent": "142511",
+    "label": "Business dates(30 variables)"
+  },
+  {
+    "id": "142515",
+    "parent": "142514",
+    "label": "Year established(5 variables)"
+  },
+  {
+    "id": "142516",
+    "parent": "142514",
+    "label": "Date ownership share(10 variables)"
+  },
+  {
+    "id": "142517",
+    "parent": "142514",
+    "label": "Current ownership share(5 variables)"
+  },
+  {
+    "id": "142518",
+    "parent": "142514",
+    "label": "Year ownership ended(10 variables)"
+  },
+  {
+    "id": "142519",
+    "parent": "142511",
+    "label": "Business acquisition(69 variables)"
+  },
+  {
+    "id": "142520",
+    "parent": "142519",
+    "label": "How acquired(5 variables)"
+  },
+  {
+    "id": "142521",
+    "parent": "142519",
+    "label": "Ever in related business(5 variables)"
+  },
+  {
+    "id": "142522",
+    "parent": "142519",
+    "label": "Source of money(40 variables)"
+  },
+  {
+    "id": "142523",
+    "parent": "142519",
+    "label": "Amount of money(19 variables)"
+  },
+  {
+    "id": "142524",
+    "parent": "142511",
+    "label": "Business characteristics(20 variables)"
+  },
+  {
+    "id": "142525",
+    "parent": "142524",
+    "label": "Legal form(5 variables)"
+  },
+  {
+    "id": "142526",
+    "parent": "142524",
+    "label": "Number of employees(5 variables)"
+  },
+  {
+    "id": "142527",
+    "parent": "142524",
+    "label": "Number of locations(5 variables)"
+  },
+  {
+    "id": "142528",
+    "parent": "142524",
+    "label": "Revenue(5 variables)"
+  },
+  {
+    "id": "142529",
+    "parent": "142511",
+    "label": "Ownership characteristics(8 variables)"
+  },
+  {
+    "id": "142530",
+    "parent": "142529",
+    "label": "Share(4 variables)"
+  },
+  {
+    "id": "142531",
+    "parent": "142529",
+    "label": "Family involvement(4 variables)"
+  },
+  {
+    "id": "142532",
+    "parent": "142511",
+    "label": "Business ending(10 variables)"
+  },
+  {
+    "id": "142533",
+    "parent": "142532",
+    "label": "How end(5 variables)"
+  },
+  {
+    "id": "142534",
+    "parent": "142532",
+    "label": "Share(5 variables)"
+  },
+  {
+    "id": "142535",
+    "parent": "142371",
+    "label": "COVID(70 variables)"
+  },
+  {
+    "id": "142536",
+    "parent": "#",
+    "label": "Household,  Geography & Demographics(3212 variables)"
+  },
+  {
+    "id": "142537",
+    "parent": "142536",
+    "label": "Household(2601 variables)"
+  },
+  {
+    "id": "142538",
+    "parent": "142537",
+    "label": "Summary measures(87 variables)"
+  },
+  {
+    "id": "142539",
+    "parent": "142538",
+    "label": "HH identification number(1 variables)"
+  },
+  {
+    "id": "142540",
+    "parent": "142538",
+    "label": "Other respondents in HH(10 variables)"
+  },
+  {
+    "id": "142541",
+    "parent": "142538",
+    "label": "Family size(30 variables)"
+  },
+  {
+    "id": "142542",
+    "parent": "142538",
+    "label": "Type of residence(33 variables)"
+  },
+  {
+    "id": "142543",
+    "parent": "142538",
+    "label": "Version of HH record(13 variables)"
+  },
+  {
+    "id": "142544",
+    "parent": "142543",
+    "label": "Screener(1 variables)"
+  },
+  {
+    "id": "142545",
+    "parent": "142543",
+    "label": "Current interview(7 variables)"
+  },
+  {
+    "id": "142546",
+    "parent": "142543",
+    "label": "Last interview(5 variables)"
+  },
+  {
+    "id": "142547",
+    "parent": "142537",
+    "label": "HH member-specific variables(2514 variables)"
+  },
+  {
+    "id": "142548",
+    "parent": "142547",
+    "label": "New since screener(15 variables)"
+  },
+  {
+    "id": "142549",
+    "parent": "142547",
+    "label": "Family unit number(413 variables)"
+  },
+  {
+    "id": "142550",
+    "parent": "142547",
+    "label": "Line number(15 variables)"
+  },
+  {
+    "id": "142551",
+    "parent": "142547",
+    "label": "Characteristics of HH members(1643 variables)"
+  },
+  {
+    "id": "142552",
+    "parent": "142551",
+    "label": "Age(413 variables)"
+  },
+  {
+    "id": "142553",
+    "parent": "142551",
+    "label": "Sex(413 variables)"
+  },
+  {
+    "id": "142554",
+    "parent": "142551",
+    "label": "Employed(382 variables)"
+  },
+  {
+    "id": "142555",
+    "parent": "142551",
+    "label": "Highest grade completed(404 variables)"
+  },
+  {
+    "id": "142556",
+    "parent": "142551",
+    "label": "Live in HH(31 variables)"
+  },
+  {
+    "id": "142557",
+    "parent": "142547",
+    "label": "Relationships between HH members(428 variables)"
+  },
+  {
+    "id": "142558",
+    "parent": "142557",
+    "label": "Relationship to youth(413 variables)"
+  },
+  {
+    "id": "142559",
+    "parent": "142557",
+    "label": "Relationship to head(15 variables)"
+  },
+  {
+    "id": "142560",
+    "parent": "142536",
+    "label": "Geography(519 variables)"
+  },
+  {
+    "id": "142561",
+    "parent": "142560",
+    "label": "Summary measures(117 variables)"
+  },
+  {
+    "id": "142562",
+    "parent": "142561",
+    "label": "Summary(5 variables)"
+  },
+  {
+    "id": "142563",
+    "parent": "142561",
+    "label": "Current residence in US(21 variables)"
+  },
+  {
+    "id": "142564",
+    "parent": "142561",
+    "label": "Region(30 variables)"
+  },
+  {
+    "id": "142565",
+    "parent": "142561",
+    "label": "MSA(30 variables)"
+  },
+  {
+    "id": "142566",
+    "parent": "142561",
+    "label": "Urban-rural(31 variables)"
+  },
+  {
+    "id": "142567",
+    "parent": "142560",
+    "label": "Migration(402 variables)"
+  },
+  {
+    "id": "142568",
+    "parent": "142567",
+    "label": "Migration history(402 variables)"
+  },
+  {
+    "id": "142569",
+    "parent": "142536",
+    "label": "Demographics(95 variables)"
+  },
+  {
+    "id": "142570",
+    "parent": "142569",
+    "label": "Sample identification code(1 variables)"
+  },
+  {
+    "id": "142571",
+    "parent": "142569",
+    "label": "Basic demographics(55 variables)"
+  },
+  {
+    "id": "142572",
+    "parent": "142571",
+    "label": "Age(35 variables)"
+  },
+  {
+    "id": "142573",
+    "parent": "142571",
+    "label": "Date of birth(4 variables)"
+  },
+  {
+    "id": "142574",
+    "parent": "142571",
+    "label": "Race and ethnicity(15 variables)"
+  },
+  {
+    "id": "142575",
+    "parent": "142571",
+    "label": "Sex(1 variables)"
+  },
+  {
+    "id": "142576",
+    "parent": "142569",
+    "label": "Citizenship(5 variables)"
+  },
+  {
+    "id": "142577",
+    "parent": "142569",
+    "label": "Characteristics of Rs mother or mother-figure(14 variables)"
+  },
+  {
+    "id": "142578",
+    "parent": "142569",
+    "label": "Characteristics of Rs father or father-figure(16 variables)"
+  },
+  {
+    "id": "142579",
+    "parent": "142569",
+    "label": "Characteristics of sibship(4 variables)"
+  },
+  {
+    "id": "142580",
+    "parent": "#",
+    "label": "Marriage & Cohabitation(850 variables)"
+  },
+  {
+    "id": "142581",
+    "parent": "142580",
+    "label": "Summary measures(122 variables)"
+  },
+  {
+    "id": "142582",
+    "parent": "142581",
+    "label": "Marital status(30 variables)"
+  },
+  {
+    "id": "142583",
+    "parent": "142581",
+    "label": "Marital status collapsed(30 variables)"
+  },
+  {
+    "id": "142584",
+    "parent": "142581",
+    "label": "# of spouses or partners(30 variables)"
+  },
+  {
+    "id": "142585",
+    "parent": "142581",
+    "label": "Marriage start dates(14 variables)"
+  },
+  {
+    "id": "142586",
+    "parent": "142585",
+    "label": "1st marriage(2 variables)"
+  },
+  {
+    "id": "142587",
+    "parent": "142585",
+    "label": "2nd marriage(2 variables)"
+  },
+  {
+    "id": "142588",
+    "parent": "142585",
+    "label": "3rd marriage(2 variables)"
+  },
+  {
+    "id": "142589",
+    "parent": "142585",
+    "label": "4th marriage(2 variables)"
+  },
+  {
+    "id": "142590",
+    "parent": "142585",
+    "label": "5th marriage(2 variables)"
+  },
+  {
+    "id": "142591",
+    "parent": "142585",
+    "label": "6th marriage(2 variables)"
+  },
+  {
+    "id": "142592",
+    "parent": "142585",
+    "label": "7th marriage(2 variables)"
+  },
+  {
+    "id": "142593",
+    "parent": "142581",
+    "label": "Marriage end dates(14 variables)"
+  },
+  {
+    "id": "142594",
+    "parent": "142593",
+    "label": "1st marriage(2 variables)"
+  },
+  {
+    "id": "142595",
+    "parent": "142593",
+    "label": "2nd marriage(2 variables)"
+  },
+  {
+    "id": "142596",
+    "parent": "142593",
+    "label": "3rd marriage(2 variables)"
+  },
+  {
+    "id": "142597",
+    "parent": "142593",
+    "label": "4th marriage(2 variables)"
+  },
+  {
+    "id": "142598",
+    "parent": "142593",
+    "label": "5th marriage(2 variables)"
+  },
+  {
+    "id": "142599",
+    "parent": "142593",
+    "label": "6th marriage(2 variables)"
+  },
+  {
+    "id": "142600",
+    "parent": "142593",
+    "label": "7th marriage(2 variables)"
+  },
+  {
+    "id": "142601",
+    "parent": "142581",
+    "label": "Age at 1st marriage(2 variables)"
+  },
+  {
+    "id": "142602",
+    "parent": "142581",
+    "label": "1st birth prior to 1st marriage(1 variables)"
+  },
+  {
+    "id": "142603",
+    "parent": "142581",
+    "label": "Months btwn 1st marriage and 1st birth(1 variables)"
+  },
+  {
+    "id": "142604",
+    "parent": "142580",
+    "label": "Cohabitation history(205 variables)"
+  },
+  {
+    "id": "142605",
+    "parent": "142604",
+    "label": "Asked cohabitation questions(4 variables)"
+  },
+  {
+    "id": "142606",
+    "parent": "142604",
+    "label": "Cohabitated since DLI (3 mos+)(69 variables)"
+  },
+  {
+    "id": "142607",
+    "parent": "142606",
+    "label": "Live with partner(11 variables)"
+  },
+  {
+    "id": "142608",
+    "parent": "142606",
+    "label": "Live with partner during marital gap(31 variables)"
+  },
+  {
+    "id": "142609",
+    "parent": "142606",
+    "label": "Live with partner continuously since marital gap began(27 variables)"
+  },
+  {
+    "id": "142610",
+    "parent": "142604",
+    "label": "Cohabitated before marriage(8 variables)"
+  },
+  {
+    "id": "142611",
+    "parent": "142604",
+    "label": "Cohabitated continuously before marriage(8 variables)"
+  },
+  {
+    "id": "142612",
+    "parent": "142604",
+    "label": "Date began cohabitating(78 variables)"
+  },
+  {
+    "id": "142613",
+    "parent": "142612",
+    "label": "Before marriage(24 variables)"
+  },
+  {
+    "id": "142614",
+    "parent": "142612",
+    "label": "For at least 3 months(54 variables)"
+  },
+  {
+    "id": "142615",
+    "parent": "142604",
+    "label": "Date stopped cohabitating(38 variables)"
+  },
+  {
+    "id": "142616",
+    "parent": "142580",
+    "label": "Partner-specific characteristics(523 variables)"
+  },
+  {
+    "id": "142617",
+    "parent": "142616",
+    "label": "Relationship code(30 variables)"
+  },
+  {
+    "id": "142618",
+    "parent": "142616",
+    "label": "Any prior marriages(13 variables)"
+  },
+  {
+    "id": "142619",
+    "parent": "142616",
+    "label": "# prior marriages(16 variables)"
+  },
+  {
+    "id": "142620",
+    "parent": "142616",
+    "label": "Duration of current or most recent marriage(48 variables)"
+  },
+  {
+    "id": "142621",
+    "parent": "142620",
+    "label": "Time unit(13 variables)"
+  },
+  {
+    "id": "142622",
+    "parent": "142620",
+    "label": "Weeks(9 variables)"
+  },
+  {
+    "id": "142623",
+    "parent": "142620",
+    "label": "Months(13 variables)"
+  },
+  {
+    "id": "142624",
+    "parent": "142620",
+    "label": "Years(13 variables)"
+  },
+  {
+    "id": "142625",
+    "parent": "142616",
+    "label": "How current or most recent marriage ended(13 variables)"
+  },
+  {
+    "id": "142626",
+    "parent": "142616",
+    "label": "Age at 1st marriage(13 variables)"
+  },
+  {
+    "id": "142627",
+    "parent": "142616",
+    "label": "Date of birth(90 variables)"
+  },
+  {
+    "id": "142628",
+    "parent": "142616",
+    "label": "Ethnicity(26 variables)"
+  },
+  {
+    "id": "142629",
+    "parent": "142616",
+    "label": "Race(182 variables)"
+  },
+  {
+    "id": "142630",
+    "parent": "142616",
+    "label": "Labor supply(86 variables)"
+  },
+  {
+    "id": "142631",
+    "parent": "142630",
+    "label": "Weeks worked(29 variables)"
+  },
+  {
+    "id": "142632",
+    "parent": "142630",
+    "label": "Hours per week(29 variables)"
+  },
+  {
+    "id": "142633",
+    "parent": "142630",
+    "label": "Occupation(28 variables)"
+  },
+  {
+    "id": "142634",
+    "parent": "142616",
+    "label": "Health(6 variables)"
+  },
+  {
+    "id": "142635",
+    "parent": "#",
+    "label": "Sexual Activity, Pregnancy & Fertility(1250 variables)"
+  },
+  {
+    "id": "142636",
+    "parent": "142635",
+    "label": "Sexual activity(436 variables)"
+  },
+  {
+    "id": "142637",
+    "parent": "142636",
+    "label": "Any sexual activity(6 variables)"
+  },
+  {
+    "id": "142638",
+    "parent": "142637",
+    "label": "Ever had sex(6 variables)"
+  },
+  {
+    "id": "142639",
+    "parent": "142636",
+    "label": "1st sex(42 variables)"
+  },
+  {
+    "id": "142640",
+    "parent": "142639",
+    "label": "Age(6 variables)"
+  },
+  {
+    "id": "142641",
+    "parent": "142639",
+    "label": "Date(4 variables)"
+  },
+  {
+    "id": "142642",
+    "parent": "142639",
+    "label": "Birth control at 1st sex(32 variables)"
+  },
+  {
+    "id": "142643",
+    "parent": "142642",
+    "label": "Whether used(2 variables)"
+  },
+  {
+    "id": "142644",
+    "parent": "142642",
+    "label": "Method used(30 variables)"
+  },
+  {
+    "id": "142645",
+    "parent": "142636",
+    "label": "Sex in past year or since DLI(418 variables)"
+  },
+  {
+    "id": "142646",
+    "parent": "142645",
+    "label": "Sex in past 4 weeks(418 variables)"
+  },
+  {
+    "id": "142647",
+    "parent": "142646",
+    "label": "Sex in past 4 weeks(2 variables)"
+  },
+  {
+    "id": "142648",
+    "parent": "142646",
+    "label": "# of times(4 variables)"
+  },
+  {
+    "id": "142649",
+    "parent": "142646",
+    "label": "Birth control(412 variables)"
+  },
+  {
+    "id": "142650",
+    "parent": "142635",
+    "label": "Pregnancy & fertility(790 variables)"
+  },
+  {
+    "id": "142651",
+    "parent": "142650",
+    "label": "Summary measures(129 variables)"
+  },
+  {
+    "id": "142652",
+    "parent": "142651",
+    "label": "Any children(36 variables)"
+  },
+  {
+    "id": "142653",
+    "parent": "142651",
+    "label": "# of children(43 variables)"
+  },
+  {
+    "id": "142654",
+    "parent": "142651",
+    "label": "# children in HH(33 variables)"
+  },
+  {
+    "id": "142655",
+    "parent": "142651",
+    "label": "Child birthdates(22 variables)"
+  },
+  {
+    "id": "142656",
+    "parent": "142650",
+    "label": "Any pregnancy(638 variables)"
+  },
+  {
+    "id": "142657",
+    "parent": "142656",
+    "label": "Ever pregnant(93 variables)"
+  },
+  {
+    "id": "142658",
+    "parent": "142657",
+    "label": "Ever pregnant(10 variables)"
+  },
+  {
+    "id": "142659",
+    "parent": "142657",
+    "label": "# of times pregnant(7 variables)"
+  },
+  {
+    "id": "142660",
+    "parent": "142657",
+    "label": "Wanted to get pregnant(76 variables)"
+  },
+  {
+    "id": "142661",
+    "parent": "142656",
+    "label": "Birth control used(233 variables)"
+  },
+  {
+    "id": "142662",
+    "parent": "142661",
+    "label": "Used any birth control(88 variables)"
+  },
+  {
+    "id": "142663",
+    "parent": "142661",
+    "label": "Did not use birth control(83 variables)"
+  },
+  {
+    "id": "142664",
+    "parent": "142661",
+    "label": "Stopped using birth control(62 variables)"
+  },
+  {
+    "id": "142665",
+    "parent": "142656",
+    "label": "Pregnant at interview(16 variables)"
+  },
+  {
+    "id": "142666",
+    "parent": "142656",
+    "label": "Pregnant since DLI(27 variables)"
+  },
+  {
+    "id": "142667",
+    "parent": "142656",
+    "label": "Currently pregnant(48 variables)"
+  },
+  {
+    "id": "142668",
+    "parent": "142667",
+    "label": "Currently pregnant(34 variables)"
+  },
+  {
+    "id": "142669",
+    "parent": "142667",
+    "label": "Expected date of birth of current pregnancy(14 variables)"
+  },
+  {
+    "id": "142670",
+    "parent": "142656",
+    "label": "Pregnant since birth of last child(2 variables)"
+  },
+  {
+    "id": "142671",
+    "parent": "142656",
+    "label": "Pregnant with R's child(6 variables)"
+  },
+  {
+    "id": "142672",
+    "parent": "142656",
+    "label": "Pregnancy loss(80 variables)"
+  },
+  {
+    "id": "142673",
+    "parent": "142672",
+    "label": "# of losses(22 variables)"
+  },
+  {
+    "id": "142674",
+    "parent": "142672",
+    "label": "Before 1st child(22 variables)"
+  },
+  {
+    "id": "142675",
+    "parent": "142672",
+    "label": "After child #(17 variables)"
+  },
+  {
+    "id": "142676",
+    "parent": "142672",
+    "label": "Since last interview(39 variables)"
+  },
+  {
+    "id": "142677",
+    "parent": "142656",
+    "label": "Abortion(136 variables)"
+  },
+  {
+    "id": "142678",
+    "parent": "142677",
+    "label": "Ever had abortion(9 variables)"
+  },
+  {
+    "id": "142679",
+    "parent": "142677",
+    "label": "# of abortions(30 variables)"
+  },
+  {
+    "id": "142680",
+    "parent": "142677",
+    "label": "Date(78 variables)"
+  },
+  {
+    "id": "142681",
+    "parent": "142677",
+    "label": "Abortion card information(19 variables)"
+  },
+  {
+    "id": "142682",
+    "parent": "142650",
+    "label": "Menopause(23 variables)"
+  },
+  {
+    "id": "142683",
+    "parent": "142635",
+    "label": "Expectation of children(6 variables)"
+  },
+  {
+    "id": "142684",
+    "parent": "142635",
+    "label": "Birth control knowledge(18 variables)"
+  },
+  {
+    "id": "142685",
+    "parent": "142684",
+    "label": "Birth control knowledge(1 variables)"
+  },
+  {
+    "id": "142686",
+    "parent": "142684",
+    "label": "Sex education course(17 variables)"
+  },
+  {
+    "id": "142687",
+    "parent": "142686",
+    "label": "Had sex education course(13 variables)"
+  },
+  {
+    "id": "142688",
+    "parent": "142686",
+    "label": "Date of course(4 variables)"
+  },
+  {
+    "id": "142689",
+    "parent": "#",
+    "label": "Children(3769 variables)"
+  },
+  {
+    "id": "142690",
+    "parent": "142689",
+    "label": "Children(683 variables)"
+  },
+  {
+    "id": "142691",
+    "parent": "142690",
+    "label": "Summary measures(74 variables)"
+  },
+  {
+    "id": "142692",
+    "parent": "142691",
+    "label": "Number of children in hh(45 variables)"
+  },
+  {
+    "id": "142693",
+    "parent": "142691",
+    "label": "Age of youngest child(29 variables)"
+  },
+  {
+    "id": "142694",
+    "parent": "142690",
+    "label": "Child-specific characteristics (roster)(307 variables)"
+  },
+  {
+    "id": "142695",
+    "parent": "142694",
+    "label": "Child-specific characteristics(11 variables)"
+  },
+  {
+    "id": "142696",
+    "parent": "142694",
+    "label": "Month of birth(11 variables)"
+  },
+  {
+    "id": "142697",
+    "parent": "142694",
+    "label": "Year of birth(11 variables)"
+  },
+  {
+    "id": "142698",
+    "parent": "142694",
+    "label": "Sex(11 variables)"
+  },
+  {
+    "id": "142699",
+    "parent": "142694",
+    "label": "Usual residence(247 variables)"
+  },
+  {
+    "id": "142700",
+    "parent": "142694",
+    "label": "Month of death(8 variables)"
+  },
+  {
+    "id": "142701",
+    "parent": "142694",
+    "label": "Year of death(8 variables)"
+  },
+  {
+    "id": "142702",
+    "parent": "142690",
+    "label": "Educational Expenditures(302 variables)"
+  },
+  {
+    "id": "142703",
+    "parent": "142702",
+    "label": "Eligibility(11 variables)"
+  },
+  {
+    "id": "142704",
+    "parent": "142702",
+    "label": "Private high school(87 variables)"
+  },
+  {
+    "id": "142705",
+    "parent": "142702",
+    "label": "College(204 variables)"
+  },
+  {
+    "id": "142706",
+    "parent": "142705",
+    "label": "Attendance and completion(52 variables)"
+  },
+  {
+    "id": "142707",
+    "parent": "142705",
+    "label": "College costs(78 variables)"
+  },
+  {
+    "id": "142708",
+    "parent": "142705",
+    "label": "Living expenses(40 variables)"
+  },
+  {
+    "id": "142709",
+    "parent": "142705",
+    "label": "Hypothetical attendance if more support(34 variables)"
+  },
+  {
+    "id": "142710",
+    "parent": "142689",
+    "label": "Child care(3086 variables)"
+  },
+  {
+    "id": "142711",
+    "parent": "142710",
+    "label": "Child-specific child care history, by survey year(2874 variables)"
+  },
+  {
+    "id": "142712",
+    "parent": "142711",
+    "label": "1st year(792 variables)"
+  },
+  {
+    "id": "142713",
+    "parent": "142712",
+    "label": "Whether in care(98 variables)"
+  },
+  {
+    "id": "142714",
+    "parent": "142712",
+    "label": "# of arrangements(68 variables)"
+  },
+  {
+    "id": "142715",
+    "parent": "142712",
+    "label": "Child care arrangements(103 variables)"
+  },
+  {
+    "id": "142716",
+    "parent": "142712",
+    "label": "Number months in care(142 variables)"
+  },
+  {
+    "id": "142717",
+    "parent": "142716",
+    "label": "Total(4 variables)"
+  },
+  {
+    "id": "142718",
+    "parent": "142716",
+    "label": "Arrangements(138 variables)"
+  },
+  {
+    "id": "142719",
+    "parent": "142712",
+    "label": "Date arrangement started(256 variables)"
+  },
+  {
+    "id": "142720",
+    "parent": "142712",
+    "label": "Age of child when arrangement started(127 variables)"
+  },
+  {
+    "id": "142721",
+    "parent": "142711",
+    "label": "2nd year(1027 variables)"
+  },
+  {
+    "id": "142722",
+    "parent": "142721",
+    "label": "Whether in care(106 variables)"
+  },
+  {
+    "id": "142723",
+    "parent": "142721",
+    "label": "# of child care arrangements(71 variables)"
+  },
+  {
+    "id": "142724",
+    "parent": "142721",
+    "label": "Child care arrangements(100 variables)"
+  },
+  {
+    "id": "142725",
+    "parent": "142721",
+    "label": "Number months in care(140 variables)"
+  },
+  {
+    "id": "142726",
+    "parent": "142725",
+    "label": "Total(4 variables)"
+  },
+  {
+    "id": "142727",
+    "parent": "142725",
+    "label": "Arrangements(136 variables)"
+  },
+  {
+    "id": "142728",
+    "parent": "142721",
+    "label": "Date arrangement started(252 variables)"
+  },
+  {
+    "id": "142729",
+    "parent": "142721",
+    "label": "Age of child when arrangement started(358 variables)"
+  },
+  {
+    "id": "142730",
+    "parent": "142711",
+    "label": "3rd year(1057 variables)"
+  },
+  {
+    "id": "142731",
+    "parent": "142730",
+    "label": "Whether in care(105 variables)"
+  },
+  {
+    "id": "142732",
+    "parent": "142730",
+    "label": "# of child care arrangements(75 variables)"
+  },
+  {
+    "id": "142733",
+    "parent": "142730",
+    "label": "Child care arrangements(94 variables)"
+  },
+  {
+    "id": "142734",
+    "parent": "142730",
+    "label": "Number months in care(148 variables)"
+  },
+  {
+    "id": "142735",
+    "parent": "142734",
+    "label": "Total(4 variables)"
+  },
+  {
+    "id": "142736",
+    "parent": "142734",
+    "label": "Arrangements(144 variables)"
+  },
+  {
+    "id": "142737",
+    "parent": "142730",
+    "label": "Date arrangement started(264 variables)"
+  },
+  {
+    "id": "142738",
+    "parent": "142730",
+    "label": "Age of child when arrangement started(373 variables)"
+  },
+  {
+    "id": "142739",
+    "parent": "142710",
+    "label": "Child-specific child care history, across rounds(212 variables)"
+  },
+  {
+    "id": "142740",
+    "parent": "142739",
+    "label": "Child ID(11 variables)"
+  },
+  {
+    "id": "142741",
+    "parent": "142739",
+    "label": "1st year(68 variables)"
+  },
+  {
+    "id": "142742",
+    "parent": "142741",
+    "label": "Whether in care(11 variables)"
+  },
+  {
+    "id": "142743",
+    "parent": "142741",
+    "label": "# of child care arrangements(9 variables)"
+  },
+  {
+    "id": "142744",
+    "parent": "142741",
+    "label": "Child care arrangements(21 variables)"
+  },
+  {
+    "id": "142745",
+    "parent": "142741",
+    "label": "Number months in care(27 variables)"
+  },
+  {
+    "id": "142746",
+    "parent": "142745",
+    "label": "Total(6 variables)"
+  },
+  {
+    "id": "142747",
+    "parent": "142745",
+    "label": "Arrangements(21 variables)"
+  },
+  {
+    "id": "142748",
+    "parent": "142739",
+    "label": "2nd year(69 variables)"
+  },
+  {
+    "id": "142749",
+    "parent": "142748",
+    "label": "Whether in care(11 variables)"
+  },
+  {
+    "id": "142750",
+    "parent": "142748",
+    "label": "# of child care arrangements(10 variables)"
+  },
+  {
+    "id": "142751",
+    "parent": "142748",
+    "label": "Child care arrangements(21 variables)"
+  },
+  {
+    "id": "142752",
+    "parent": "142748",
+    "label": "Number months in care(27 variables)"
+  },
+  {
+    "id": "142753",
+    "parent": "142752",
+    "label": "Total(6 variables)"
+  },
+  {
+    "id": "142754",
+    "parent": "142752",
+    "label": "Arrangements(21 variables)"
+  },
+  {
+    "id": "142755",
+    "parent": "142739",
+    "label": "3rd year(64 variables)"
+  },
+  {
+    "id": "142756",
+    "parent": "142755",
+    "label": "Whether in care(11 variables)"
+  },
+  {
+    "id": "142757",
+    "parent": "142755",
+    "label": "# of child care arrangements(9 variables)"
+  },
+  {
+    "id": "142758",
+    "parent": "142755",
+    "label": "Child care arrangements(19 variables)"
+  },
+  {
+    "id": "142759",
+    "parent": "142755",
+    "label": "Number months in care(25 variables)"
+  },
+  {
+    "id": "142760",
+    "parent": "142759",
+    "label": "Total(6 variables)"
+  },
+  {
+    "id": "142761",
+    "parent": "142759",
+    "label": "Arrangements(19 variables)"
+  },
+  {
+    "id": "142762",
+    "parent": "#",
+    "label": "Parents, Family Process & Childhood(734 variables)"
+  },
+  {
+    "id": "142763",
+    "parent": "142762",
+    "label": "Parents(122 variables)"
+  },
+  {
+    "id": "142764",
+    "parent": "142763",
+    "label": "Summary measures(122 variables)"
+  },
+  {
+    "id": "142765",
+    "parent": "142764",
+    "label": "Characteristics of R's mother or mother figure(62 variables)"
+  },
+  {
+    "id": "142766",
+    "parent": "142765",
+    "label": "Characteristics of R's mother or mother figure(17 variables)"
+  },
+  {
+    "id": "142767",
+    "parent": "142765",
+    "label": "Employment(12 variables)"
+  },
+  {
+    "id": "142768",
+    "parent": "142765",
+    "label": "Health(41 variables)"
+  },
+  {
+    "id": "142769",
+    "parent": "142764",
+    "label": "Characteristics of R's father or father figure(60 variables)"
+  },
+  {
+    "id": "142770",
+    "parent": "142769",
+    "label": "Characteristics of R's father or father figure(15 variables)"
+  },
+  {
+    "id": "142771",
+    "parent": "142769",
+    "label": "Employment(14 variables)"
+  },
+  {
+    "id": "142772",
+    "parent": "142769",
+    "label": "Health(36 variables)"
+  },
+  {
+    "id": "142773",
+    "parent": "142762",
+    "label": "Childhood(615 variables)"
+  },
+  {
+    "id": "142774",
+    "parent": "142773",
+    "label": "Summary measures(615 variables)"
+  },
+  {
+    "id": "142775",
+    "parent": "142774",
+    "label": "Summary measures(5 variables)"
+  },
+  {
+    "id": "142776",
+    "parent": "142774",
+    "label": "Family structure(325 variables)"
+  },
+  {
+    "id": "142777",
+    "parent": "142774",
+    "label": "Siblings(285 variables)"
+  },
+  {
+    "id": "142778",
+    "parent": "#",
+    "label": "Income, Assets & Program Participation(4917 variables)"
+  },
+  {
+    "id": "142779",
+    "parent": "142778",
+    "label": "Income(897 variables)"
+  },
+  {
+    "id": "142780",
+    "parent": "142779",
+    "label": "Summary measures(479 variables)"
+  },
+  {
+    "id": "142781",
+    "parent": "142780",
+    "label": "Net family income(30 variables)"
+  },
+  {
+    "id": "142782",
+    "parent": "142780",
+    "label": "Poverty status(30 variables)"
+  },
+  {
+    "id": "142783",
+    "parent": "142780",
+    "label": "Annual wage & salary income(201 variables)"
+  },
+  {
+    "id": "142784",
+    "parent": "142783",
+    "label": "Youth(95 variables)"
+  },
+  {
+    "id": "142785",
+    "parent": "142783",
+    "label": "Spouse or partner(106 variables)"
+  },
+  {
+    "id": "142786",
+    "parent": "142780",
+    "label": "Annual business & farm income(218 variables)"
+  },
+  {
+    "id": "142787",
+    "parent": "142786",
+    "label": "Youth(115 variables)"
+  },
+  {
+    "id": "142788",
+    "parent": "142786",
+    "label": "Spouse or partner(103 variables)"
+  },
+  {
+    "id": "142789",
+    "parent": "142779",
+    "label": "Financial Distress(73 variables)"
+  },
+  {
+    "id": "142790",
+    "parent": "142779",
+    "label": "Retirement Income(345 variables)"
+  },
+  {
+    "id": "142791",
+    "parent": "142778",
+    "label": "Assets(362 variables)"
+  },
+  {
+    "id": "142792",
+    "parent": "142791",
+    "label": "Summary measures(17 variables)"
+  },
+  {
+    "id": "142793",
+    "parent": "142792",
+    "label": "Family net worth(17 variables)"
+  },
+  {
+    "id": "142794",
+    "parent": "142791",
+    "label": "Housing(244 variables)"
+  },
+  {
+    "id": "142795",
+    "parent": "142794",
+    "label": "Housing Value(79 variables)"
+  },
+  {
+    "id": "142796",
+    "parent": "142794",
+    "label": "Housing Debts(99 variables)"
+  },
+  {
+    "id": "142797",
+    "parent": "142794",
+    "label": "Foreclosure(66 variables)"
+  },
+  {
+    "id": "142798",
+    "parent": "142791",
+    "label": "Wills(101 variables)"
+  },
+  {
+    "id": "142799",
+    "parent": "142778",
+    "label": "Program participation(3658 variables)"
+  },
+  {
+    "id": "142800",
+    "parent": "142799",
+    "label": "Summary measures(283 variables)"
+  },
+  {
+    "id": "142801",
+    "parent": "142800",
+    "label": "By year(283 variables)"
+  },
+  {
+    "id": "142802",
+    "parent": "142801",
+    "label": "Unemployment insurance(92 variables)"
+  },
+  {
+    "id": "142803",
+    "parent": "142802",
+    "label": "Youth(46 variables)"
+  },
+  {
+    "id": "142804",
+    "parent": "142802",
+    "label": "Spouse or partner(46 variables)"
+  },
+  {
+    "id": "142805",
+    "parent": "142801",
+    "label": "AFDC(46 variables)"
+  },
+  {
+    "id": "142806",
+    "parent": "142801",
+    "label": "Food Stamps(46 variables)"
+  },
+  {
+    "id": "142807",
+    "parent": "142801",
+    "label": "SSI or other(46 variables)"
+  },
+  {
+    "id": "142808",
+    "parent": "142801",
+    "label": "Total welfare(46 variables)"
+  },
+  {
+    "id": "142809",
+    "parent": "142801",
+    "label": "SSDI(7 variables)"
+  },
+  {
+    "id": "142810",
+    "parent": "142799",
+    "label": "Recipiency history(3373 variables)"
+  },
+  {
+    "id": "142811",
+    "parent": "142810",
+    "label": "Weekly and monthly arrays(3373 variables)"
+  },
+  {
+    "id": "142812",
+    "parent": "142811",
+    "label": "Unemployment insurance(1098 variables)"
+  },
+  {
+    "id": "142813",
+    "parent": "142812",
+    "label": "Youth(549 variables)"
+  },
+  {
+    "id": "142814",
+    "parent": "142812",
+    "label": "Spouse or partner(549 variables)"
+  },
+  {
+    "id": "142815",
+    "parent": "142811",
+    "label": "AFDC(548 variables)"
+  },
+  {
+    "id": "142816",
+    "parent": "142811",
+    "label": "Food stamps(549 variables)"
+  },
+  {
+    "id": "142817",
+    "parent": "142811",
+    "label": "SSI(549 variables)"
+  },
+  {
+    "id": "142818",
+    "parent": "142811",
+    "label": "SSDI(80 variables)"
+  },
+  {
+    "id": "142819",
+    "parent": "142811",
+    "label": "Fill indicators(549 variables)"
+  },
+  {
+    "id": "142820",
+    "parent": "142799",
+    "label": "COVID(4 variables)"
+  },
+  {
+    "id": "142821",
+    "parent": "#",
+    "label": "Health(3651 variables)"
+  },
+  {
+    "id": "142822",
+    "parent": "142821",
+    "label": "Physical Characteristics(43 variables)"
+  },
+  {
+    "id": "142823",
+    "parent": "142822",
+    "label": "Height(17 variables)"
+  },
+  {
+    "id": "142824",
+    "parent": "142822",
+    "label": "Weight(24 variables)"
+  },
+  {
+    "id": "142825",
+    "parent": "142822",
+    "label": "Eye & hair color(2 variables)"
+  },
+  {
+    "id": "142826",
+    "parent": "142821",
+    "label": "Health conditions(425 variables)"
+  },
+  {
+    "id": "142827",
+    "parent": "142826",
+    "label": "Youth(217 variables)"
+  },
+  {
+    "id": "142828",
+    "parent": "142827",
+    "label": "Asthma(50 variables)"
+  },
+  {
+    "id": "142829",
+    "parent": "142827",
+    "label": "Conditions(114 variables)"
+  },
+  {
+    "id": "142830",
+    "parent": "142829",
+    "label": "General(21 variables)"
+  },
+  {
+    "id": "142831",
+    "parent": "142829",
+    "label": "40+ section(40 variables)"
+  },
+  {
+    "id": "142832",
+    "parent": "142829",
+    "label": "50+ section(30 variables)"
+  },
+  {
+    "id": "142833",
+    "parent": "142829",
+    "label": "60+ section(23 variables)"
+  },
+  {
+    "id": "142834",
+    "parent": "142827",
+    "label": "Functioning (SF-12)(42 variables)"
+  },
+  {
+    "id": "142835",
+    "parent": "142834",
+    "label": "40+ section(14 variables)"
+  },
+  {
+    "id": "142836",
+    "parent": "142834",
+    "label": "50+ section(14 variables)"
+  },
+  {
+    "id": "142837",
+    "parent": "142834",
+    "label": "60+ section(14 variables)"
+  },
+  {
+    "id": "142838",
+    "parent": "142827",
+    "label": "Pain(15 variables)"
+  },
+  {
+    "id": "142839",
+    "parent": "142826",
+    "label": "Parent(75 variables)"
+  },
+  {
+    "id": "142840",
+    "parent": "142839",
+    "label": "40+ section(20 variables)"
+  },
+  {
+    "id": "142841",
+    "parent": "142839",
+    "label": "50+ section(29 variables)"
+  },
+  {
+    "id": "142842",
+    "parent": "142839",
+    "label": "60+ section(26 variables)"
+  },
+  {
+    "id": "142843",
+    "parent": "142826",
+    "label": "Family members(133 variables)"
+  },
+  {
+    "id": "142844",
+    "parent": "142821",
+    "label": "Mental health(104 variables)"
+  },
+  {
+    "id": "142845",
+    "parent": "142844",
+    "label": "Depression scale(23 variables)"
+  },
+  {
+    "id": "142846",
+    "parent": "142844",
+    "label": "Satisfaction(5 variables)"
+  },
+  {
+    "id": "142847",
+    "parent": "142844",
+    "label": "Diener(6 variables)"
+  },
+  {
+    "id": "142848",
+    "parent": "142844",
+    "label": "Anxiety(8 variables)"
+  },
+  {
+    "id": "142849",
+    "parent": "142844",
+    "label": "Loneliness(5 variables)"
+  },
+  {
+    "id": "142850",
+    "parent": "142844",
+    "label": "40+section(9 variables)"
+  },
+  {
+    "id": "142851",
+    "parent": "142844",
+    "label": "50+ section(22 variables)"
+  },
+  {
+    "id": "142852",
+    "parent": "142844",
+    "label": "60+ section(40 variables)"
+  },
+  {
+    "id": "142853",
+    "parent": "142821",
+    "label": "Health care usage(413 variables)"
+  },
+  {
+    "id": "142854",
+    "parent": "142853",
+    "label": "Illnesses, injuries or hospitalization(288 variables)"
+  },
+  {
+    "id": "142855",
+    "parent": "142854",
+    "label": "General(145 variables)"
+  },
+  {
+    "id": "142856",
+    "parent": "142854",
+    "label": "40+ section(59 variables)"
+  },
+  {
+    "id": "142857",
+    "parent": "142854",
+    "label": "50+ section(44 variables)"
+  },
+  {
+    "id": "142858",
+    "parent": "142854",
+    "label": "60+ section(40 variables)"
+  },
+  {
+    "id": "142859",
+    "parent": "142853",
+    "label": "Access(14 variables)"
+  },
+  {
+    "id": "142860",
+    "parent": "142859",
+    "label": "General(14 variables)"
+  },
+  {
+    "id": "142861",
+    "parent": "142853",
+    "label": "Preventive(122 variables)"
+  },
+  {
+    "id": "142862",
+    "parent": "142861",
+    "label": "General(122 variables)"
+  },
+  {
+    "id": "142863",
+    "parent": "142821",
+    "label": "Health Insurance(854 variables)"
+  },
+  {
+    "id": "142864",
+    "parent": "142863",
+    "label": "Coverage(305 variables)"
+  },
+  {
+    "id": "142865",
+    "parent": "142863",
+    "label": "Source(353 variables)"
+  },
+  {
+    "id": "142866",
+    "parent": "142863",
+    "label": "Employer provided coverage(172 variables)"
+  },
+  {
+    "id": "142867",
+    "parent": "142863",
+    "label": "Participation(86 variables)"
+  },
+  {
+    "id": "142868",
+    "parent": "142821",
+    "label": "Health behaviors(673 variables)"
+  },
+  {
+    "id": "142869",
+    "parent": "142868",
+    "label": "Diet(79 variables)"
+  },
+  {
+    "id": "142870",
+    "parent": "142868",
+    "label": "Exercise(130 variables)"
+  },
+  {
+    "id": "142871",
+    "parent": "142868",
+    "label": "Sleep(37 variables)"
+  },
+  {
+    "id": "142872",
+    "parent": "142868",
+    "label": "Dental(38 variables)"
+  },
+  {
+    "id": "142873",
+    "parent": "142868",
+    "label": "Eye care(18 variables)"
+  },
+  {
+    "id": "142874",
+    "parent": "142868",
+    "label": "Substance use(371 variables)"
+  },
+  {
+    "id": "142875",
+    "parent": "142874",
+    "label": "Smoking(8 variables)"
+  },
+  {
+    "id": "142876",
+    "parent": "142875",
+    "label": "Ever or any smoking(4 variables)"
+  },
+  {
+    "id": "142877",
+    "parent": "142875",
+    "label": "Age 1st time smoked(3 variables)"
+  },
+  {
+    "id": "142878",
+    "parent": "142875",
+    "label": "Frequency(1 variables)"
+  },
+  {
+    "id": "142879",
+    "parent": "142874",
+    "label": "Alcohol(72 variables)"
+  },
+  {
+    "id": "142880",
+    "parent": "142879",
+    "label": "Ever or any drinking(15 variables)"
+  },
+  {
+    "id": "142881",
+    "parent": "142879",
+    "label": "Age 1st drink(3 variables)"
+  },
+  {
+    "id": "142882",
+    "parent": "142879",
+    "label": "# of times(1 variables)"
+  },
+  {
+    "id": "142883",
+    "parent": "142879",
+    "label": "Frequency of drinking(55 variables)"
+  },
+  {
+    "id": "142884",
+    "parent": "142879",
+    "label": "Others present during alcohol questions(13 variables)"
+  },
+  {
+    "id": "142885",
+    "parent": "142879",
+    "label": "Age 1st drink(3 variables)"
+  },
+  {
+    "id": "142886",
+    "parent": "142879",
+    "label": "Arrest(1 variables)"
+  },
+  {
+    "id": "142887",
+    "parent": "142874",
+    "label": "Marijuana(169 variables)"
+  },
+  {
+    "id": "142888",
+    "parent": "142887",
+    "label": "Any use(74 variables)"
+  },
+  {
+    "id": "142889",
+    "parent": "142888",
+    "label": "Ever use(1 variables)"
+  },
+  {
+    "id": "142890",
+    "parent": "142888",
+    "label": "# of times(6 variables)"
+  },
+  {
+    "id": "142891",
+    "parent": "142888",
+    "label": "Date(67 variables)"
+  },
+  {
+    "id": "142892",
+    "parent": "142887",
+    "label": "1st use(7 variables)"
+  },
+  {
+    "id": "142893",
+    "parent": "142892",
+    "label": "Age 1st use(5 variables)"
+  },
+  {
+    "id": "142894",
+    "parent": "142892",
+    "label": "Date of 1st use(2 variables)"
+  },
+  {
+    "id": "142895",
+    "parent": "142887",
+    "label": "Pregnancy(74 variables)"
+  },
+  {
+    "id": "142896",
+    "parent": "142895",
+    "label": "Before(59 variables)"
+  },
+  {
+    "id": "142897",
+    "parent": "142895",
+    "label": "During(15 variables)"
+  },
+  {
+    "id": "142898",
+    "parent": "142887",
+    "label": "# of times past year(3 variables)"
+  },
+  {
+    "id": "142899",
+    "parent": "142887",
+    "label": "Date most recent use(6 variables)"
+  },
+  {
+    "id": "142900",
+    "parent": "142887",
+    "label": "# of times last 4 weeks(5 variables)"
+  },
+  {
+    "id": "142901",
+    "parent": "142874",
+    "label": "Cocaine or other drugs(122 variables)"
+  },
+  {
+    "id": "142902",
+    "parent": "142901",
+    "label": "Any use(14 variables)"
+  },
+  {
+    "id": "142903",
+    "parent": "142902",
+    "label": "Ever or any use(3 variables)"
+  },
+  {
+    "id": "142904",
+    "parent": "142902",
+    "label": "# of times(11 variables)"
+  },
+  {
+    "id": "142905",
+    "parent": "142901",
+    "label": "During work hours(4 variables)"
+  },
+  {
+    "id": "142906",
+    "parent": "142905",
+    "label": "Any(2 variables)"
+  },
+  {
+    "id": "142907",
+    "parent": "142905",
+    "label": "# of times(2 variables)"
+  },
+  {
+    "id": "142908",
+    "parent": "142901",
+    "label": "Pregnancy(69 variables)"
+  },
+  {
+    "id": "142909",
+    "parent": "142908",
+    "label": "Before pregnancy(59 variables)"
+  },
+  {
+    "id": "142910",
+    "parent": "142908",
+    "label": "During pregnancy(10 variables)"
+  },
+  {
+    "id": "142911",
+    "parent": "142901",
+    "label": "Age 1st use(10 variables)"
+  },
+  {
+    "id": "142912",
+    "parent": "142901",
+    "label": "Date most recent use(10 variables)"
+  },
+  {
+    "id": "142913",
+    "parent": "142901",
+    "label": "# of times last 4 weeks(10 variables)"
+  },
+  {
+    "id": "142914",
+    "parent": "142901",
+    "label": "Method(5 variables)"
+  },
+  {
+    "id": "142915",
+    "parent": "142821",
+    "label": "Work-related health(929 variables)"
+  },
+  {
+    "id": "142916",
+    "parent": "142915",
+    "label": "Health limitations(394 variables)"
+  },
+  {
+    "id": "142917",
+    "parent": "142915",
+    "label": "Work-related injury(508 variables)"
+  },
+  {
+    "id": "142918",
+    "parent": "142917",
+    "label": "Nature of injury(244 variables)"
+  },
+  {
+    "id": "142919",
+    "parent": "142917",
+    "label": "Work missed(267 variables)"
+  },
+  {
+    "id": "142920",
+    "parent": "142917",
+    "label": "Worker's compensation(54 variables)"
+  },
+  {
+    "id": "142921",
+    "parent": "142915",
+    "label": "Physical requirements(27 variables)"
+  },
+  {
+    "id": "142922",
+    "parent": "142821",
+    "label": "Cognition(240 variables)"
+  },
+  {
+    "id": "142923",
+    "parent": "142922",
+    "label": "Self-assess memory(5 variables)"
+  },
+  {
+    "id": "142924",
+    "parent": "142922",
+    "label": "Word recall(195 variables)"
+  },
+  {
+    "id": "142925",
+    "parent": "142922",
+    "label": "Backward counting(23 variables)"
+  },
+  {
+    "id": "142926",
+    "parent": "142922",
+    "label": "Serial 7s(11 variables)"
+  },
+  {
+    "id": "142927",
+    "parent": "142922",
+    "label": "Animal naming(1 variables)"
+  },
+  {
+    "id": "142928",
+    "parent": "142922",
+    "label": "Date(4 variables)"
+  },
+  {
+    "id": "142929",
+    "parent": "142922",
+    "label": "President VP(2 variables)"
+  },
+  {
+    "id": "142930",
+    "parent": "142922",
+    "label": "Naming objects(2 variables)"
+  },
+  {
+    "id": "142931",
+    "parent": "142821",
+    "label": "COVID(5 variables)"
+  },
+  {
+    "id": "142932",
+    "parent": "142821",
+    "label": "Caregiving(133 variables)"
+  },
+  {
+    "id": "142933",
+    "parent": "#",
+    "label": "Attitudes, Expectations & Non-cognitive Tests(1200 variables)"
+  },
+  {
+    "id": "142934",
+    "parent": "142933",
+    "label": "Attitudes(349 variables)"
+  },
+  {
+    "id": "142935",
+    "parent": "142934",
+    "label": "School(10 variables)"
+  },
+  {
+    "id": "142936",
+    "parent": "142934",
+    "label": "Personality(77 variables)"
+  },
+  {
+    "id": "142937",
+    "parent": "142934",
+    "label": "Religiosity(89 variables)"
+  },
+  {
+    "id": "142938",
+    "parent": "142934",
+    "label": "Government responsibility(6 variables)"
+  },
+  {
+    "id": "142939",
+    "parent": "142934",
+    "label": "Occupational(36 variables)"
+  },
+  {
+    "id": "142940",
+    "parent": "142939",
+    "label": "Occupational aspirations(27 variables)"
+  },
+  {
+    "id": "142941",
+    "parent": "142939",
+    "label": "Other's attitude(9 variables)"
+  },
+  {
+    "id": "142942",
+    "parent": "142934",
+    "label": "Perceived Discrimination(4 variables)"
+  },
+  {
+    "id": "142943",
+    "parent": "142934",
+    "label": "Risk(62 variables)"
+  },
+  {
+    "id": "142944",
+    "parent": "142934",
+    "label": "Time preference(6 variables)"
+  },
+  {
+    "id": "142945",
+    "parent": "142934",
+    "label": "Self-esteem(23 variables)"
+  },
+  {
+    "id": "142946",
+    "parent": "142934",
+    "label": "Woman's Role(32 variables)"
+  },
+  {
+    "id": "142947",
+    "parent": "142934",
+    "label": "Children desired(4 variables)"
+  },
+  {
+    "id": "142948",
+    "parent": "142933",
+    "label": "Expectations(530 variables)"
+  },
+  {
+    "id": "142949",
+    "parent": "142948",
+    "label": "Occupational(119 variables)"
+  },
+  {
+    "id": "142950",
+    "parent": "142949",
+    "label": "Occupational(17 variables)"
+  },
+  {
+    "id": "142951",
+    "parent": "142949",
+    "label": "Occupational risk(21 variables)"
+  },
+  {
+    "id": "142952",
+    "parent": "142949",
+    "label": "Reservation wage(21 variables)"
+  },
+  {
+    "id": "142953",
+    "parent": "142949",
+    "label": "Discrimination(69 variables)"
+  },
+  {
+    "id": "142954",
+    "parent": "142948",
+    "label": "Social security(17 variables)"
+  },
+  {
+    "id": "142955",
+    "parent": "142948",
+    "label": "Family(18 variables)"
+  },
+  {
+    "id": "142956",
+    "parent": "142948",
+    "label": "Education(6 variables)"
+  },
+  {
+    "id": "142957",
+    "parent": "142948",
+    "label": "AIDS(14 variables)"
+  },
+  {
+    "id": "142958",
+    "parent": "142948",
+    "label": "Retirement(356 variables)"
+  },
+  {
+    "id": "142959",
+    "parent": "142958",
+    "label": "Expected retirement age(4 variables)"
+  },
+  {
+    "id": "142960",
+    "parent": "142958",
+    "label": "How R defines retirement(60 variables)"
+  },
+  {
+    "id": "142961",
+    "parent": "142958",
+    "label": "Income expectations(47 variables)"
+  },
+  {
+    "id": "142962",
+    "parent": "142958",
+    "label": "Probability working at given age(26 variables)"
+  },
+  {
+    "id": "142963",
+    "parent": "142958",
+    "label": "Retirement preparation(47 variables)"
+  },
+  {
+    "id": "142964",
+    "parent": "142958",
+    "label": "Whether job covered by Social Security(14 variables)"
+  },
+  {
+    "id": "142965",
+    "parent": "142958",
+    "label": "Whether worked since DLI(142 variables)"
+  },
+  {
+    "id": "142966",
+    "parent": "142958",
+    "label": "Other expectations(21 variables)"
+  },
+  {
+    "id": "142967",
+    "parent": "142933",
+    "label": "Activities(305 variables)"
+  },
+  {
+    "id": "142968",
+    "parent": "142967",
+    "label": "Time use(216 variables)"
+  },
+  {
+    "id": "142969",
+    "parent": "142968",
+    "label": "During summer(5 variables)"
+  },
+  {
+    "id": "142970",
+    "parent": "142968",
+    "label": "Work related(48 variables)"
+  },
+  {
+    "id": "142971",
+    "parent": "142968",
+    "label": "School related(42 variables)"
+  },
+  {
+    "id": "142972",
+    "parent": "142968",
+    "label": "Training(83 variables)"
+  },
+  {
+    "id": "142973",
+    "parent": "142968",
+    "label": "Sleeping(8 variables)"
+  },
+  {
+    "id": "142974",
+    "parent": "142968",
+    "label": "Other(30 variables)"
+  },
+  {
+    "id": "142975",
+    "parent": "142967",
+    "label": "Political participation(2 variables)"
+  },
+  {
+    "id": "142976",
+    "parent": "142967",
+    "label": "Community participation & volunteerism(42 variables)"
+  },
+  {
+    "id": "142977",
+    "parent": "142967",
+    "label": "Internet(46 variables)"
+  },
+  {
+    "id": "142978",
+    "parent": "142933",
+    "label": "Financial Literacy(37 variables)"
+  },
+  {
+    "id": "142979",
+    "parent": "#",
+    "label": "Crime & Substance Use(434 variables)"
+  },
+  {
+    "id": "142980",
+    "parent": "142979",
+    "label": "Crime(63 variables)"
+  },
+  {
+    "id": "142981",
+    "parent": "142980",
+    "label": "Criminal activity(15 variables)"
+  },
+  {
+    "id": "142982",
+    "parent": "142981",
+    "label": "Run away(1 variables)"
+  },
+  {
+    "id": "142983",
+    "parent": "142981",
+    "label": "Con someone(1 variables)"
+  },
+  {
+    "id": "142984",
+    "parent": "142981",
+    "label": "Assault(1 variables)"
+  },
+  {
+    "id": "142985",
+    "parent": "142981",
+    "label": "Destroy property(1 variables)"
+  },
+  {
+    "id": "142986",
+    "parent": "142981",
+    "label": "Gambling(1 variables)"
+  },
+  {
+    "id": "142987",
+    "parent": "142981",
+    "label": "Sold or held stolen property(1 variables)"
+  },
+  {
+    "id": "142988",
+    "parent": "142981",
+    "label": "Steal less than $50(1 variables)"
+  },
+  {
+    "id": "142989",
+    "parent": "142981",
+    "label": "Steal more than $50(1 variables)"
+  },
+  {
+    "id": "142990",
+    "parent": "142981",
+    "label": "Shoplift(1 variables)"
+  },
+  {
+    "id": "142991",
+    "parent": "142981",
+    "label": "Auto theft(1 variables)"
+  },
+  {
+    "id": "142992",
+    "parent": "142981",
+    "label": "Breaking & entering(1 variables)"
+  },
+  {
+    "id": "142993",
+    "parent": "142981",
+    "label": "Sell illegal drugs(1 variables)"
+  },
+  {
+    "id": "142994",
+    "parent": "142981",
+    "label": "Attack someone(3 variables)"
+  },
+  {
+    "id": "142995",
+    "parent": "142980",
+    "label": "Stopped by police(4 variables)"
+  },
+  {
+    "id": "142996",
+    "parent": "142995",
+    "label": "Ever stopped(1 variables)"
+  },
+  {
+    "id": "142997",
+    "parent": "142995",
+    "label": "# of times(2 variables)"
+  },
+  {
+    "id": "142998",
+    "parent": "142995",
+    "label": "Age(1 variables)"
+  },
+  {
+    "id": "142999",
+    "parent": "142980",
+    "label": "Charges(25 variables)"
+  },
+  {
+    "id": "143000",
+    "parent": "142999",
+    "label": "Any charges(7 variables)"
+  },
+  {
+    "id": "143001",
+    "parent": "143000",
+    "label": "Any charges(2 variables)"
+  },
+  {
+    "id": "143002",
+    "parent": "143000",
+    "label": "Age at 1st charge(1 variables)"
+  },
+  {
+    "id": "143003",
+    "parent": "143000",
+    "label": "# of times(2 variables)"
+  },
+  {
+    "id": "143004",
+    "parent": "143000",
+    "label": "Date(2 variables)"
+  },
+  {
+    "id": "143005",
+    "parent": "142999",
+    "label": "Assault(1 variables)"
+  },
+  {
+    "id": "143006",
+    "parent": "142999",
+    "label": "Robbery(1 variables)"
+  },
+  {
+    "id": "143007",
+    "parent": "142999",
+    "label": "Theft(2 variables)"
+  },
+  {
+    "id": "143008",
+    "parent": "142999",
+    "label": "Destruction of property(1 variables)"
+  },
+  {
+    "id": "143009",
+    "parent": "142999",
+    "label": "Other property crime(2 variables)"
+  },
+  {
+    "id": "143010",
+    "parent": "142999",
+    "label": "Gambling(1 variables)"
+  },
+  {
+    "id": "143011",
+    "parent": "142999",
+    "label": "Posession of illegal drugs(2 variables)"
+  },
+  {
+    "id": "143012",
+    "parent": "142999",
+    "label": "Selling illegal drugs(4 variables)"
+  },
+  {
+    "id": "143013",
+    "parent": "142999",
+    "label": "Major traffic offense(1 variables)"
+  },
+  {
+    "id": "143014",
+    "parent": "142999",
+    "label": "Other offense(3 variables)"
+  },
+  {
+    "id": "143015",
+    "parent": "142980",
+    "label": "Conviction or guilty plea(6 variables)"
+  },
+  {
+    "id": "143016",
+    "parent": "143015",
+    "label": "Any charges(2 variables)"
+  },
+  {
+    "id": "143017",
+    "parent": "143015",
+    "label": "# of times(1 variables)"
+  },
+  {
+    "id": "143018",
+    "parent": "143015",
+    "label": "Date(2 variables)"
+  },
+  {
+    "id": "143019",
+    "parent": "143015",
+    "label": "Age(1 variables)"
+  },
+  {
+    "id": "143020",
+    "parent": "142980",
+    "label": "Sentencing(14 variables)"
+  },
+  {
+    "id": "143021",
+    "parent": "143020",
+    "label": "Correctional facility(5 variables)"
+  },
+  {
+    "id": "143022",
+    "parent": "143021",
+    "label": "Correctional facility(1 variables)"
+  },
+  {
+    "id": "143023",
+    "parent": "143021",
+    "label": "Stop date(2 variables)"
+  },
+  {
+    "id": "143024",
+    "parent": "143021",
+    "label": "# of times(2 variables)"
+  },
+  {
+    "id": "143025",
+    "parent": "143020",
+    "label": "Probation(4 variables)"
+  },
+  {
+    "id": "143026",
+    "parent": "143025",
+    "label": "Any probation(1 variables)"
+  },
+  {
+    "id": "143027",
+    "parent": "143025",
+    "label": "Stop date(2 variables)"
+  },
+  {
+    "id": "143028",
+    "parent": "143025",
+    "label": "# of times(1 variables)"
+  },
+  {
+    "id": "143029",
+    "parent": "143020",
+    "label": "Counseling(5 variables)"
+  },
+  {
+    "id": "143030",
+    "parent": "143029",
+    "label": "Any counseling(1 variables)"
+  },
+  {
+    "id": "143031",
+    "parent": "143029",
+    "label": "Age at referral(1 variables)"
+  },
+  {
+    "id": "143032",
+    "parent": "143029",
+    "label": "# of times(1 variables)"
+  },
+  {
+    "id": "143033",
+    "parent": "143029",
+    "label": "Stop date(2 variables)"
+  },
+  {
+    "id": "143034",
+    "parent": "142979",
+    "label": "Substance use(371 variables)"
+  },
+  {
+    "id": "143035",
+    "parent": "143034",
+    "label": "Smoking(8 variables)"
+  },
+  {
+    "id": "143036",
+    "parent": "143035",
+    "label": "Ever or any smoking(4 variables)"
+  },
+  {
+    "id": "143037",
+    "parent": "143035",
+    "label": "Age 1st time smoked(3 variables)"
+  },
+  {
+    "id": "143038",
+    "parent": "143035",
+    "label": "Frequency(1 variables)"
+  },
+  {
+    "id": "143039",
+    "parent": "143034",
+    "label": "Alcohol(72 variables)"
+  },
+  {
+    "id": "143040",
+    "parent": "143039",
+    "label": "Ever or any drinking(15 variables)"
+  },
+  {
+    "id": "143041",
+    "parent": "143039",
+    "label": "Age 1st drink(3 variables)"
+  },
+  {
+    "id": "143042",
+    "parent": "143039",
+    "label": "# of times(1 variables)"
+  },
+  {
+    "id": "143043",
+    "parent": "143039",
+    "label": "Frequency of drinking(55 variables)"
+  },
+  {
+    "id": "143044",
+    "parent": "143039",
+    "label": "Others present during alcohol questions(13 variables)"
+  },
+  {
+    "id": "143045",
+    "parent": "143039",
+    "label": "Age 1st drink(3 variables)"
+  },
+  {
+    "id": "143046",
+    "parent": "143039",
+    "label": "Arrest(1 variables)"
+  },
+  {
+    "id": "143047",
+    "parent": "143034",
+    "label": "Marijuana(169 variables)"
+  },
+  {
+    "id": "143048",
+    "parent": "143047",
+    "label": "Any use(74 variables)"
+  },
+  {
+    "id": "143049",
+    "parent": "143048",
+    "label": "Ever use(1 variables)"
+  },
+  {
+    "id": "143050",
+    "parent": "143048",
+    "label": "# of times(6 variables)"
+  },
+  {
+    "id": "143051",
+    "parent": "143048",
+    "label": "Date(67 variables)"
+  },
+  {
+    "id": "143052",
+    "parent": "143047",
+    "label": "1st use(7 variables)"
+  },
+  {
+    "id": "143053",
+    "parent": "143052",
+    "label": "Age 1st use(5 variables)"
+  },
+  {
+    "id": "143054",
+    "parent": "143052",
+    "label": "Date of 1st use(2 variables)"
+  },
+  {
+    "id": "143055",
+    "parent": "143047",
+    "label": "Pregnancy(74 variables)"
+  },
+  {
+    "id": "143056",
+    "parent": "143055",
+    "label": "Before(59 variables)"
+  },
+  {
+    "id": "143057",
+    "parent": "143055",
+    "label": "During(15 variables)"
+  },
+  {
+    "id": "143058",
+    "parent": "143047",
+    "label": "# of times past year(3 variables)"
+  },
+  {
+    "id": "143059",
+    "parent": "143047",
+    "label": "Date most recent use(6 variables)"
+  },
+  {
+    "id": "143060",
+    "parent": "143047",
+    "label": "# of times last 4 weeks(5 variables)"
+  },
+  {
+    "id": "143061",
+    "parent": "143034",
+    "label": "Cocaine or other drugs(122 variables)"
+  },
+  {
+    "id": "143062",
+    "parent": "143061",
+    "label": "Any use(14 variables)"
+  },
+  {
+    "id": "143063",
+    "parent": "143062",
+    "label": "Ever or any use(3 variables)"
+  },
+  {
+    "id": "143064",
+    "parent": "143062",
+    "label": "# of times(11 variables)"
+  },
+  {
+    "id": "143065",
+    "parent": "143061",
+    "label": "During work hours(4 variables)"
+  },
+  {
+    "id": "143066",
+    "parent": "143065",
+    "label": "Any(2 variables)"
+  },
+  {
+    "id": "143067",
+    "parent": "143065",
+    "label": "# of times(2 variables)"
+  },
+  {
+    "id": "143068",
+    "parent": "143061",
+    "label": "Pregnancy(69 variables)"
+  },
+  {
+    "id": "143069",
+    "parent": "143068",
+    "label": "Before pregnancy(59 variables)"
+  },
+  {
+    "id": "143070",
+    "parent": "143068",
+    "label": "During pregnancy(10 variables)"
+  },
+  {
+    "id": "143071",
+    "parent": "143061",
+    "label": "Age 1st use(10 variables)"
+  },
+  {
+    "id": "143072",
+    "parent": "143061",
+    "label": "Date most recent use(10 variables)"
+  },
+  {
+    "id": "143073",
+    "parent": "143061",
+    "label": "# of times last 4 weeks(10 variables)"
+  },
+  {
+    "id": "143074",
+    "parent": "143061",
+    "label": "Method(5 variables)"
+  },
+  {
+    "id": "143075",
+    "parent": "#",
+    "label": "Survey Methodology(453 variables)"
+  },
+  {
+    "id": "143076",
+    "parent": "143075",
+    "label": "Summary measures(243 variables)"
+  },
+  {
+    "id": "143077",
+    "parent": "143076",
+    "label": "Interview date(46 variables)"
+  },
+  {
+    "id": "143078",
+    "parent": "143076",
+    "label": "Sampling weights(60 variables)"
+  },
+  {
+    "id": "143079",
+    "parent": "143078",
+    "label": "Sampling weights(30 variables)"
+  },
+  {
+    "id": "143080",
+    "parent": "143078",
+    "label": "Cross sectional weights(30 variables)"
+  },
+  {
+    "id": "143081",
+    "parent": "143076",
+    "label": "Sample type(1 variables)"
+  },
+  {
+    "id": "143082",
+    "parent": "143076",
+    "label": "Reason for non-interview(29 variables)"
+  },
+  {
+    "id": "143083",
+    "parent": "143076",
+    "label": "% of Questions Refused(10 variables)"
+  },
+  {
+    "id": "143084",
+    "parent": "143076",
+    "label": "% of Questions Don't Know(10 variables)"
+  },
+  {
+    "id": "143085",
+    "parent": "143076",
+    "label": "# of responses(4 variables)"
+  },
+  {
+    "id": "143086",
+    "parent": "143076",
+    "label": "Incentives(27 variables)"
+  },
+  {
+    "id": "143087",
+    "parent": "143076",
+    "label": "Interview attempts and contacts(25 variables)"
+  },
+  {
+    "id": "143088",
+    "parent": "143076",
+    "label": "# interviewers on case(3 variables)"
+  },
+  {
+    "id": "143089",
+    "parent": "143076",
+    "label": "Additional locating efforts(4 variables)"
+  },
+  {
+    "id": "143090",
+    "parent": "143076",
+    "label": "Ever refusal(4 variables)"
+  },
+  {
+    "id": "143091",
+    "parent": "143076",
+    "label": "Case review outcome(4 variables)"
+  },
+  {
+    "id": "143092",
+    "parent": "143076",
+    "label": "Replicate group(4 variables)"
+  },
+  {
+    "id": "143093",
+    "parent": "143076",
+    "label": "Disposition date(8 variables)"
+  },
+  {
+    "id": "143094",
+    "parent": "143076",
+    "label": "Interviewer quality(4 variables)"
+  },
+  {
+    "id": "143095",
+    "parent": "143075",
+    "label": "Interviewer Characteristics(210 variables)"
+  },
+  {
+    "id": "143096",
+    "parent": "143095",
+    "label": "Interviewer ID(30 variables)"
+  },
+  {
+    "id": "143097",
+    "parent": "143095",
+    "label": "Position(3 variables)"
+  },
+  {
+    "id": "143098",
+    "parent": "143095",
+    "label": "Characteristics available(3 variables)"
+  },
+  {
+    "id": "143099",
+    "parent": "143095",
+    "label": "Age(26 variables)"
+  },
+  {
+    "id": "143100",
+    "parent": "143095",
+    "label": "Race(30 variables)"
+  },
+  {
+    "id": "143101",
+    "parent": "143095",
+    "label": "Ethnicity(4 variables)"
+  },
+  {
+    "id": "143102",
+    "parent": "143095",
+    "label": "Sex(30 variables)"
+  },
+  {
+    "id": "143103",
+    "parent": "143095",
+    "label": "Education(30 variables)"
+  },
+  {
+    "id": "143104",
+    "parent": "143095",
+    "label": "Occupation(3 variables)"
+  },
+  {
+    "id": "143105",
+    "parent": "143095",
+    "label": "Experience(4 variables)"
+  },
+  {
+    "id": "143106",
+    "parent": "143095",
+    "label": "Date start work in round(6 variables)"
+  },
+  {
+    "id": "143107",
+    "parent": "143095",
+    "label": "Date stop work in round(9 variables)"
+  },
+  {
+    "id": "143108",
+    "parent": "143095",
+    "label": "Average hours per completed interview(3 variables)"
+  },
+  {
+    "id": "143109",
+    "parent": "143095",
+    "label": "Speaks Spanish(3 variables)"
+  },
+  {
+    "id": "143110",
+    "parent": "143095",
+    "label": "# years interviewed R(26 variables)"
+  }
+]
