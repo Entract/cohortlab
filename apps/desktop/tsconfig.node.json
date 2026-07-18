@@ -8,6 +8,8 @@
   },
   "references": [
     { "path": "../../packages/contracts" },
+    { "path": "../../packages/catalogue" },
+    { "path": "../../packages/nlsy79" },
     { "path": "../../packages/storage" }
   ],
   "include": [

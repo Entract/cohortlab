@@ -1,10 +1,13 @@
 import { join } from "node:path";
 import { app, BrowserWindow, Menu, shell } from "electron";
 import { CohortLabStore } from "@cohortlab/storage";
-import { registerIpcHandlers, removeIpcHandlers } from "./ipc";
+import { CatalogueStore } from "@cohortlab/catalogue";
+import { DatasetService } from "./datasets/service";
+import { registerDatasetIpcHandlers, registerIpcHandlers, removeIpcHandlers } from "./ipc";
 
 let mainWindow: BrowserWindow | undefined;
 let store: CohortLabStore | undefined;
+let catalogueStore: CatalogueStore | undefined;
 
 function createWindow(): void {
   const window = new BrowserWindow({
@@ -58,9 +61,15 @@ if (!acquiredLock) {
 
   void app.whenReady().then(() => {
     Menu.setApplicationMenu(null);
-    store = new CohortLabStore(join(app.getPath("userData"), "cohortlab.db"));
+    const databasePath = join(app.getPath("userData"), "cohortlab.db");
+    store = new CohortLabStore(databasePath);
+    catalogueStore = new CatalogueStore(databasePath);
     store.ensureDefaultProject();
     registerIpcHandlers(store);
+    const hierarchyDirectory = app.isPackaged
+      ? join(process.resourcesPath, "metadata/nlsy79/investigator")
+      : join(__dirname, "../../data/metadata/nlsy79/investigator");
+    registerDatasetIpcHandlers(new DatasetService(catalogueStore, hierarchyDirectory));
     createWindow();
 
     app.on("activate", () => {
@@ -77,4 +86,6 @@ app.on("before-quit", () => {
   removeIpcHandlers();
   store?.close();
   store = undefined;
+  catalogueStore?.close();
+  catalogueStore = undefined;
 });

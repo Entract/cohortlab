@@ -10,12 +10,15 @@
   },
   "references": [
     { "path": "../packages/contracts" },
+    { "path": "../packages/catalogue" },
+    { "path": "../packages/nlsy79" },
     { "path": "../packages/storage" }
   ],
   "include": [
     "unit/**/*.ts",
     "unit/**/*.tsx",
     "integration/**/*.ts",
-    "../apps/desktop/src/renderer/src/App.tsx"
+    "../apps/desktop/src/renderer/src/App.tsx",
+    "../apps/desktop/src/renderer/features/**/*.tsx"
   ]
 }

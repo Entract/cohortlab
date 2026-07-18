@@ -4,14 +4,17 @@ import { ZodError, type ZodType } from "zod";
 import {
   appendUserMessageInputSchema,
   conversationMessageSchema,
+  chooseDatasetResultSchema,
   createProjectInputSchema,
   emptyInputSchema,
+  datasetStatusSchema,
   ipcChannels,
   projectInputSchema,
   projectSchema,
   type IpcResponse,
 } from "@cohortlab/contracts";
 import type { CohortLabStore } from "@cohortlab/storage";
+import type { DatasetService } from "./datasets/service";
 
 function toError(error: unknown): { code: string; message: string; details?: unknown } {
   if (error instanceof ZodError) {
@@ -34,17 +37,32 @@ function registerHandler<TInput, TOutput>(options: {
   channel: string;
   input: ZodType<TInput>;
   output: ZodType<TOutput>;
-  execute(input: TInput): TOutput;
+  execute(input: TInput): TOutput | Promise<TOutput>;
 }): void {
-  ipcMain.handle(options.channel, (_event, rawInput: unknown): IpcResponse<TOutput> => {
+  ipcMain.handle(options.channel, async (_event, rawInput: unknown): Promise<IpcResponse<TOutput>> => {
     const traceId = `trace_${randomUUID()}`;
     try {
       const input = options.input.parse(rawInput ?? {});
-      const data = options.output.parse(options.execute(input));
+      const data = options.output.parse(await options.execute(input));
       return { ok: true, traceId, data };
     } catch (error) {
       return { ok: false, traceId, error: toError(error) };
     }
+  });
+}
+
+export function registerDatasetIpcHandlers(service: DatasetService): void {
+  registerHandler({
+    channel: ipcChannels.datasetsStatus,
+    input: emptyInputSchema,
+    output: datasetStatusSchema,
+    execute: () => service.status(),
+  });
+  registerHandler({
+    channel: ipcChannels.datasetsChooseAndIngest,
+    input: emptyInputSchema,
+    output: chooseDatasetResultSchema,
+    execute: () => service.chooseAndIngest(),
   });
 }
 

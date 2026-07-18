@@ -4,7 +4,7 @@
       "id": "t-002",
       "title": "Bootstrap the Electron project conversation workspace",
       "description": "Create the strict TypeScript Electron/React workspace with a secure main/preload/renderer boundary, typed IPC, local migrations, persistent projects and messages, a project rail, central conversation shell, research inspector, lint/typecheck/test/build commands, and a runnable Windows development baseline.",
-      "status": "in-progress",
+      "status": "done",
       "dependsOn": [
         "t-001"
       ],
@@ -20,13 +20,14 @@
         "tests/**"
       ],
       "canParallelize": false,
-      "planDoc": "04_USER_JOURNEYS_AND_UX.md"
+      "planDoc": "04_USER_JOURNEYS_AND_UX.md",
+      "completedCommit": "6b3c215af0a5639838acc48e30b47e1bcc134889"
     },
     {
       "id": "t-003",
       "title": "Ingest and index NLSY79 metadata safely",
       "description": "Implement safe ZIP inspection, immutable source registration and SHA-256, durable ingestion jobs, NLSY79 SDF/CDB/RNUM metadata parsing, ingestion of the validated official Investigator hierarchy and memberships, canonical SQLite storage, FTS indexes, archive health checks, and synthetic/real anchor validation without converting the respondent matrix.",
-      "status": "pending",
+      "status": "in-progress",
       "dependsOn": [
         "t-002",
         "t-015"

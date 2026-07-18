@@ -235,6 +235,39 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
 .facts-list div { display: flex; justify-content: space-between; gap: 15px; font-size: 11px; }
 .facts-list dt { color: #7a7368; }
 .facts-list dd { margin: 0; font-weight: 700; text-align: right; }
+.dataset-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 13px; }
+.dataset-panel-heading h3 { margin: 0; }
+.source-state {
+  border: 1px solid #bdb6aa;
+  border-radius: 100px;
+  padding: 4px 7px;
+  color: #655f55;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.source-state-ready { border-color: #82a58d; color: #2f6644; background: #e5efe7; }
+.source-state-failed { border-color: #cc958b; color: #8e2d24; background: #f6e4df; }
+.source-state-ingesting { border-color: #d3a26f; color: #80501e; background: #f5ead9; }
+.ingestion-progress { display: flex; align-items: flex-start; gap: 10px; margin-top: 14px; border-top: 1px solid #d2ccbf; padding-top: 13px; }
+.ingestion-progress strong { font-size: 11px; }
+.ingestion-progress p { margin: 2px 0 0; }
+.activity-indicator { width: 8px; height: 8px; margin-top: 4px; border-radius: 50%; background: #d64b30; animation: pulse 1.3s ease-in-out infinite; }
+.attach-dataset-button {
+  width: 100%;
+  margin-top: 14px;
+  border: 1px solid #363229;
+  padding: 9px 10px;
+  color: #fff;
+  background: #363229;
+  font-size: 11px;
+  font-weight: 700;
+}
+.attach-dataset-button:disabled { cursor: wait; opacity: 0.55; }
+.dataset-boundary-note { margin-top: 9px !important; }
+.dataset-error { margin-top: 12px !important; color: #8e2d24 !important; }
+@keyframes pulse { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1); } }
 .next-step-card { margin: 4px -9px 0; border: 1px solid #d7a18e; padding: 16px; background: #f6e5dc; }
 .step-number {
   display: inline-block;

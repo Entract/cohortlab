@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "outDir": "../../out/types/nlsy79",
+    "rootDir": "src",
+    "tsBuildInfoFile": "../../out/types/nlsy79.tsbuildinfo",
+    "types": ["node"]
+  },
+  "references": [
+    { "path": "../catalogue" }
+  ],
+  "include": ["src/**/*.ts"]
+}

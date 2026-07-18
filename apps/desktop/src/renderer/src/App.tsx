@@ -1,10 +1,12 @@
 import type {
   CohortLabApi,
   ConversationMessage,
+  DatasetStatus,
   Project,
 } from '@cohortlab/contracts';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { FormEvent, JSX } from 'react';
+import { DatasetPanel } from '../features/datasets/DatasetPanel';
 
 interface AppProps {
   api: CohortLabApi;
@@ -27,6 +29,8 @@ export function App({ api }: AppProps): JSX.Element {
   const [isCreatingProject, setIsCreatingProject] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [datasetStatus, setDatasetStatus] = useState<DatasetStatus | null>(null);
+  const [isIngesting, setIsIngesting] = useState(false);
 
   const activeProject = useMemo(
     () => projects.find((project) => project.id === activeProjectId) ?? null,
@@ -78,6 +82,18 @@ export function App({ api }: AppProps): JSX.Element {
     };
   }, [api, readMessages]);
 
+  useEffect(() => {
+    let cancelled = false;
+    void api.datasets.status().then((result) => {
+      if (cancelled) return;
+      if (result.ok) setDatasetStatus(result.data);
+      else setError(result.error.message);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [api]);
+
   const createProject = async (event: FormEvent<HTMLFormElement>): Promise<void> => {
     event.preventDefault();
     const name = newProjectName.trim();
@@ -118,6 +134,16 @@ export function App({ api }: AppProps): JSX.Element {
     setMessages((current) => [...current, result.data]);
     setDraft('');
     setIsSending(false);
+  };
+
+  const attachDataset = async (): Promise<void> => {
+    if (isIngesting) return;
+    setIsIngesting(true);
+    setError(null);
+    const result = await api.datasets.chooseAndIngest();
+    if (!result.ok) setError(result.error.message);
+    else setDatasetStatus(result.data.status);
+    setIsIngesting(false);
   };
 
   return (
@@ -193,7 +219,9 @@ export function App({ api }: AppProps): JSX.Element {
             <p className="eyebrow">Persistent project conversation</p>
             <h2>{activeProject?.title ?? 'Opening workspace…'}</h2>
           </div>
-          <span className="dataset-pill">NLSY79 · metadata not attached</span>
+          <span className="dataset-pill">
+            NLSY79 · {datasetStatus?.source?.state === 'ready' ? 'metadata ready' : 'metadata not attached'}
+          </span>
         </header>
 
         {error ? <div className="error-banner" role="alert">{error}</div> : null}
@@ -240,19 +268,18 @@ export function App({ api }: AppProps): JSX.Element {
           <p>{activeProject?.description || 'No project brief has been recorded yet.'}</p>
         </section>
 
-        <section className="inspector-section">
-          <h3>Dataset</h3>
-          <dl className="facts-list">
-            <div><dt>Cohort</dt><dd>NLSY79</dd></div>
-            <div><dt>Archive</dt><dd>Not attached</dd></div>
-            <div><dt>Catalogue</dt><dd>Pending ingestion</dd></div>
-          </dl>
-        </section>
+        <DatasetPanel
+          status={datasetStatus}
+          isBusy={isIngesting}
+          onAttach={() => void attachDataset()}
+        />
 
         <section className="inspector-section next-step-card">
-          <span className="step-number">Next</span>
-          <h3>Build the catalogue</h3>
-          <p>The next checkpoint will add source validation, metadata ingestion, hierarchy browse, and variable retrieval.</p>
+          <span className="step-number">{datasetStatus?.source?.state === 'ready' ? 'Ready' : 'Next'}</span>
+          <h3>{datasetStatus?.source?.state === 'ready' ? 'Browse the hierarchy' : 'Build the catalogue'}</h3>
+          <p>{datasetStatus?.source?.state === 'ready'
+            ? 'Metadata is validated. The next slice exposes hierarchy browse and variable retrieval.'
+            : 'Select the official archive to validate and index its metadata without reading respondent rows.'}</p>
         </section>
 
         <section className="inspector-section boundary-note">

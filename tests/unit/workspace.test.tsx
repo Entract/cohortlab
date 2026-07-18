@@ -47,6 +47,14 @@ function createApi(): CohortLabApi {
         },
       })),
     },
+    datasets: {
+      status: vi.fn().mockResolvedValue({
+        ok: true,
+        traceId: 'trace_dataset_status',
+        data: { source: null, job: null },
+      }),
+      chooseAndIngest: vi.fn(),
+    },
   };
 }
 

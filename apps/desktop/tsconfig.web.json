@@ -11,5 +11,10 @@
   "references": [
     { "path": "../../packages/contracts" }
   ],
-  "include": ["src/renderer/src/**/*.ts", "src/renderer/src/**/*.tsx"]
+  "include": [
+    "src/renderer/src/**/*.ts",
+    "src/renderer/src/**/*.tsx",
+    "src/renderer/features/**/*.ts",
+    "src/renderer/features/**/*.tsx"
+  ]
 }

@@ -5,6 +5,8 @@
   "type": "module",
   "dependencies": {
     "@cohortlab/contracts": "0.1.0",
+    "@cohortlab/catalogue": "0.1.0",
+    "@cohortlab/nlsy79": "0.1.0",
     "@cohortlab/storage": "0.1.0"
   }
 }

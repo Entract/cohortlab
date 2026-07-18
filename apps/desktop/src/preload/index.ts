@@ -5,6 +5,8 @@ import {
   type CohortLabApi,
   type ConversationMessage,
   type CreateProjectInput,
+  type ChooseDatasetResult,
+  type DatasetStatus,
   type IpcResponse,
   type Project,
   type ProjectInput,
@@ -25,6 +27,11 @@ const api: CohortLabApi = {
       invoke<ConversationMessage[]>(ipcChannels.conversationList, input),
     append: (input: AppendUserMessageInput) =>
       invoke<ConversationMessage>(ipcChannels.conversationAppend, input),
+  },
+  datasets: {
+    status: () => invoke<DatasetStatus>(ipcChannels.datasetsStatus, {}),
+    chooseAndIngest: () =>
+      invoke<ChooseDatasetResult>(ipcChannels.datasetsChooseAndIngest, {}),
   },
 };
 
