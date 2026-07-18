@@ -3,7 +3,13 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import yazl from 'yazl';
-import { CatalogueStore, type ArchiveManifest } from '@cohortlab/catalogue';
+import {
+  CatalogueStore,
+  type ArchiveManifest,
+  type CatalogueValidationReport,
+  type HierarchyMembershipRecord,
+  type HierarchyNodeRecord,
+} from '@cohortlab/catalogue';
 import {
   inspectNlsy79Archive,
   parseCodebookLines,
@@ -39,6 +45,10 @@ async function writeFixtureArchive(destination: string): Promise<void> {
     zip.outputStream.pipe(createWriteStream(destination)).on('close', resolve).on('error', reject);
     zip.end();
   });
+}
+
+async function* records<T>(values: T[]): AsyncGenerator<T> {
+  for (const value of values) yield value;
 }
 
 describe('NLSY79 metadata-only ingestion boundary', () => {
@@ -105,6 +115,68 @@ describe('NLSY79 metadata-only ingestion boundary', () => {
       const report = store.validateSource(source.id);
       expect(report.metrics).toMatchObject({ variableCount: 2, sdfCount: 2, codebookCount: 2 });
       expect(report.passed).toBe(false);
+
+      const hierarchyNodes: HierarchyNodeRecord[] = [
+        {
+          nodeId: 'root_health',
+          parentId: null,
+          title: 'Health',
+          expectedCount: 1,
+          nodeType: 'root',
+          depth: 0,
+          provenance: 'source',
+          membershipProvenance: 'investigator-descendant-union',
+        },
+        {
+          nodeId: 'leaf_birth_control',
+          parentId: 'root_health',
+          title: 'Birth control',
+          expectedCount: 1,
+          nodeType: 'leaf',
+          depth: 1,
+          provenance: 'source',
+          membershipProvenance: 'investigator-direct',
+        },
+      ];
+      const memberships: HierarchyMembershipRecord[] = [
+        { nodeId: 'root_health', rnum: 'R07746.00', provenance: 'investigator-descendant-union' },
+        { nodeId: 'leaf_birth_control', rnum: 'R07746.00', provenance: 'investigator-direct' },
+      ];
+      await store.importHierarchyNodes(source.id, job.id, records(hierarchyNodes), 2);
+      await store.importHierarchyMemberships(source.id, job.id, records(memberships), 2);
+      store.rebuildSearchIndexes(source.id, job.id);
+      const syntheticReport: CatalogueValidationReport = {
+        passed: true,
+        generatedAt: new Date().toISOString(),
+        checks: [],
+        metrics: {
+          variableCount: 2,
+          sdfCount: 2,
+          codebookCount: 2,
+          hierarchyNodeCount: 2,
+          hierarchyRootCount: 1,
+          maximumHierarchyDepth: 1,
+          hierarchyMembershipCount: 2,
+          uniqueHierarchyRnumCount: 1,
+        },
+      };
+      store.publish(source.id, job.id, syntheticReport);
+      expect(store.listHierarchyRoots()).toMatchObject([
+        { nodeId: 'root_health', title: 'Health', provenance: 'source', path: ['Health'] },
+      ]);
+      expect(store.listHierarchyChildren('root_health')).toMatchObject([
+        { nodeId: 'leaf_birth_control', title: 'Birth control', path: ['Health', 'Birth control'] },
+      ]);
+      expect(store.search('pill', 10)).toMatchObject({
+        groups: [{ node: { nodeId: 'leaf_birth_control' }, variables: [{ rnum: 'R07746.00' }] }],
+      });
+      expect(store.search('pill', 10, 1982, 1982).returnedVariableCount).toBe(1);
+      expect(store.search('pill', 10, 2000, 2022).returnedVariableCount).toBe(0);
+      expect(store.getVariable('R07746.00')).toMatchObject({
+        rnum: 'R07746.00',
+        description: 'CONTRACEPTION METHOD - PILL',
+        hierarchy: [{ nodeId: 'leaf_birth_control', provenance: 'source' }],
+      });
     } finally {
       store.close();
     }

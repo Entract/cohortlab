@@ -29,6 +29,22 @@ describeReal('real NLSY79 archive ingestion', () => {
         },
       });
       expect(result.status.source?.manifest.requiredEntries.respondentData).toMatch(/\.(csv|dat)$/i);
+      expect(store.listHierarchyRoots()).toHaveLength(12);
+      expect(store.search('R07746.00', 10)).toMatchObject({
+        groups: [{ matchReason: 'exact-rnum', variables: [{ rnum: 'R07746.00' }] }],
+      });
+      expect(store.search('birth control', 24).groups.some((group) => group.node.title === 'Birth control')).toBe(true);
+      expect(store.search('expected number of children', 24).returnedVariableCount).toBeGreaterThan(0);
+      expect(store.getVariable('R07746.00')).toMatchObject({
+        rnum: 'R07746.00',
+        year: '1982',
+        description: expect.stringContaining('PILL'),
+        universeText: expect.stringContaining('female'),
+        valueLabels: expect.arrayContaining([{ count: 3619, value: '3', label: 'PILL' }]),
+        hierarchy: expect.arrayContaining([
+          expect.objectContaining({ title: 'Birth control', provenance: 'source' }),
+        ]),
+      });
     } finally {
       store.close();
       rmSync(directory, { recursive: true, force: true });

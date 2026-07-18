@@ -7,6 +7,7 @@ import type {
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { FormEvent, JSX } from 'react';
 import { DatasetPanel } from '../features/datasets/DatasetPanel';
+import { CatalogueWorkspace } from '../features/catalogue/CatalogueWorkspace';
 
 interface AppProps {
   api: CohortLabApi;
@@ -31,6 +32,7 @@ export function App({ api }: AppProps): JSX.Element {
   const [error, setError] = useState<string | null>(null);
   const [datasetStatus, setDatasetStatus] = useState<DatasetStatus | null>(null);
   const [isIngesting, setIsIngesting] = useState(false);
+  const [workspaceMode, setWorkspaceMode] = useState<'conversation' | 'catalogue'>('conversation');
 
   const activeProject = useMemo(
     () => projects.find((project) => project.id === activeProjectId) ?? null,
@@ -157,6 +159,23 @@ export function App({ api }: AppProps): JSX.Element {
           </div>
         </header>
 
+        <nav className="workspace-switcher" aria-label="Workspace sections">
+          <button
+            type="button"
+            className={workspaceMode === 'conversation' ? 'active' : ''}
+            onClick={() => setWorkspaceMode('conversation')}
+          >
+            <span>01</span> Conversation
+          </button>
+          <button
+            type="button"
+            className={workspaceMode === 'catalogue' ? 'active' : ''}
+            onClick={() => setWorkspaceMode('catalogue')}
+          >
+            <span>02</span> Catalogue
+          </button>
+        </nav>
+
         <section className="rail-section">
           <div className="section-heading-row">
             <h2>Projects</h2>
@@ -213,6 +232,8 @@ export function App({ api }: AppProps): JSX.Element {
         </section>
       </aside>
 
+      {workspaceMode === 'conversation' ? (
+        <>
       <section className="conversation-pane" aria-label="Project conversation">
         <header className="conversation-header">
           <div>
@@ -287,6 +308,15 @@ export function App({ api }: AppProps): JSX.Element {
           <p>The assistant will work from metadata and approved narrow extracts, never the complete respondent matrix.</p>
         </section>
       </aside>
+        </>
+      ) : (
+        <CatalogueWorkspace
+          api={api}
+          ready={datasetStatus?.source?.state === 'ready'}
+          isIngesting={isIngesting}
+          onAttach={() => void attachDataset()}
+        />
+      )}
     </main>
   );
 }

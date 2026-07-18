@@ -3,7 +3,8 @@ import { app, BrowserWindow, Menu, shell } from "electron";
 import { CohortLabStore } from "@cohortlab/storage";
 import { CatalogueStore } from "@cohortlab/catalogue";
 import { DatasetService } from "./datasets/service";
-import { registerDatasetIpcHandlers, registerIpcHandlers, removeIpcHandlers } from "./ipc";
+import { CatalogueService } from "./catalogue/service";
+import { registerCatalogueIpcHandlers, registerDatasetIpcHandlers, registerIpcHandlers, removeIpcHandlers } from "./ipc";
 
 let mainWindow: BrowserWindow | undefined;
 let store: CohortLabStore | undefined;
@@ -70,6 +71,7 @@ if (!acquiredLock) {
       ? join(process.resourcesPath, "metadata/nlsy79/investigator")
       : join(__dirname, "../../data/metadata/nlsy79/investigator");
     registerDatasetIpcHandlers(new DatasetService(catalogueStore, hierarchyDirectory));
+    registerCatalogueIpcHandlers(new CatalogueService(catalogueStore));
     createWindow();
 
     app.on("activate", () => {

@@ -139,3 +139,58 @@ export interface IngestionProgress {
   processed: number;
   total: number;
 }
+
+export interface CatalogueHierarchyNode {
+  nodeId: string;
+  parentId: string | null;
+  title: string;
+  expectedCount: number;
+  nodeType: 'root' | 'internal' | 'leaf';
+  depth: number;
+  provenance: 'source';
+  membershipProvenance: 'investigator-direct' | 'investigator-descendant-union';
+  path: string[];
+}
+
+export interface CatalogueVariableSummary {
+  rnum: string;
+  year: string;
+  description: string;
+  questionName: string;
+  variableType: 'primary' | 'secondary' | 'tertiary' | 'unknown';
+  universeExcerpt: string;
+}
+
+export interface CatalogueVariableDetail extends CatalogueVariableSummary {
+  originalQuestionName: string;
+  questionText: string;
+  universeText: string;
+  valueLabels: ValueLabel[];
+  valueLabelsTruncated: boolean;
+  codebookExcerpt: string;
+  codebookExcerptTruncated: boolean;
+  sourceLocation: string;
+  hierarchy: CatalogueHierarchyNode[];
+}
+
+export interface CatalogueSearchGroup {
+  node: CatalogueHierarchyNode;
+  matchReason: 'hierarchy-title' | 'variable-metadata' | 'exact-rnum';
+  variables: CatalogueVariableSummary[];
+}
+
+export interface CatalogueSearchResult {
+  query: string;
+  groups: CatalogueSearchGroup[];
+  ungroupedVariables: CatalogueVariableSummary[];
+  returnedVariableCount: number;
+  truncated: boolean;
+}
+
+export interface CatalogueNodeVariablesResult {
+  node: CatalogueHierarchyNode;
+  variables: CatalogueVariableSummary[];
+  offset: number;
+  limit: number;
+  total: number;
+}

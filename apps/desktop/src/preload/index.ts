@@ -2,6 +2,14 @@ import { contextBridge, ipcRenderer } from "electron";
 import {
   ipcChannels,
   type AppendUserMessageInput,
+  type CatalogueChildrenInput,
+  type CatalogueHierarchyNode,
+  type CatalogueNodeVariablesInput,
+  type CatalogueNodeVariablesResult,
+  type CatalogueSearchInput,
+  type CatalogueSearchResult,
+  type CatalogueVariableDetail,
+  type CatalogueVariableInput,
   type CohortLabApi,
   type ConversationMessage,
   type CreateProjectInput,
@@ -32,6 +40,17 @@ const api: CohortLabApi = {
     status: () => invoke<DatasetStatus>(ipcChannels.datasetsStatus, {}),
     chooseAndIngest: () =>
       invoke<ChooseDatasetResult>(ipcChannels.datasetsChooseAndIngest, {}),
+  },
+  catalogue: {
+    roots: () => invoke<CatalogueHierarchyNode[]>(ipcChannels.catalogueRoots, {}),
+    children: (input: CatalogueChildrenInput) =>
+      invoke<CatalogueHierarchyNode[]>(ipcChannels.catalogueChildren, input),
+    nodeVariables: (input: CatalogueNodeVariablesInput) =>
+      invoke<CatalogueNodeVariablesResult>(ipcChannels.catalogueNodeVariables, input),
+    search: (input: CatalogueSearchInput) =>
+      invoke<CatalogueSearchResult>(ipcChannels.catalogueSearch, input),
+    variable: (input: CatalogueVariableInput) =>
+      invoke<CatalogueVariableDetail>(ipcChannels.catalogueVariable, input),
   },
 };
 

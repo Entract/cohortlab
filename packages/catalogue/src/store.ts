@@ -6,6 +6,12 @@ import type {
   ArchiveManifest,
   CatalogueSource,
   CatalogueStatus,
+  CatalogueHierarchyNode,
+  CatalogueNodeVariablesResult,
+  CatalogueSearchGroup,
+  CatalogueSearchResult,
+  CatalogueVariableDetail,
+  CatalogueVariableSummary,
   CatalogueValidationCheck,
   CatalogueValidationReport,
   CodebookRecord,
@@ -46,6 +52,32 @@ type JobRow = {
   started_at: string;
   updated_at: string;
   completed_at: string | null;
+};
+
+type HierarchyRow = {
+  node_id: string;
+  parent_id: string | null;
+  title: string;
+  expected_count: number;
+  node_type: CatalogueHierarchyNode['nodeType'];
+  depth: number;
+  provenance: 'source';
+  membership_provenance: CatalogueHierarchyNode['membershipProvenance'];
+};
+
+type VariableRow = {
+  rnum: string;
+  year: string;
+  description: string;
+  question_name: string;
+  variable_type: CatalogueVariableSummary['variableType'];
+  original_question_name?: string;
+  question_text?: string;
+  universe_text: string;
+  value_labels_json?: string;
+  codebook_excerpt?: string;
+  codebook_length?: number;
+  source_location?: string;
 };
 
 const migration = `
@@ -712,6 +744,316 @@ export class CatalogueStore {
     }
   }
 
+  listHierarchyRoots(): CatalogueHierarchyNode[] {
+    const sourceId = this.#readySourceId();
+    return this.#listHierarchy(sourceId, null);
+  }
+
+  listHierarchyChildren(nodeId: string): CatalogueHierarchyNode[] {
+    const sourceId = this.#readySourceId();
+    if (!this.#getHierarchyRow(sourceId, nodeId)) throw new Error(`Hierarchy node not found: ${nodeId}`);
+    return this.#listHierarchy(sourceId, nodeId);
+  }
+
+  listNodeVariables(nodeId: string, offset: number, limit: number): CatalogueNodeVariablesResult {
+    const sourceId = this.#readySourceId();
+    const row = this.#getHierarchyRow(sourceId, nodeId);
+    if (!row) throw new Error(`Hierarchy node not found: ${nodeId}`);
+    const totalRow = this.#database
+      .prepare(`
+        SELECT COUNT(*) AS total
+        FROM catalogue_hierarchy_memberships
+        WHERE source_id = ? AND node_id = ?
+      `)
+      .get(sourceId, nodeId) as { total: number };
+    const variables = this.#listNodeVariableSummaries(sourceId, nodeId, limit, offset);
+    return {
+      node: this.#toHierarchyNode(sourceId, row),
+      variables: variables.map(toVariableSummary),
+      offset,
+      limit,
+      total: totalRow.total,
+    };
+  }
+
+  getVariable(rnum: string): CatalogueVariableDetail | undefined {
+    const sourceId = this.#readySourceId();
+    const row = this.#database
+      .prepare(`
+        SELECT rnum, year, description, question_name, variable_type,
+               original_question_name, question_text, universe_text,
+               value_labels_json, substr(codebook_text, 1, 12000) AS codebook_excerpt,
+               length(codebook_text) AS codebook_length, source_location
+        FROM catalogue_variables
+        WHERE source_id = ? AND rnum = ?
+      `)
+      .get(sourceId, rnum.toUpperCase()) as VariableRow | undefined;
+    if (!row) return undefined;
+    const allLabels = JSON.parse(row.value_labels_json ?? '[]') as CatalogueVariableDetail['valueLabels'];
+    const hierarchyRows = this.#database
+      .prepare(`
+        SELECT n.node_id, n.parent_id, n.title, n.expected_count, n.node_type,
+               n.depth, n.provenance, n.membership_provenance
+        FROM catalogue_hierarchy_memberships m
+        JOIN catalogue_hierarchy_nodes n
+          ON n.source_id = m.source_id AND n.node_id = m.node_id
+        WHERE m.source_id = ? AND m.rnum = ? AND n.node_type = 'leaf'
+        ORDER BY n.title, n.node_id
+        LIMIT 20
+      `)
+      .all(sourceId, row.rnum) as HierarchyRow[];
+    return {
+      ...toVariableSummary(row),
+      originalQuestionName: row.original_question_name ?? '',
+      questionText: row.question_text ?? '',
+      universeText: row.universe_text,
+      valueLabels: allLabels.slice(0, 200),
+      valueLabelsTruncated: allLabels.length > 200,
+      codebookExcerpt: row.codebook_excerpt ?? '',
+      codebookExcerptTruncated: (row.codebook_length ?? 0) > 12_000,
+      sourceLocation: row.source_location ?? '',
+      hierarchy: hierarchyRows.map((node) => this.#toHierarchyNode(sourceId, node)),
+    };
+  }
+
+  search(query: string, limit: number, yearFrom?: number, yearTo?: number): CatalogueSearchResult {
+    const sourceId = this.#readySourceId();
+    const normalisedQuery = query.trim();
+    const ftsQuery = toFtsQuery(normalisedQuery);
+    if (!ftsQuery) {
+      return { query: normalisedQuery, groups: [], ungroupedVariables: [], returnedVariableCount: 0, truncated: false };
+    }
+
+    const exact = /^[A-Z]\d{5}\.\d{2}$/i.test(normalisedQuery)
+      ? this.getVariable(normalisedQuery.toUpperCase())
+      : undefined;
+    if (exact) {
+      const exactYear = Number(exact.year);
+      if ((yearFrom !== undefined && (!Number.isInteger(exactYear) || exactYear < yearFrom))
+        || (yearTo !== undefined && (!Number.isInteger(exactYear) || exactYear > yearTo))) {
+        return { query: normalisedQuery, groups: [], ungroupedVariables: [], returnedVariableCount: 0, truncated: false };
+      }
+      const summary: CatalogueVariableSummary = {
+        rnum: exact.rnum,
+        year: exact.year,
+        description: exact.description,
+        questionName: exact.questionName,
+        variableType: exact.variableType,
+        universeExcerpt: exact.universeExcerpt,
+      };
+      const leaf = exact.hierarchy[0];
+      return {
+        query: normalisedQuery,
+        groups: leaf ? [{ node: leaf, matchReason: 'exact-rnum', variables: [summary] }] : [],
+        ungroupedVariables: leaf ? [] : [summary],
+        returnedVariableCount: 1,
+        truncated: false,
+      };
+    }
+    const nodeRows = this.#database
+      .prepare(`
+        SELECT n.node_id, n.parent_id, n.title, n.expected_count, n.node_type,
+               n.depth, n.provenance, n.membership_provenance
+        FROM catalogue_hierarchy_fts f
+        JOIN catalogue_hierarchy_nodes n
+          ON n.source_id = f.source_id AND n.node_id = f.node_id
+        WHERE catalogue_hierarchy_fts MATCH ? AND f.source_id = ?
+        ORDER BY bm25(catalogue_hierarchy_fts), n.depth DESC, n.title
+        LIMIT 8
+      `)
+      .all(ftsQuery, sourceId) as HierarchyRow[];
+    const variableRows = this.#database
+      .prepare(`
+        SELECT v.rnum, v.year, v.description, v.question_name, v.variable_type,
+               substr(v.universe_text, 1, 240) AS universe_text
+        FROM catalogue_variable_fts f
+        JOIN catalogue_variables v ON v.source_id = f.source_id AND v.rnum = f.rnum
+        WHERE catalogue_variable_fts MATCH ? AND f.source_id = ?
+          AND (? IS NULL OR (v.year GLOB '[0-9][0-9][0-9][0-9]' AND CAST(v.year AS INTEGER) >= ?))
+          AND (? IS NULL OR (v.year GLOB '[0-9][0-9][0-9][0-9]' AND CAST(v.year AS INTEGER) <= ?))
+        ORDER BY bm25(catalogue_variable_fts, 0.0, 9.0, 6.0, 4.0, 2.0, 0.5), v.rnum
+        LIMIT ?
+      `)
+      .all(
+        ftsQuery,
+        sourceId,
+        yearFrom ?? null,
+        yearFrom ?? null,
+        yearTo ?? null,
+        yearTo ?? null,
+        limit + 1,
+      ) as VariableRow[];
+
+    const groups = new Map<string, CatalogueSearchGroup>();
+    const groupedRnums = new Set<string>();
+    for (const nodeRow of nodeRows) {
+      if (groups.size >= 8) break;
+      const node = this.#toHierarchyNode(sourceId, nodeRow);
+      const variables = this.#listNodeVariableSummaries(
+        sourceId,
+        node.nodeId,
+        6,
+        0,
+        yearFrom,
+        yearTo,
+      ).map(toVariableSummary);
+      if (variables.length === 0) continue;
+      groups.set(node.nodeId, { node, matchReason: 'hierarchy-title', variables });
+      for (const variable of variables) groupedRnums.add(variable.rnum);
+    }
+
+    const ungroupedVariables: CatalogueVariableSummary[] = [];
+    for (const variableRow of variableRows.slice(0, limit)) {
+      const variable = toVariableSummary(variableRow);
+      if (groupedRnums.has(variable.rnum)) continue;
+      const leafRow = this.#database
+        .prepare(`
+          SELECT n.node_id, n.parent_id, n.title, n.expected_count, n.node_type,
+                 n.depth, n.provenance, n.membership_provenance
+          FROM catalogue_hierarchy_memberships m
+          JOIN catalogue_hierarchy_nodes n
+            ON n.source_id = m.source_id AND n.node_id = m.node_id
+          WHERE m.source_id = ? AND m.rnum = ? AND n.node_type = 'leaf'
+          ORDER BY n.depth DESC, n.title, n.node_id
+          LIMIT 1
+        `)
+        .get(sourceId, variable.rnum) as HierarchyRow | undefined;
+      if (!leafRow) {
+        ungroupedVariables.push(variable);
+        continue;
+      }
+      const existing = groups.get(leafRow.node_id);
+      if (existing) {
+        if (existing.variables.length < 8) existing.variables.push(variable);
+      } else if (groups.size < 8) {
+        groups.set(leafRow.node_id, {
+          node: this.#toHierarchyNode(sourceId, leafRow),
+          matchReason: 'variable-metadata',
+          variables: [variable],
+        });
+      } else {
+        ungroupedVariables.push(variable);
+      }
+      groupedRnums.add(variable.rnum);
+    }
+
+    const groupValues = [...groups.values()];
+    const returnedVariableCount = new Set([
+      ...groupValues.flatMap((group) => group.variables.map((variable) => variable.rnum)),
+      ...ungroupedVariables.map((variable) => variable.rnum),
+    ]).size;
+    return {
+      query: normalisedQuery,
+      groups: groupValues,
+      ungroupedVariables: ungroupedVariables.slice(0, limit),
+      returnedVariableCount,
+      truncated: variableRows.length > limit,
+    };
+  }
+
+  #readySourceId(): string {
+    const row = this.#database
+      .prepare(`
+        SELECT id FROM catalogue_sources
+        WHERE state = 'ready'
+        ORDER BY registered_at DESC, id DESC LIMIT 1
+      `)
+      .get() as { id: string } | undefined;
+    if (!row) throw new Error('The NLSY79 metadata catalogue is not ready.');
+    return row.id;
+  }
+
+  #getHierarchyRow(sourceId: string, nodeId: string): HierarchyRow | undefined {
+    return this.#database
+      .prepare(`
+        SELECT node_id, parent_id, title, expected_count, node_type,
+               depth, provenance, membership_provenance
+        FROM catalogue_hierarchy_nodes
+        WHERE source_id = ? AND node_id = ?
+      `)
+      .get(sourceId, nodeId) as HierarchyRow | undefined;
+  }
+
+  #listNodeVariableSummaries(
+    sourceId: string,
+    nodeId: string,
+    limit: number,
+    offset: number,
+    yearFrom?: number,
+    yearTo?: number,
+  ): VariableRow[] {
+    return this.#database
+      .prepare(`
+        SELECT v.rnum, v.year, v.description, v.question_name, v.variable_type,
+               substr(v.universe_text, 1, 240) AS universe_text
+        FROM catalogue_hierarchy_memberships m
+        JOIN catalogue_variables v ON v.source_id = m.source_id AND v.rnum = m.rnum
+        WHERE m.source_id = ? AND m.node_id = ?
+          AND (? IS NULL OR (v.year GLOB '[0-9][0-9][0-9][0-9]' AND CAST(v.year AS INTEGER) >= ?))
+          AND (? IS NULL OR (v.year GLOB '[0-9][0-9][0-9][0-9]' AND CAST(v.year AS INTEGER) <= ?))
+        ORDER BY CASE WHEN v.year GLOB '[0-9][0-9][0-9][0-9]' THEN v.year ELSE '9999' END,
+                 v.rnum
+        LIMIT ? OFFSET ?
+      `)
+      .all(
+        sourceId,
+        nodeId,
+        yearFrom ?? null,
+        yearFrom ?? null,
+        yearTo ?? null,
+        yearTo ?? null,
+        limit,
+        offset,
+      ) as VariableRow[];
+  }
+
+  #listHierarchy(sourceId: string, parentId: string | null): CatalogueHierarchyNode[] {
+    const rows = parentId === null
+      ? this.#database
+        .prepare(`
+          SELECT node_id, parent_id, title, expected_count, node_type,
+                 depth, provenance, membership_provenance
+          FROM catalogue_hierarchy_nodes
+          WHERE source_id = ? AND parent_id IS NULL
+          ORDER BY title, node_id
+        `)
+        .all(sourceId) as HierarchyRow[]
+      : this.#database
+        .prepare(`
+          SELECT node_id, parent_id, title, expected_count, node_type,
+                 depth, provenance, membership_provenance
+          FROM catalogue_hierarchy_nodes
+          WHERE source_id = ? AND parent_id = ?
+          ORDER BY title, node_id
+        `)
+        .all(sourceId, parentId) as HierarchyRow[];
+    return rows.map((row) => this.#toHierarchyNode(sourceId, row));
+  }
+
+  #toHierarchyNode(sourceId: string, row: HierarchyRow): CatalogueHierarchyNode {
+    const titles: string[] = [row.title];
+    let parentId = row.parent_id;
+    let guard = 0;
+    while (parentId && guard < 10) {
+      const parent = this.#getHierarchyRow(sourceId, parentId);
+      if (!parent) break;
+      titles.unshift(parent.title);
+      parentId = parent.parent_id;
+      guard += 1;
+    }
+    return {
+      nodeId: row.node_id,
+      parentId: row.parent_id,
+      title: row.title,
+      expectedCount: row.expected_count,
+      nodeType: row.node_type,
+      depth: row.depth,
+      provenance: row.provenance,
+      membershipProvenance: row.membership_provenance,
+      path: titles,
+    };
+  }
+
   fail(sourceId: string, jobId: string, error: unknown): void {
     const now = new Date().toISOString();
     const serialised = JSON.stringify({
@@ -751,4 +1093,20 @@ export class CatalogueStore {
   close(): void {
     this.#database.close();
   }
+}
+
+function toVariableSummary(row: VariableRow): CatalogueVariableSummary {
+  return {
+    rnum: row.rnum,
+    year: row.year,
+    description: row.description,
+    questionName: row.question_name,
+    variableType: row.variable_type,
+    universeExcerpt: row.universe_text.slice(0, 240),
+  };
+}
+
+function toFtsQuery(query: string): string {
+  const tokens = query.toLocaleLowerCase().match(/[\p{L}\p{N}_-]+/gu) ?? [];
+  return tokens.slice(0, 12).map((token) => `"${token.replaceAll('"', '""')}"*`).join(' OR ');
 }

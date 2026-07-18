@@ -27,7 +27,7 @@
       "id": "t-003",
       "title": "Ingest and index NLSY79 metadata safely",
       "description": "Implement safe ZIP inspection, immutable source registration and SHA-256, durable ingestion jobs, NLSY79 SDF/CDB/RNUM metadata parsing, ingestion of the validated official Investigator hierarchy and memberships, canonical SQLite storage, FTS indexes, archive health checks, and synthetic/real anchor validation without converting the respondent matrix.",
-      "status": "in-progress",
+      "status": "done",
       "dependsOn": [
         "t-002",
         "t-015"
@@ -42,13 +42,14 @@
         "tests/fixtures/**"
       ],
       "canParallelize": false,
-      "planDoc": "07_DATA_INGESTION_AND_STORAGE.md"
+      "planDoc": "07_DATA_INGESTION_AND_STORAGE.md",
+      "completedCommit": "8f05376041b97a5e0be7406a366b89a55c356b9c"
     },
     {
       "id": "t-004",
       "title": "Build the provenance-labelled hierarchy and retrieval UI",
       "description": "Render the official Investigator NLSY79 hierarchy and node memberships as source provenance, add curated or inferred family overlays only for explicitly unrecovered relationships, and implement family-first FTS ranking, direct browse/search, documentation inspection, bounded catalogue APIs, and contraception/fertility anchor validation without embeddings.",
-      "status": "pending",
+      "status": "in-progress",
       "dependsOn": [
         "t-003"
       ],

@@ -3,6 +3,14 @@ import { ipcMain } from "electron";
 import { ZodError, type ZodType } from "zod";
 import {
   appendUserMessageInputSchema,
+  catalogueChildrenInputSchema,
+  catalogueHierarchyNodeSchema,
+  catalogueNodeVariablesInputSchema,
+  catalogueNodeVariablesResultSchema,
+  catalogueSearchInputSchema,
+  catalogueSearchResultSchema,
+  catalogueVariableDetailSchema,
+  catalogueVariableInputSchema,
   conversationMessageSchema,
   chooseDatasetResultSchema,
   createProjectInputSchema,
@@ -15,6 +23,7 @@ import {
 } from "@cohortlab/contracts";
 import type { CohortLabStore } from "@cohortlab/storage";
 import type { DatasetService } from "./datasets/service";
+import type { CatalogueService } from "./catalogue/service";
 
 function toError(error: unknown): { code: string; message: string; details?: unknown } {
   if (error instanceof ZodError) {
@@ -25,6 +34,15 @@ function toError(error: unknown): { code: string; message: string; details?: unk
     };
   }
   if (error instanceof Error && error.message.startsWith("Project not found:")) {
+    return { code: "NOT_FOUND", message: error.message };
+  }
+  if (error instanceof Error && error.message === "The NLSY79 metadata catalogue is not ready.") {
+    return { code: "CATALOGUE_NOT_READY", message: error.message };
+  }
+  if (
+    error instanceof Error
+    && (error.message.startsWith("Variable not found:") || error.message.startsWith("Hierarchy node not found:"))
+  ) {
     return { code: "NOT_FOUND", message: error.message };
   }
   return {
@@ -63,6 +81,39 @@ export function registerDatasetIpcHandlers(service: DatasetService): void {
     input: emptyInputSchema,
     output: chooseDatasetResultSchema,
     execute: () => service.chooseAndIngest(),
+  });
+}
+
+export function registerCatalogueIpcHandlers(service: CatalogueService): void {
+  registerHandler({
+    channel: ipcChannels.catalogueRoots,
+    input: emptyInputSchema,
+    output: catalogueHierarchyNodeSchema.array(),
+    execute: () => service.roots(),
+  });
+  registerHandler({
+    channel: ipcChannels.catalogueChildren,
+    input: catalogueChildrenInputSchema,
+    output: catalogueHierarchyNodeSchema.array(),
+    execute: ({ nodeId }) => service.children(nodeId),
+  });
+  registerHandler({
+    channel: ipcChannels.catalogueNodeVariables,
+    input: catalogueNodeVariablesInputSchema,
+    output: catalogueNodeVariablesResultSchema,
+    execute: ({ nodeId, offset, limit }) => service.nodeVariables(nodeId, offset, limit),
+  });
+  registerHandler({
+    channel: ipcChannels.catalogueSearch,
+    input: catalogueSearchInputSchema,
+    output: catalogueSearchResultSchema,
+    execute: ({ query, limit, yearFrom, yearTo }) => service.search(query, limit, yearFrom, yearTo),
+  });
+  registerHandler({
+    channel: ipcChannels.catalogueVariable,
+    input: catalogueVariableInputSchema,
+    output: catalogueVariableDetailSchema,
+    execute: ({ rnum }) => service.variable(rnum),
   });
 }
 

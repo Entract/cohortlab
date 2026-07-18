@@ -106,6 +106,97 @@ export type IngestionJob = z.infer<typeof ingestionJobSchema>;
 export type DatasetStatus = z.infer<typeof datasetStatusSchema>;
 export type ChooseDatasetResult = z.infer<typeof chooseDatasetResultSchema>;
 
+export const catalogueProvenanceSchema = z.enum(["source", "curated", "inferred"]);
+export const catalogueHierarchyNodeSchema = z.object({
+  nodeId: z.string().min(1),
+  parentId: z.string().min(1).nullable(),
+  title: z.string().min(1),
+  expectedCount: z.number().int().nonnegative(),
+  nodeType: z.enum(["root", "internal", "leaf"]),
+  depth: z.number().int().nonnegative(),
+  provenance: z.literal("source"),
+  membershipProvenance: z.enum(["investigator-direct", "investigator-descendant-union"]),
+  path: z.string().min(1).array(),
+});
+
+export const catalogueVariableSummarySchema = z.object({
+  rnum: z.string().regex(/^[A-Z]\d{5}\.\d{2}$/),
+  year: z.string(),
+  description: z.string(),
+  questionName: z.string(),
+  variableType: z.enum(["primary", "secondary", "tertiary", "unknown"]),
+  universeExcerpt: z.string(),
+});
+
+export const catalogueValueLabelSchema = z.object({
+  count: z.number().int().nonnegative(),
+  value: z.string(),
+  label: z.string(),
+});
+
+export const catalogueVariableDetailSchema = catalogueVariableSummarySchema.extend({
+  originalQuestionName: z.string(),
+  questionText: z.string(),
+  universeText: z.string(),
+  valueLabels: catalogueValueLabelSchema.array().max(200),
+  valueLabelsTruncated: z.boolean(),
+  codebookExcerpt: z.string().max(12_000),
+  codebookExcerptTruncated: z.boolean(),
+  sourceLocation: z.string(),
+  hierarchy: catalogueHierarchyNodeSchema.array().max(20),
+});
+
+export const catalogueSearchGroupSchema = z.object({
+  node: catalogueHierarchyNodeSchema,
+  matchReason: z.enum(["hierarchy-title", "variable-metadata", "exact-rnum"]),
+  variables: catalogueVariableSummarySchema.array().max(8),
+});
+
+export const catalogueSearchResultSchema = z.object({
+  query: z.string(),
+  groups: catalogueSearchGroupSchema.array().max(8),
+  ungroupedVariables: catalogueVariableSummarySchema.array().max(50),
+  returnedVariableCount: z.number().int().nonnegative(),
+  truncated: z.boolean(),
+});
+
+export const catalogueNodeVariablesResultSchema = z.object({
+  node: catalogueHierarchyNodeSchema,
+  variables: catalogueVariableSummarySchema.array().max(100),
+  offset: z.number().int().nonnegative(),
+  limit: z.number().int().min(1).max(100),
+  total: z.number().int().nonnegative(),
+});
+
+export const catalogueChildrenInputSchema = z.object({ nodeId: z.string().min(1) }).strict();
+export const catalogueNodeVariablesInputSchema = z.object({
+  nodeId: z.string().min(1),
+  offset: z.number().int().nonnegative().default(0),
+  limit: z.number().int().min(1).max(100).default(50),
+}).strict();
+export const catalogueSearchInputSchema = z.object({
+  query: z.string().trim().min(1).max(300),
+  limit: z.number().int().min(1).max(50).default(24),
+  yearFrom: z.number().int().min(1979).max(2022).optional(),
+  yearTo: z.number().int().min(1979).max(2022).optional(),
+}).strict().refine(
+  ({ yearFrom, yearTo }) => yearFrom === undefined || yearTo === undefined || yearFrom <= yearTo,
+  { message: 'yearFrom must be less than or equal to yearTo' },
+);
+export const catalogueVariableInputSchema = z.object({
+  rnum: z.string().trim().toUpperCase().regex(/^[A-Z]\d{5}\.\d{2}$/),
+}).strict();
+
+export type CatalogueHierarchyNode = z.infer<typeof catalogueHierarchyNodeSchema>;
+export type CatalogueVariableSummary = z.infer<typeof catalogueVariableSummarySchema>;
+export type CatalogueVariableDetail = z.infer<typeof catalogueVariableDetailSchema>;
+export type CatalogueSearchResult = z.infer<typeof catalogueSearchResultSchema>;
+export type CatalogueNodeVariablesResult = z.infer<typeof catalogueNodeVariablesResultSchema>;
+export type CatalogueChildrenInput = z.infer<typeof catalogueChildrenInputSchema>;
+export type CatalogueNodeVariablesInput = z.input<typeof catalogueNodeVariablesInputSchema>;
+export type CatalogueSearchInput = z.input<typeof catalogueSearchInputSchema>;
+export type CatalogueVariableInput = z.infer<typeof catalogueVariableInputSchema>;
+
 export const ipcErrorSchema = z.object({
   code: z.string().min(1),
   message: z.string().min(1),
@@ -126,6 +217,11 @@ export const ipcChannels = {
   conversationAppend: "conversation.append",
   datasetsStatus: "datasets.status",
   datasetsChooseAndIngest: "datasets.choose-and-ingest",
+  catalogueRoots: "catalogue.roots",
+  catalogueChildren: "catalogue.children",
+  catalogueNodeVariables: "catalogue.node-variables",
+  catalogueSearch: "catalogue.search",
+  catalogueVariable: "catalogue.variable",
 } as const;
 
 export interface CohortLabApi {
@@ -141,5 +237,12 @@ export interface CohortLabApi {
   datasets: {
     status(): Promise<IpcResponse<DatasetStatus>>;
     chooseAndIngest(): Promise<IpcResponse<ChooseDatasetResult>>;
+  };
+  catalogue: {
+    roots(): Promise<IpcResponse<CatalogueHierarchyNode[]>>;
+    children(input: CatalogueChildrenInput): Promise<IpcResponse<CatalogueHierarchyNode[]>>;
+    nodeVariables(input: CatalogueNodeVariablesInput): Promise<IpcResponse<CatalogueNodeVariablesResult>>;
+    search(input: CatalogueSearchInput): Promise<IpcResponse<CatalogueSearchResult>>;
+    variable(input: CatalogueVariableInput): Promise<IpcResponse<CatalogueVariableDetail>>;
   };
 }
