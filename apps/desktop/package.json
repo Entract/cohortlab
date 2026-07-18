@@ -1,0 +1,10 @@
+{
+  "name": "@cohortlab/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@cohortlab/contracts": "0.1.0",
+    "@cohortlab/storage": "0.1.0"
+  }
+}

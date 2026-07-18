@@ -1,0 +1,12 @@
+{
+  "name": "@cohortlab/storage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@cohortlab/contracts": "0.1.0"
+  }
+}
