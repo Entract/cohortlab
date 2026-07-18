@@ -1,0 +1,60 @@
+# Dependencies and build outputs
+node_modules/
+.vite/
+dist/
+out/
+build/
+release/
+coverage/
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# NLS source and benchmark archives
+**/nlsy79_all_*.zip
+**/nlsy97_all_*.zip
+data/raw/
+data/benchmarks/
+
+# Respondent-level extracts and analytical caches
+data/cache/
+data/caches/
+data/extracts/
+data/derived/
+*.parquet
+*.arrow
+*.feather
+*.duckdb
+*.duckdb.*
+
+# Local application/runtime state
+.cache/
+.local/
+runtime/
+logs/
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+
+# Alepou turn/session runtime files
+plan/.init-packet.md
+plan/.planner-inbox.md
+plan/.planner-session.json
+plan/.planner-turn.md
+plan/.runtime/
+plan/sessions/
+plan/memory/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp

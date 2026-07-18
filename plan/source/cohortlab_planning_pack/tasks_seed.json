@@ -1,0 +1,498 @@
+{
+  "project": "CohortLab",
+  "version": 1,
+  "tasks": [
+    {
+      "id": "t-001",
+      "title": "Bootstrap repository and CI",
+      "depends_on": [],
+      "priority": "P0",
+      "acceptance": [
+        "Electron monorepo builds",
+        "lint/typecheck/test commands exist",
+        "private data paths ignored",
+        "initial commit recorded"
+      ]
+    },
+    {
+      "id": "t-002",
+      "title": "Implement secure Electron shell",
+      "depends_on": [
+        "t-001"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "main/preload/renderer split",
+        "context isolation enabled",
+        "welcome window launches without console",
+        "typed IPC foundation"
+      ]
+    },
+    {
+      "id": "t-003",
+      "title": "Create app state and audit database",
+      "depends_on": [
+        "t-001"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "SQLite migrations",
+        "dataset/project/run/artifact/audit entities",
+        "migration tests"
+      ]
+    },
+    {
+      "id": "t-004",
+      "title": "Define dataset adapter contract",
+      "depends_on": [
+        "t-001"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "adapter interfaces",
+        "source manifest schema",
+        "validation result schema",
+        "fixture adapter"
+      ]
+    },
+    {
+      "id": "t-005",
+      "title": "Build safe ZIP inspection",
+      "depends_on": [
+        "t-004"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "path traversal blocked",
+        "archive manifest produced",
+        "size/compression warnings",
+        "malicious fixture tests"
+      ]
+    },
+    {
+      "id": "t-006",
+      "title": "Implement dataset registry UI",
+      "depends_on": [
+        "t-002",
+        "t-003",
+        "t-005"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "attach archive flow",
+        "checksum progress",
+        "source card",
+        "failure recovery"
+      ]
+    },
+    {
+      "id": "t-007",
+      "title": "Implement NLS metadata parser",
+      "depends_on": [
+        "t-004",
+        "t-005"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "RNUM/title/year/question parsed",
+        "short description/codebook support",
+        "metadata fixtures",
+        "parse diagnostics"
+      ]
+    },
+    {
+      "id": "t-008",
+      "title": "Create variable catalogue and search",
+      "depends_on": [
+        "t-003",
+        "t-007"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "exact RNUM search",
+        "text search",
+        "year/topic filters",
+        "variable detail API"
+      ]
+    },
+    {
+      "id": "t-009",
+      "title": "Build variable catalogue UI",
+      "depends_on": [
+        "t-002",
+        "t-008"
+      ],
+      "priority": "P1",
+      "acceptance": [
+        "family-first results placeholder",
+        "variable detail screen",
+        "documentation and value codes visible"
+      ]
+    },
+    {
+      "id": "t-010",
+      "title": "Implement data conversion to Parquet",
+      "depends_on": [
+        "t-005",
+        "t-007"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "chunked conversion",
+        "raw codes preserved",
+        "resume/atomic output",
+        "row/column validation"
+      ]
+    },
+    {
+      "id": "t-011",
+      "title": "Register DuckDB analytical views",
+      "depends_on": [
+        "t-010"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "dataset views",
+        "identity lookup",
+        "query smoke tests",
+        "resource cleanup"
+      ]
+    },
+    {
+      "id": "t-012",
+      "title": "Implement NLSY79 adapter acceptance",
+      "depends_on": [
+        "t-007",
+        "t-010",
+        "t-011"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "full archive imports locally",
+        "anchor variables found",
+        "health report saved",
+        "source hash recorded"
+      ]
+    },
+    {
+      "id": "t-013",
+      "title": "Define protocol schema and validator",
+      "depends_on": [
+        "t-003"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "versioned JSON schema",
+        "temporal validation",
+        "claim-state validation",
+        "protocol hash"
+      ]
+    },
+    {
+      "id": "t-014",
+      "title": "Build protocol editor UI",
+      "depends_on": [
+        "t-002",
+        "t-013"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "structured cards",
+        "rationale and warning fields",
+        "approve/freeze action",
+        "version diff"
+      ]
+    },
+    {
+      "id": "t-015",
+      "title": "Create fertility variable families",
+      "depends_on": [
+        "t-008",
+        "t-012"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "pill/non-hormonal families",
+        "fertility desire/expectation families",
+        "child outcome families",
+        "coverage and warnings"
+      ]
+    },
+    {
+      "id": "t-016",
+      "title": "Encode prepared fertility protocol",
+      "depends_on": [
+        "t-013",
+        "t-015"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "baseline cohort",
+        "exposure/comparator",
+        "outcomes",
+        "initial covariates and sensitivities"
+      ]
+    },
+    {
+      "id": "t-017",
+      "title": "Implement cohort compiler",
+      "depends_on": [
+        "t-011",
+        "t-013"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "ordered inclusion steps",
+        "SQL artifact",
+        "flow counts",
+        "immutable analysis table"
+      ]
+    },
+    {
+      "id": "t-018",
+      "title": "Implement controlled analysis worker",
+      "depends_on": [
+        "t-017"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "bounded run directory",
+        "validated JSON results",
+        "deterministic seed",
+        "cancel and timeout"
+      ]
+    },
+    {
+      "id": "t-019",
+      "title": "Reproduce small-extract benchmark",
+      "depends_on": [
+        "t-016",
+        "t-017",
+        "t-018"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "raw motherhood result",
+        "completed parity result",
+        "baseline preference balance",
+        "adjusted model",
+        "benchmark comparison"
+      ]
+    },
+    {
+      "id": "t-020",
+      "title": "Build run progress and cohort-flow UI",
+      "depends_on": [
+        "t-002",
+        "t-017",
+        "t-018"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "stage timeline",
+        "cohort flow",
+        "logs without terminal",
+        "retry/cancel"
+      ]
+    },
+    {
+      "id": "t-021",
+      "title": "Build findings workspace",
+      "depends_on": [
+        "t-019",
+        "t-020"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "raw vs adjusted results",
+        "balance table",
+        "limitations",
+        "click-through evidence"
+      ]
+    },
+    {
+      "id": "t-022",
+      "title": "Integrate Codex App Server supervisor",
+      "depends_on": [
+        "t-002",
+        "t-003"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "start/readiness/reconnect/stop",
+        "session persistence",
+        "streamed events",
+        "friendly failure state"
+      ]
+    },
+    {
+      "id": "t-023",
+      "title": "Implement Codex metadata and protocol tools",
+      "depends_on": [
+        "t-008",
+        "t-013",
+        "t-022"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "typed search/read tools",
+        "protocol draft/patch tools",
+        "bounded state packet",
+        "audit events"
+      ]
+    },
+    {
+      "id": "t-024",
+      "title": "Implement claim verification",
+      "depends_on": [
+        "t-018",
+        "t-021",
+        "t-023"
+      ],
+      "priority": "P1",
+      "acceptance": [
+        "claim objects",
+        "result references",
+        "language policy checks",
+        "unsupported claim warnings"
+      ]
+    },
+    {
+      "id": "t-025",
+      "title": "Generate HTML and PDF report",
+      "depends_on": [
+        "t-021",
+        "t-024"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "complete report sections",
+        "print CSS",
+        "PDF export",
+        "source/run footer"
+      ]
+    },
+    {
+      "id": "t-026",
+      "title": "Export evidence bundle",
+      "depends_on": [
+        "t-018",
+        "t-025"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "manifest/protocol/mappings/code/results/audit",
+        "artifact hashes",
+        "no respondent table by default"
+      ]
+    },
+    {
+      "id": "t-027",
+      "title": "Implement NLSY97 adapter acceptance",
+      "depends_on": [
+        "t-007",
+        "t-010",
+        "t-011"
+      ],
+      "priority": "P1",
+      "acceptance": [
+        "full archive imports locally",
+        "anchor variables found",
+        "health report saved"
+      ]
+    },
+    {
+      "id": "t-028",
+      "title": "Create cross-cohort fertility expectation study",
+      "depends_on": [
+        "t-013",
+        "t-015",
+        "t-027"
+      ],
+      "priority": "P1",
+      "acceptance": [
+        "common-age design",
+        "cohort-specific mappings",
+        "comparability warnings",
+        "prepared report"
+      ]
+    },
+    {
+      "id": "t-029",
+      "title": "Add prepared demo and reset mode",
+      "depends_on": [
+        "t-021",
+        "t-025",
+        "t-028"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "fast prepared scenario",
+        "prepared label",
+        "reset derived state",
+        "repeatable demo"
+      ]
+    },
+    {
+      "id": "t-030",
+      "title": "Package Windows evaluator",
+      "depends_on": [
+        "t-025",
+        "t-026",
+        "t-029"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "portable x64 build",
+        "no external Node/Python requirement",
+        "clean VM launch",
+        "no console-first UX"
+      ]
+    },
+    {
+      "id": "t-031",
+      "title": "Create judge README and test guide",
+      "depends_on": [
+        "t-030"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "setup and supported platforms",
+        "dataset acquisition",
+        "prepared/live modes",
+        "Codex collaboration",
+        "known limitations"
+      ]
+    },
+    {
+      "id": "t-032",
+      "title": "Complete release verification",
+      "depends_on": [
+        "t-030",
+        "t-031"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "clean-machine smoke",
+        "security checks",
+        "dependency and secret scans",
+        "release hashes"
+      ]
+    },
+    {
+      "id": "t-033",
+      "title": "Prepare Build Week submission assets",
+      "depends_on": [
+        "t-032"
+      ],
+      "priority": "P0",
+      "acceptance": [
+        "under-3-minute video",
+        "screenshots",
+        "Devpost copy",
+        "repository sharing",
+        "feedback session ID"
+      ]
+    }
+  ]
+}

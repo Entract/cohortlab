@@ -1,0 +1,98 @@
+{
+  "name": "CohortLab Planning Pack",
+  "generated": "2026-07-18",
+  "files": {
+    "01_VISION_AND_POSITIONING.md": {
+      "bytes": 6000,
+      "sha256": "364d7824b0cc2f8e8cf538ca4321a35990ef10e0a4f64478c1fd97e8a24fa75b"
+    },
+    "02_HACKATHON_STRATEGY.md": {
+      "bytes": 6140,
+      "sha256": "9367987d020635cbd4c604eb1bd216313ecae101ecec1f47271276aca520a052"
+    },
+    "03_PRODUCT_REQUIREMENTS.md": {
+      "bytes": 6345,
+      "sha256": "967863d497094416224530cf6a6c24afdcd7cc1c3758817f4248a3c2c7784584"
+    },
+    "04_USER_JOURNEYS_AND_UX.md": {
+      "bytes": 6248,
+      "sha256": "773d288d6bf799f422d7455c8aee2fd77f68ebee0f946a5f99e2e4065a9b164a"
+    },
+    "05_RESEARCH_INTEGRITY_AND_GOVERNANCE.md": {
+      "bytes": 5834,
+      "sha256": "1fc315a13ea4b3f47b50086bd2b2468542db04d29e7ad3e2af33b56cca02ef62"
+    },
+    "06_SYSTEM_ARCHITECTURE.md": {
+      "bytes": 4906,
+      "sha256": "db7e19545a82901556cc137851134016222f80bc6cb1446284232e0b9c7953a2"
+    },
+    "07_DATA_INGESTION_AND_STORAGE.md": {
+      "bytes": 4609,
+      "sha256": "468dc97897a10982280c3d59456c659c698a018a272342408c682f9984770645"
+    },
+    "08_METADATA_AND_SEMANTIC_VARIABLE_GRAPH.md": {
+      "bytes": 4165,
+      "sha256": "441602766146e6ffc0d472652c19a31147c61d5d7083273581fe38a7a0de9aa7"
+    },
+    "09_STUDY_DESIGN_COMPILER.md": {
+      "bytes": 4571,
+      "sha256": "52f21ca61e4514f4130bbf39cce98fcaf0f5582e5871b44b52d24f9c779c1578"
+    },
+    "10_COHORT_AND_EXPOSURE_ENGINE.md": {
+      "bytes": 4261,
+      "sha256": "29408ba1b8394002dffe2cf5daa4bcb46f0e5d5462f4ba9f087761a3bdf6a873"
+    },
+    "11_STATISTICAL_ANALYSIS_ENGINE.md": {
+      "bytes": 4532,
+      "sha256": "7de54de23fb054613fd36a3f01d5a7f1f993eae08fd797c08a3133ba3383ff4e"
+    },
+    "12_CODEX_APP_SERVER_AND_AGENT_ORCHESTRATION.md": {
+      "bytes": 3982,
+      "sha256": "3c088896e84337c91deaa46d286a07b5ebc7b0b47cc867ae70f3016caebd0c0e"
+    },
+    "13_REPORTING_PROVENANCE_AND_ARTIFACTS.md": {
+      "bytes": 4052,
+      "sha256": "a404c030a456c6058e3f5a28d06d4d0e9f772583c27666a78159e94177257cfe"
+    },
+    "14_INITIAL_DEMONSTRATIONS_NLSY79_NLSY97.md": {
+      "bytes": 5000,
+      "sha256": "700c6629aee37cc4cefc9b38c0246014850ec7052bc571c1b1e9566bf357ab9e"
+    },
+    "15_IMPLEMENTATION_TESTING_AND_RELEASE.md": {
+      "bytes": 4462,
+      "sha256": "a360eb78b533e99d0221bcf498f5ffcf434dbb18193f0831de774f818df07967"
+    },
+    "16_BUILD_WEEK_DEMO_AND_SUBMISSION.md": {
+      "bytes": 4622,
+      "sha256": "7674b9a330ea5f9668cfc701c7984ae12182e4c79776d3a5a45c3f4bf73d499b"
+    },
+    "AGENTS.md": {
+      "bytes": 2344,
+      "sha256": "39f606e5a90e84b6205c4dd5fdc66b809ad60efb505c1f51201e151a4cadf392"
+    },
+    "ALEPOU_BOOTSTRAP.md": {
+      "bytes": 2888,
+      "sha256": "0cd76de139f5188ebe8d3895a725f7de0bbfd34b464d373568401cb150ce2881"
+    },
+    "README.md": {
+      "bytes": 4088,
+      "sha256": "bc8d30635f2a3ed1d97bcd5a507653a328c77af828c793d8411f6bd4270cfaa7"
+    },
+    "RULES.md": {
+      "bytes": 2138,
+      "sha256": "a0bf375eab4b1feadb9e5c7135b6a9c7677f0145befaad92e49cf3567fd159e4"
+    },
+    "SOURCES.md": {
+      "bytes": 346,
+      "sha256": "fcec2ae4b6fea04d8ac21bf8758ca443d490c5988153773b707ed3c5002d9862"
+    },
+    "SPEC.md": {
+      "bytes": 2171,
+      "sha256": "8db5f25ce005b352c17a59fb4ea5d3fee71743b383d031d512f85189ac6f2837"
+    },
+    "tasks_seed.json": {
+      "bytes": 10960,
+      "sha256": "2e866a57515b23afdd578e941348e44c8e8cdb796abb184742d2077977353a59"
+    }
+  }
+}

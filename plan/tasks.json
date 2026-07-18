@@ -1,0 +1,296 @@
+{
+  "tasks": [
+    {
+      "id": "t-001",
+      "title": "Finalize CohortLab plan and Git baseline",
+      "description": "Reconcile the planning pack to the approved NLSY79-only, conversation-first architecture; move approved documents into plan/docs with valid frontmatter; preserve source planning inputs; initialize a safely ignored public Git repository; and seed the dependency-aware implementation board.",
+      "status": "in-progress",
+      "dependsOn": [],
+      "assignee": "codex",
+      "category": "orchestrator",
+      "affectedPaths": [
+        ".gitignore",
+        "AGENTS.md",
+        "plan/docs/**",
+        "plan/source/**",
+        "plan/tasks.json"
+      ],
+      "canParallelize": false,
+      "planDoc": "README.md"
+    },
+    {
+      "id": "t-002",
+      "title": "Bootstrap the Electron project conversation workspace",
+      "description": "Create the strict TypeScript Electron/React workspace with a secure main/preload/renderer boundary, typed IPC, local migrations, persistent projects and messages, a project rail, central conversation shell, research inspector, lint/typecheck/test/build commands, and a runnable Windows development baseline.",
+      "status": "pending",
+      "dependsOn": [
+        "t-001"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "package.json",
+        "package-lock.json",
+        "tsconfig*.json",
+        "apps/desktop/**",
+        "packages/contracts/**",
+        "packages/storage/**",
+        "tests/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "04_USER_JOURNEYS_AND_UX.md"
+    },
+    {
+      "id": "t-003",
+      "title": "Ingest and index NLSY79 metadata safely",
+      "description": "Implement safe ZIP inspection, immutable source registration and SHA-256, durable ingestion jobs, NLSY79 SDF/CDB/RNUM metadata parsing, canonical SQLite storage, FTS indexes, archive health checks, and synthetic/real anchor validation without converting the respondent matrix.",
+      "status": "pending",
+      "dependsOn": [
+        "t-002"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "packages/nlsy79/**",
+        "packages/catalogue/**",
+        "apps/desktop/src/main/datasets/**",
+        "apps/desktop/src/renderer/features/datasets/**",
+        "tests/fixtures/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "07_DATA_INGESTION_AND_STORAGE.md"
+    },
+    {
+      "id": "t-004",
+      "title": "Build the provenance-labelled hierarchy and retrieval UI",
+      "description": "Create the Investigator-style NLSY79 hierarchy, source/curated/inferred provenance model, versioned variable families, family-first FTS ranking, direct browse/search experience, documentation inspector, bounded catalogue API, and validation for contraception and fertility anchors without embeddings.",
+      "status": "pending",
+      "dependsOn": [
+        "t-003"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "packages/catalogue/**",
+        "packages/contracts/**",
+        "apps/desktop/src/renderer/features/catalogue/**",
+        "apps/desktop/src/main/catalogue/**",
+        "tests/catalogue/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "08_METADATA_AND_SEMANTIC_VARIABLE_GRAPH.md"
+    },
+    {
+      "id": "t-005",
+      "title": "Implement mapping approval and typed study protocols",
+      "description": "Add natural-language question intake, variable-family proposal cards, explicit mapping accept/reject/replace decisions, the versioned typed protocol schema, deterministic validation, content hashing, approval/freeze gates, protocol forking, and semantic diffs for the bounded NLSY79 workflow.",
+      "status": "pending",
+      "dependsOn": [
+        "t-002",
+        "t-004"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "packages/protocol/**",
+        "packages/contracts/**",
+        "apps/desktop/src/renderer/features/mappings/**",
+        "apps/desktop/src/renderer/features/protocols/**",
+        "apps/desktop/src/main/protocols/**",
+        "tests/protocol/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "09_STUDY_DESIGN_COMPILER.md"
+    },
+    {
+      "id": "t-006",
+      "title": "Project approved NLSY79 columns into immutable narrow caches",
+      "description": "Resolve approved protocols to exact authorised RNUM sets, stream only those positions from the preserved NLSY79 ZIP, write and validate immutable narrow Parquet extracts, key reuse by source/column-set/version hashes, expose progress/cancellation/recovery, and prove no unrequested respondent columns are emitted.",
+      "status": "pending",
+      "dependsOn": [
+        "t-003",
+        "t-005"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "packages/nlsy79/src/extraction/**",
+        "packages/analysis/src/cache/**",
+        "apps/desktop/src/main/jobs/**",
+        "apps/desktop/src/renderer/features/jobs/**",
+        "tests/extraction/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "07_DATA_INGESTION_AND_STORAGE.md"
+    },
+    {
+      "id": "t-007",
+      "title": "Implement deterministic cohort and analysis operators",
+      "description": "Create the DuckDB TypeScript/SQL operator registry for special-value recodes, cohort flows, missingness, weighted and unweighted descriptives, raw differences, narrow OLS/linear-probability models with HC3 standard errors, predefined sensitivities, schema-validated results, diagnostics, and reproducibility/performance tests.",
+      "status": "pending",
+      "dependsOn": [
+        "t-005",
+        "t-006"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "packages/analysis/**",
+        "packages/contracts/**",
+        "tests/analysis/**",
+        "tests/fixtures/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "11_STATISTICAL_ANALYSIS_ENGINE.md"
+    },
+    {
+      "id": "t-008",
+      "title": "Integrate the pinned Codex App Server and bounded tools",
+      "description": "Supervise a pinned Codex App Server over stdio, generate matching protocol schemas, select gpt-5.6-sol, persist project/thread associations, expose bounded local catalogue/protocol/execution/reporting tools, enforce data minimisation and prompt-injection controls, and provide explicit auth, failure and prepared-offline states.",
+      "status": "pending",
+      "dependsOn": [
+        "t-003",
+        "t-005"
+      ],
+      "assignee": "codex",
+      "category": "orchestrator",
+      "affectedPaths": [
+        "packages/codex/**",
+        "packages/mcp/**",
+        "schemas/codex/**",
+        "apps/desktop/src/main/codex/**",
+        "tests/codex/**"
+      ],
+      "canParallelize": true,
+      "planDoc": "12_CODEX_APP_SERVER_AND_AGENT_ORCHESTRATION.md"
+    },
+    {
+      "id": "t-009",
+      "title": "Connect the persistent conversation to the research workflow",
+      "description": "Build compact current-state packets and end-to-end conversational orchestration so GPT-5.6 can save ideas, retrieve metadata, propose mappings/protocols, wait for human approval, request bounded runs, discuss validated findings, and leave a readable audit trail without silently mutating structured state.",
+      "status": "pending",
+      "dependsOn": [
+        "t-004",
+        "t-005",
+        "t-007",
+        "t-008"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "packages/orchestration/**",
+        "packages/storage/**",
+        "packages/contracts/**",
+        "apps/desktop/src/renderer/features/conversation/**",
+        "apps/desktop/src/main/conversation/**",
+        "tests/orchestration/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "12_CODEX_APP_SERVER_AND_AGENT_ORCHESTRATION.md"
+    },
+    {
+      "id": "t-010",
+      "title": "Validate and package the flagship contraception study",
+      "description": "Audit exact NLSY79 contraception, universe, preference and fertility mappings; implement the exclusive pill versus reversible non-hormonal protocol and sensitivities; validate the full-archive path against the local 518-variable benchmark; commit only disclosure-safe aggregate expectations and logic; and create labelled prepared study artifacts.",
+      "status": "pending",
+      "dependsOn": [
+        "t-007",
+        "t-009"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "studies/nlsy79-contraception-fertility/**",
+        "validation/benchmarks/**",
+        "data/expected/**",
+        "tests/studies/contraception-fertility/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "14_INITIAL_DEMONSTRATIONS_NLSY79.md"
+    },
+    {
+      "id": "t-011",
+      "title": "Validate the expected-versus-realised family-size study",
+      "description": "Audit NLSY79 expectation, parity, age and later fertility mappings; implement the lighter descriptive/predictive typed protocol and bounded operators; validate aggregate outputs and limitations; and package labelled prepared study artifacts using only within-NLSY79 claims.",
+      "status": "pending",
+      "dependsOn": [
+        "t-007",
+        "t-009"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "studies/nlsy79-expected-realised/**",
+        "data/expected/**",
+        "tests/studies/expected-realised/**"
+      ],
+      "canParallelize": true,
+      "planDoc": "14_INITIAL_DEMONSTRATIONS_NLSY79.md"
+    },
+    {
+      "id": "t-012",
+      "title": "Deliver evidence-linked findings and report exports",
+      "description": "Implement the findings workspace, deterministic claim objects and verifier, cohort/balance/result visualisations, claim-to-source evidence navigation, semantic HTML and Chromium PDF reports, and hashed respondent-free evidence bundles for both prepared studies and free-form bounded runs.",
+      "status": "pending",
+      "dependsOn": [
+        "t-009",
+        "t-010",
+        "t-011"
+      ],
+      "assignee": "codex",
+      "category": "feature",
+      "affectedPaths": [
+        "packages/reporting/**",
+        "apps/desktop/src/renderer/features/findings/**",
+        "apps/desktop/src/renderer/features/reports/**",
+        "apps/desktop/src/main/reports/**",
+        "tests/reporting/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "13_REPORTING_PROVENANCE_AND_ARTIFACTS.md"
+    },
+    {
+      "id": "t-013",
+      "title": "Package and verify the judge-ready Windows evaluator",
+      "description": "Finish the labelled prepared/offline mode, clean reset, resilient clean-import route, Windows x64 packaging, license inventory, raw/respondent-data scans, prompt/ZIP/IPC security tests, performance measurements that separate ingestion/extraction/analysis, and clean-machine smoke verification.",
+      "status": "pending",
+      "dependsOn": [
+        "t-012"
+      ],
+      "assignee": "codex",
+      "category": "release",
+      "affectedPaths": [
+        "apps/desktop/**",
+        "scripts/release/**",
+        "tests/e2e/**",
+        "tests/security/**",
+        ".github/workflows/**",
+        "release/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "15_IMPLEMENTATION_TESTING_AND_RELEASE.md"
+    },
+    {
+      "id": "t-014",
+      "title": "Complete the open-source Build Week submission package",
+      "description": "Choose and add the open-source license, write the public README and data-acquisition/testing instructions, document human/Codex/GPT-5.6 contributions and Build Week history, capture screenshots, produce the under-three-minute video and Devpost copy, record the principal /feedback session ID, publish the evaluator, and run the final rules/privacy/link compliance audit.",
+      "status": "pending",
+      "dependsOn": [
+        "t-013"
+      ],
+      "assignee": "codex",
+      "category": "release",
+      "affectedPaths": [
+        "README.md",
+        "LICENSE",
+        "NOTICE*",
+        "docs/**",
+        "submission/**",
+        ".github/**"
+      ],
+      "canParallelize": false,
+      "planDoc": "16_BUILD_WEEK_DEMO_AND_SUBMISSION.md"
+    }
+  ],
+  "nextId": 15
+}
